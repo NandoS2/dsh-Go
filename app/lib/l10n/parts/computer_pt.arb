@@ -27,7 +27,7 @@
   "computerScanConnectSubtitle": "Detecta automaticamente códigos QR do DSH Go desktop e do DSH Remote",
   "computerErrRelayAuth": "O relay rejeitou o token de acesso para {name}. Confira o token e pareie de novo.",
   "computerErrRelayBusy": "O relay de {name} está ocupado. Tente de novo em breve.",
-  "computerPairRelay": "Relay",
+  "computerPairRelay": "Retransmissão",
   "computerPairRelayTokenTitle": "Token de acesso do relay necessário",
   "computerPairRelayTokenBody": "Este relay auto-hospedado exige um token de acesso. Informe para continuar o pareamento; ele fica só no armazenamento seguro deste dispositivo.",
   "computerPairRelayTokenHint": "Informe o token do relay",

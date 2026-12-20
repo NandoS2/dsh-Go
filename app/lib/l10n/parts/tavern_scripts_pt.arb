@@ -39,7 +39,7 @@
   "tavernChatScripts": "Scripts",
   "tavernChatScriptsNote": "Na ordem em que rodam",
   "tavernScriptSourceGlobal": "Global",
-  "tavernScriptSourcePreset": "Preset",
+  "tavernScriptSourcePreset": "Predefinição",
   "tavernScriptSourceCard": "Ficha",
   "tavernChatScriptsSkipped": "{count, plural, =1{1 script não rodou} other{{count} scripts não rodaram}}",
   "@tavernChatScriptsSkipped": {
