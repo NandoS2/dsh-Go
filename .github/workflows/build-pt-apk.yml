@@ -71,6 +71,24 @@ jobs:
         working-directory: app
         run: flutter pub get
 
+      - name: Restaurar keystore de assinatura fixa
+        env:
+          KS: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KS_STORE_PASS: ${{ secrets.ANDROID_STORE_PASSWORD }}
+          KS_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KS_KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KS" ]; then echo "sem keystore nos secrets; build sairá com chave de debug"; exit 0; fi
+          echo "$KS" | base64 -d > "$RUNNER_TEMP/dsh-go-pt.jks"
+          cat > app/android/key.properties <<EOF2
+          storeFile=$RUNNER_TEMP/dsh-go-pt.jks
+          storePassword=$KS_STORE_PASS
+          keyAlias=$KS_ALIAS
+          keyPassword=$KS_KEY_PASS
+          EOF2
+          chmod 600 "$RUNNER_TEMP/dsh-go-pt.jks"
+          echo "keystore restaurada para assinatura"
+
       - name: Build the side APK
         env:
           ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
