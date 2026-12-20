@@ -1,0 +1,65 @@
+# Workflow próprio do fork (fora do upstream): compila um APK pt-BR "side build",
+# que instala ao lado do DSH Go oficial (pacote ...dsh_app.test, rótulo "DSH Go PT").
+name: Build PT APK (side)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      TZ: America/Bahia
+      GRADLE_OPTS: -Xmx4096m -XX:MaxMetaspaceSize=1024m -XX:ReservedCodeCacheSize=512m -Dorg.gradle.daemon=false -Dorg.gradle.vfs.watch=false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.47.7
+          channel: stable
+          cache: true
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.22.3
+
+      - name: Report tool versions
+        run: |
+          java -version
+          flutter --version
+          node --version
+
+      - name: Build the arm64 Linux runtime (rootfs)
+        run: runtime/build-runtime.sh arm64-v8a
+
+      - name: Flutter dependencies
+        working-directory: app
+        run: flutter pub get
+
+      - name: Build the side APK
+        run: tooling/build-apk.sh --side --no-companion -f arm64
+
+      - name: List built APKs
+        run: ls -lh app/build/app/outputs/flutter-apk/
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dsh-go-pt-side-apk
+          path: |
+            app/build/app/outputs/flutter-apk/*.apk
+            app/build/app/outputs/flutter-apk/*.json
+          if-no-files-found: warn
+          retention-days: 14
