@@ -98,11 +98,49 @@ jobs:
           set -o pipefail
           df -h /
           tooling/build-apk.sh --side --no-companion -f arm64 \
-            -- --android-skip-build-dependency-validation 2>&1 | tail -80
+            -- --dart-define=DSH_UPDATE_FEED=https://github.com/NandoS2/dsh-Go/releases/latest/download/update.json 2>&1 | tail -80
 
       - name: List built APKs
         run: ls -lh app/build/app/outputs/flutter-apk/
 
+      - name: Publicar release + update.json
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          set -euo pipefail
+          APK=app/build/app/outputs/flutter-apk/app-arm64-release.apk
+          if [ ! -f "$APK" ]; then echo "sem APK; nada a publicar"; exit 0; fi
+
+          VERSION=$(sed -n 's/^version: *//p' app/pubspec.yaml | cut -d'+' -f1 | tr -d ' ')
+          TAG="pt-v${VERSION}"
+          ASSET="dsh-go-${VERSION}-arm64.apk"
+
+          cp "$APK" "$ASSET"
+          SIZE=$(stat -c %s "$ASSET")
+          SHA=$(sha256sum "$ASSET" | cut -d' ' -f1)
+
+          python3 - "$VERSION" "$TAG" "$ASSET" "$SIZE" "$SHA" <<'PY' > update.json
+          import json, sys
+          version, tag, name, size, sha = sys.argv[1:6]
+          print(json.dumps({
+              "schema": 1,
+              "version": version,
+              "tag": tag,
+              "title": "DSH Go PT " + version,
+              "notes": "Traducao pt-BR, conta DeepSeek oculta, limites do Android Shell ampliados.",
+              "assets": {"arm64": {"name": name, "url": "https://github.com/NandoS2/dsh-Go/releases/download/" + tag + "/" + name, "size": int(size), "sha256": sha}},
+          }, ensure_ascii=False, indent=1))
+          PY
+
+          cat update.json
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$ASSET" update.json --clobber
+          else
+            gh release create "$TAG" "$ASSET" update.json \
+              --title "DSH Go PT $VERSION" \
+              --notes "Traducao pt-BR, DeepSeek oficial oculto, limites do Android Shell ampliados."
+          fi
+          echo "### Release $TAG publicado ($(numfmt --to=iec "$SIZE"))" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
