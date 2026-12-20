@@ -80,7 +80,7 @@ jobs:
           set -o pipefail
           df -h /
           tooling/build-apk.sh --side --no-companion -f arm64 \
-            -- --android-skip-build-dependency-validation --stacktrace 2>&1 | tail -60
+            -- --android-skip-build-dependency-validation 2>&1 | tail -80
 
       - name: List built APKs
         run: ls -lh app/build/app/outputs/flutter-apk/
