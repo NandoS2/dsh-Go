@@ -1,0 +1,226 @@
+# Mantém o fork pt-BR em dia com o upstream (ccch1mneyyy/dsh-Go) e recompila.
+#
+# Rodar todo dia às 06:00 UTC. Se o upstream não mudou, não faz nada.
+# Se mudou: mescla upstream/main em pt-br, preenche chaves novas com o texto
+# em inglês (para o build não quebrar), valida com o l10n_merge.py do projeto
+# e compila o APK side "DSH Go PT". Conflito de merge => abre issue e para.
+name: Sync upstream e build PT
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Compilar mesmo sem mudança no upstream'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: sync-pt
+  cancel-in-progress: false
+
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      TZ: America/Bahia
+      GRADLE_OPTS: -Xmx4096m -XX:MaxMetaspaceSize=1024m -XX:ReservedCodeCacheSize=512m -Dorg.gradle.daemon=false -Dorg.gradle.vfs.watch=false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: pt-br
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Configurar git
+        run: |
+          git config user.name "dsh-go-pt bot"
+          git config user.email "actions@users.noreply.github.com"
+
+      - name: Buscar upstream
+        run: |
+          git remote add upstream https://github.com/ccch1mneyyy/dsh-Go.git 2>/dev/null || true
+          git fetch --no-tags upstream main
+          echo "UPSTREAM_SHA=$(git rev-parse upstream/main)" >> "$GITHUB_ENV"
+          echo "upstream: $(git rev-parse --short upstream/main)"
+
+      - name: O upstream mudou?
+        id: check
+        run: |
+          if git merge-base --is-ancestor upstream/main HEAD; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Já contém o upstream; nada a fazer."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "Mudou: $(git rev-list --count HEAD..upstream/main) commit(s), $(git rev-parse --short HEAD ^upstream/main)..$(git rev-parse --short upstream/main)"
+          fi
+          echo "force=${{ inputs.force }}" >> "$GITHUB_OUTPUT"
+
+      - name: Mesclar upstream
+        id: merge
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          if git merge --no-edit upstream/main; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            git merge --abort || true
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            echo "Conflito ao mesclar upstream/main em pt-br." > /tmp/conflict.txt
+            git diff --name-only --diff-filter=U >> /tmp/conflict.txt 2>/dev/null || true
+            exit 0
+          fi
+
+      - name: Abrir issue quando há conflito
+        if: steps.check.outputs.changed == 'true' && steps.merge.outputs.ok == 'false'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          body=$(printf 'O upstream **%s** não pôde ser mesclado automaticamente em `pt-br`.\n\n```\n%s\n```\n\nResolva manualmente e rode este workflow de novo.\n' \
+            "$UPSTREAM_SHA" "$(cat /tmp/conflict.txt 2>/dev/null)")
+          gh issue create --title "Sync pt-BR bloqueado: conflito com upstream $UPSTREAM_SHA" --body "$body" || true
+          exit 1
+
+      - name: Preencher chaves novas com inglês
+        id: fill
+        if: steps.check.outputs.changed == 'true' && steps.merge.outputs.ok == 'true'
+        run: |
+          python3 - <<'PY'
+          import json, glob, os
+          parts = 'app/lib/l10n/parts'
+          added, removed = 0, 0
+          for en_path in sorted(glob.glob(f'{parts}/*_en.arb')):
+              area = os.path.basename(en_path)[:-len('_en.arb')]
+              pt_path = f'{parts}/{area}_pt.arb'
+              en = json.load(open(en_path))
+              pt = json.load(open(pt_path)) if os.path.exists(pt_path) else {'@@locale': 'pt'}
+              before = len(pt)
+              for k, v in en.items():
+                  if k.startswith('@'):
+                      continue
+                  if k not in pt:
+                      pt[k] = v
+                      added += 1
+                  if '@' + k in en:
+                      pt['@' + k] = en['@' + k]
+              for k in list(pt):
+                  if k.startswith('@@'):
+                      continue
+                  if k not in en:
+                      del pt[k]
+                      removed += 1
+              json.dump(pt, open(pt_path, 'w'), ensure_ascii=False, indent=2)
+          print(f'chaves novas preenchidas: {added} | removidas: {removed}')
+          open('pt-fill-report.txt', 'w').write(f'novas={added} removidas={removed}')
+          PY
+          cat pt-fill-report.txt
+
+      - name: Validar tradução
+        id: l10n
+        if: steps.check.outputs.changed == 'true' && steps.merge.outputs.ok == 'true'
+        run: |
+          cd app
+          python3 tool/l10n_merge.py --check --locale pt 2>&1 | tail -5
+
+      - name: Regerar o catálogo pt
+        if: steps.check.outputs.changed == 'true' && steps.merge.outputs.ok == 'true'
+        run: |
+          cd app
+          python3 tool/l10n_merge.py --no-gen --locale pt 2>&1 | tail -3 || true
+
+      - name: Commitar o sync
+        id: commit
+        if: steps.check.outputs.changed == 'true' && steps.merge.outputs.ok == 'true'
+        run: |
+          if git diff --quiet && git diff --cached --quiet; then
+            echo "sem mudanças de arquivo além do merge"
+          else
+            git add -A app/lib/l10n
+            git commit -m "i18n: sincronizar chaves novas do upstream $(git rev-parse --short upstream/main)"
+          fi
+          git push origin pt-br
+
+      - name: Ler a versão de Flutter do upstream
+        id: versions
+        if: steps.check.outputs.changed == 'true' || steps.check.outputs.force == 'true'
+        run: |
+          FLUTTER=$(sed -n 's/^  FLUTTER_VERSION: *//p' .github/workflows/ci.yml | head -1)
+          NDK=$(python3 -c "import json;print(json.load(open('runtime/tawcroot/source.json'))['ndkVersion'])" 2>/dev/null || echo "28.2.13676358")
+          echo "flutter=${FLUTTER:-3.47.7}" >> "$GITHUB_OUTPUT"
+          echo "ndk=$NDK" >> "$GITHUB_OUTPUT"
+          echo "flutter=${FLUTTER:-3.47.7} ndk=$NDK"
+
+      - name: Liberar disco
+        if: steps.check.outputs.changed == 'true' || steps.check.outputs.force == 'true'
+        run: |
+          df -h /
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android/sdk/system-images /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL 2>/dev/null || true
+          docker image prune -af 2>/dev/null || true
+          df -h /
+
+      - uses: actions/setup-java@v4
+        if: steps.check.outputs.changed == 'true' || steps.check.outputs.force == 'true'
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: subosito/flutter-action@v2
+        if: steps.check.outputs.changed == 'true' || steps.check.outputs.force == 'true'
+        with:
+          flutter-version: ${{ steps.versions.outputs.flutter }}
+          channel: stable
+          cache: true
+
+      - uses: actions/setup-node@v4
+        if: steps.check.outputs.changed == 'true' || steps.check.outputs.force == 'true'
+        with:
+          node-version: 24.22.3
+
+      - name: Instalar NDK exigido
+        if: steps.check.outputs.changed == 'true' || steps.check.outputs.force == 'true'
+        run: |
+          set -euo pipefail
+          SDK=/usr/local/lib/android/sdk
+          export ANDROID_SDK_ROOT="$SDK" ANDROID_HOME="$SDK"
+          yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$SDK/cmdline-tools/latest/bin/sdkmanager" "ndk;${{ steps.versions.outputs.ndk }}" "cmake;3.22.1"
+          echo "ANDROID_NDK_HOME=$SDK/ndk/${{ steps.versions.outputs.ndk }}" >> "$GITHUB_ENV"
+
+      - name: Build do runtime arm64
+        if: steps.check.outputs.changed == 'true' || steps.check.outputs.force == 'true'
+        run: runtime/build-runtime.sh arm64-v8a
+
+      - name: Dependências Flutter
+        if: steps.check.outputs.changed == 'true' || steps.check.outputs.force == 'true'
+        working-directory: app
+        run: flutter pub get
+
+      - name: Build do APK pt-BR
+        if: steps.check.outputs.changed == 'true' || steps.check.outputs.force == 'true'
+        run: |
+          df -h /
+          tooling/build-apk.sh --side --no-companion -f arm64 2>&1 | tail -80
+
+      - uses: actions/upload-artifact@v4
+        if: steps.check.outputs.changed == 'true' || steps.check.outputs.force == 'true'
+        with:
+          name: dsh-go-pt-auto-${{ env.UPSTREAM_SHA }}
+          path: app/build/app/outputs/flutter-apk/*.apk
+          retention-days: 30
+          if-no-files-found: error
+
+      - name: Resumo
+        if: always()
+        run: |
+          {
+            echo "## Sync pt-BR"
+            echo "- upstream: \`$UPSTREAM_SHA\`"
+            echo "- mudou: \`${{ steps.check.outputs.changed }}\`"
+            echo "- merge ok: \`${{ steps.merge.outputs.ok }}\`"
+            [ -f pt-fill-report.txt ] && echo "- chaves: $(cat pt-fill-report.txt)"
+          } >> "$GITHUB_STEP_SUMMARY"
