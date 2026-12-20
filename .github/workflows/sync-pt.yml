@@ -36,12 +36,18 @@ jobs:
         with:
           ref: pt-br
           fetch-depth: 0
-          persist-credentials: true
+          persist-credentials: false
+          token: ${{ secrets.GH_PAT }}
 
       - name: Configurar git
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
         run: |
           git config user.name "dsh-go-pt bot"
-          git config user.email "actions@users.noreply.github.com"
+          git config user.email "88170841+NandoS2@users.noreply.github.com"
+          # O upstream traz arquivos em .github/workflows; o GITHUB_TOKEN do Actions
+          # não pode alterá-los, então o push usa o PAT (escopo workflow).
+          git remote set-url origin "https://x-access-token:${GH_PAT}@github.com/${GITHUB_REPOSITORY}.git"
 
       - name: Buscar upstream
         run: |
