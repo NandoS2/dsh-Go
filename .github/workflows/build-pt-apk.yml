@@ -15,6 +15,7 @@ jobs:
     env:
       TZ: America/Bahia
       GRADLE_OPTS: -Xmx4096m -XX:MaxMetaspaceSize=1024m -XX:ReservedCodeCacheSize=512m -Dorg.gradle.daemon=false -Dorg.gradle.vfs.watch=false
+      NDK_VERSION: 28.2.13676358
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,6 +35,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24.22.3
+
+      - name: Install the NDK the tawcroot helper needs
+        run: |
+          set -euo pipefail
+          SDK="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          [ -d "$SDK/cmdline-tools/latest/bin" ] || SDK=/usr/local/lib/android/sdk
+          echo "SDK=$SDK"
+          export ANDROID_SDK_ROOT="$SDK" ANDROID_HOME="$SDK"
+          yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$SDK/cmdline-tools/latest/bin/sdkmanager" "ndk;${NDK_VERSION}" "cmake;3.22.1"
+          ls -d "$SDK/ndk/${NDK_VERSION}"
 
       - name: Report tool versions
         run: |
