@@ -1,0 +1,13 @@
+{
+  "@@locale": "pt",
+  "usageStatsTitle": "Enviar estatísticas anônimas de uso",
+  "usageStatsSection": "Melhorar o DSH Go",
+  "usageStatsFooter": "Inclui só contagens de recursos do dsh-go, uso de tokens e info de dispositivo/versão — nenhuma conversa, cartão, arquivo ou conta. Não controla o SDK do Google ML Kit.",
+  "usageNoticeBody": "Nenhuma conversa ou dado pessoal.\nDesligue quando quiser.",
+  "usageUpgradeNotice": "Novidade: estatísticas anônimas de uso para ajudar a melhorar o DSH Go.\nNenhuma conversa ou dado pessoal.",
+  "usageV4Welcome": "Resumos diários de recursos e tokens. Nenhuma conversa. Desligue quando quiser.",
+  "usageV4Notice": "Resumos diários de uso de recursos, contagem de tokens e falhas. Nenhuma conversa.",
+  "usageUpgradeLearn": "Saiba mais",
+  "usageUpgradeOff": "Desligar",
+  "usageStatsAndroidFooter": "Envia estatísticas anônimas de recursos (nenhuma conversa, arquivo ou conta). Quando desligado, o Android coleta só contagens de usuários ativos diários."
+}

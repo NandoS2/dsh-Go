@@ -1,0 +1,23 @@
+{
+  "@@locale": "pt",
+  "viewAppUntitled": "Mini app",
+  "viewAppStreaming": "Escrevendo um mini app",
+  "viewAppWriting": "Escrevendo",
+  "viewAppLines": "{count, plural, =1{1 linha} other{{count} linhas}}",
+  "viewAppIncomplete": "O mini app não foi concluído",
+  "viewAppTooLarge": "Este mini app tem {size} KB, acima do limite de {limit} KB, então não rodou",
+  "viewAppUnsupported": "Mini apps não rodam neste dispositivo. Aqui está o código-fonte.",
+  "viewAppStarting": "Iniciando o mini app",
+  "viewAppTapToRun": "Toque para rodar",
+  "viewAppInFullscreen": "Rodando em tela cheia",
+  "viewAppFullscreen": "Tela cheia",
+  "viewAppReload": "Rodar de novo",
+  "viewAppSource": "Código",
+  "viewAppClosed": "Mini app parado",
+  "viewAppErrors": "{count, plural, =1{1 erro} other{{count} erros}}",
+  "viewAppFix": "Pedir à IA para corrigir",
+  "viewAppFixMessage": "O mini app “{title}” deu erros:\n{errors}\nCorrija e envie o dsh-app completo de novo.",
+  "viewAppOpenLink": "Abrir {host} no navegador?",
+  "viewAppOk": "OK",
+  "viewAppLeft": "O app tentou sair da própria página e foi carregado de novo"
+}

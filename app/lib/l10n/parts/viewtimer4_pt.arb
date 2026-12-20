@@ -1,0 +1,38 @@
+{
+  "@@locale": "pt",
+  "viewTimerAlarmText": "{length} concluído",
+  "@viewTimerAlarmText": {
+    "placeholders": {
+      "length": {
+        "type": "String"
+      }
+    }
+  },
+  "viewTimerAlarmHours": "{count, plural, =1{1 hora} other{{count} horas}}",
+  "@viewTimerAlarmHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewTimerAlarmMinutes": "{count, plural, =1{1 minuto} other{{count} minutos}}",
+  "@viewTimerAlarmMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewTimerAlarmSeconds": "{count, plural, =1{1 segundo} other{{count} segundos}}",
+  "@viewTimerAlarmSeconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewTimerAlarmChannel": "Temporizadores",
+  "viewTimerAlarmOff": "As notificações estão desligadas, então um temporizador não consegue avisar quando termina enquanto o DSH Go está em segundo plano",
+  "viewTimerAlarmSettings": "Ativar"
+}

@@ -1,0 +1,164 @@
+{
+  "@@locale": "pt",
+  "plugViewInvalid": "A visão do plugin tem um erro",
+  "plugViewEmpty": "Ainda sem dados",
+  "plugViewImageUnavailable": "Não é possível exibir a imagem",
+  "plugViewUnavailableList": "Não é possível exibir a lista",
+  "plugViewUnavailableKeyValue": "Não é possível exibir os detalhes",
+  "plugViewUnavailableProgress": "Não é possível exibir o progresso",
+  "plugViewUnavailableTable": "Não é possível exibir a tabela",
+  "plugViewUnavailableActions": "Não é possível exibir os botões",
+  "plugViewFrom": "De {name}",
+  "@plugViewFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "plugViewUnknownTone": "Tom desconhecido {value}, ignorado; disponíveis: good, warn, bad, info, muted",
+  "@plugViewUnknownTone": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "plugViewBadActionId": "ID de ação inválido {value}; este elemento não é tocável",
+  "@plugViewBadActionId": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "plugViewBadAction": "Uma ação deve ser um ID em texto ou {shape}; ignorada",
+  "@plugViewBadAction": {
+    "placeholders": {
+      "shape": {
+        "type": "String"
+      }
+    }
+  },
+  "plugViewArgsLimit": "Os argumentos da ação passam de {limit, plural, =1{1 byte} other{{limit} bytes}}; ignorados",
+  "@plugViewArgsLimit": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "plugViewUnknownIcon": "Ícone desconhecido {value}; desenhado com o ícone padrão",
+  "@plugViewUnknownIcon": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "plugViewExpectedItems": "Esperava um array de {shape}",
+  "@plugViewExpectedItems": {
+    "placeholders": {
+      "shape": {
+        "type": "String"
+      }
+    }
+  },
+  "plugViewSkippedItem": "Esperava {shape}; item ignorado",
+  "@plugViewSkippedItem": {
+    "placeholders": {
+      "shape": {
+        "type": "String"
+      }
+    }
+  },
+  "plugViewBadMax": "max deve ser um número acima de 0; usando 100",
+  "plugViewColumnLimit": "{first, plural, =1{1 coluna} other{{first} colunas}}, acima do limite de {second}",
+  "@plugViewColumnLimit": {
+    "placeholders": {
+      "first": {
+        "type": "int"
+      },
+      "second": {
+        "type": "int"
+      }
+    }
+  },
+  "plugViewFirstColumns": "Mostrando só as primeiras {limit, plural, =1{1 coluna} other{{limit} colunas}}",
+  "@plugViewFirstColumns": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "plugViewFirstRows": "Mostrando só as primeiras {limit, plural, =1{1 linha} other{{limit} linhas}}",
+  "@plugViewFirstRows": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "plugViewOnePrimary": "Uma visão tem no máximo um botão principal; este foi desenhado como comum",
+  "plugViewBadImageSource": "Imagens usam um ativo do plugin (asset:<path>, png, jpg, webp ou gif) ou uma URL data:image/…",
+  "plugViewBadAspect": "aspect deve ser um número de 0.25 a 4; ignorado",
+  "plugViewImageTooLarge": "A imagem data: passa de {limit, plural, =1{1 byte} other{{limit} bytes}}",
+  "@plugViewImageTooLarge": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "plugViewImageDecode": "Não é possível decodificar a imagem (só PNG, JPEG, WebP ou GIF)",
+  "plugViewImagePixels": "A imagem passa do limite: 4096 por lado, 4 milhões de pixels no total",
+  "plugViewTooDeep": "JSON aninhado além de {limit, plural, =1{1 nível} other{{limit} níveis}}",
+  "@plugViewTooDeep": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "plugViewV2Content": "Conteúdo do plugin",
+  "plugViewVersionFallback": "A versão {version} da visão não é suportada; usando a visão compatível",
+  "@plugViewVersionFallback": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "plugViewStyleInvalid": "Estilo inválido; esperado {values}",
+  "@plugViewStyleInvalid": {
+    "placeholders": {
+      "values": {
+        "type": "String"
+      }
+    }
+  },
+  "plugViewStyleReserved": "Esta aparência é reservada para o app; ignorada",
+  "plugViewStyleContainerOnly": "Este estilo só está disponível em stack e row",
+  "plugViewStyleTextOnly": "Este estilo só está disponível em text, metric e callout",
+  "plugViewContrastAdjusted": "{mode}: {before} ajustado para {after}, contraste de pelo menos {minimum}:1",
+  "@plugViewContrastAdjusted": {
+    "placeholders": {
+      "mode": {
+        "type": "String"
+      },
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      },
+      "minimum": {
+        "type": "String"
+      }
+    }
+  },
+  "plugViewRichLimit": "O texto rico passa do limite; truncado",
+  "plugViewBadTrend": "trend aceita 2–{max} números (nulos permitidos); ignorado",
+  "plugViewGalleryPicture": "Imagem {index}"
+}

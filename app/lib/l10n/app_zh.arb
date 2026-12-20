@@ -10530,6 +10530,7 @@
   "localeRu": "Русский",
   "localeEs": "Español",
   "localeKo": "한국어",
+  "localePt": "Português (Brasil)",
   "localEnvChooseTitle": "DSH 在哪里运行？",
   "localEnvChooseMessage": "之后可以在设置里更改",
   "localEnvThisPhoneDetail": "存储约 {storage} MB · 内存约 {memory} MB",

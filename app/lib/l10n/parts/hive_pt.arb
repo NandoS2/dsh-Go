@@ -1,0 +1,522 @@
+{
+  "@@locale": "pt",
+  "hiveTitle": "Colmeia",
+  "hiveSubtitle": "Veja onde estão seus agentes e o que fazem, e coloque alguns para trabalhar juntos",
+  "hiveYou": "Você",
+  "hiveOnline": "Online",
+  "hiveBusy": "Trabalhando",
+  "hiveIdle": "Ocioso",
+  "hiveWaitsForYou": "Aguarda você",
+  "hiveCounts": "{devices} dispositivos · {agents} agentes · {busy} trabalhando",
+  "hiveCountsQuiet": "{devices} dispositivos · {agents} agentes",
+  "hiveLastHour": "Última hora",
+  "hiveBackToNow": "{time} · De volta ao agora",
+  "hiveJustNow": "Agora mesmo",
+  "hiveSecondsAgo": "há {count}s",
+  "hiveMinutesAgo": "há {count}min",
+  "hiveHoursAgo": "há {count}h",
+  "hiveDaysAgo": "há {count}d",
+  "hiveClaimed": "pegou “{task}”",
+  "hiveFinished": "concluiu “{task}”",
+  "hiveGaveBack": "devolveu “{task}”",
+  "hiveAsksYou": "pergunta a você: {question}",
+  "hiveWaitsOn": "Aguarda você: {task}",
+  "hiveDoing": "{agent}: {task}",
+  "hiveAllDone": "Tudo concluído",
+  "hiveNobodyYet": "Livre para pegar",
+  "hiveStopped": "Interrompido",
+  "hiveNoTasks": "{agent} está dividindo as partes",
+  "hiveNewRoom": "Nova sala",
+  "hiveNewRoomHint": "Qual deve ser o resultado?",
+  "hiveNewRoomWho": "Quem participa",
+  "hiveNewRoomWhere": "Qual pasta",
+  "hiveNewRoomHome": "Pasta inicial",
+  "hiveNewRoomStart": "Começar",
+  "hiveEmptyTitle": "Nada feito em conjunto ainda",
+  "hiveEmptyText": "Coloque alguns agentes numa sala e diga qual deve ser o resultado. Eles dividem o trabalho sozinhos.",
+  "hiveNoAgents": "Nenhum agente aqui ainda",
+  "hiveNoAgentsText": "Conecte um computador ou instale um agente em Ajustes, e ele se muda para cá.",
+  "hiveSayTo": "Diga a {name}…",
+  "hiveEverybody": "todos",
+  "hiveOpenChat": "Abrir conversa",
+  "hiveNewChatWith": "Nova conversa",
+  "hiveFilesAdd": "Adicionar imagens ou arquivos",
+  "hiveFilesPictures": "Imagens",
+  "hiveFilesFiles": "Arquivos",
+  "hiveFilesTooMany": "Até {count} por vez",
+  "@hiveFilesTooMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveFilesTooBig": "Os que passam de {size} foram deixados de fora",
+  "@hiveFilesTooBig": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveFilesFailed": "Não foi possível ler",
+  "hiveFilesRemove": "Remover {name}",
+  "@hiveFilesRemove": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveFilesElsewhere": "Em outro dispositivo",
+  "hiveFilesOnly": "Ver anexos",
+  "hiveRecipientKey": "Para: {name}",
+  "@hiveRecipientKey": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomMembersTitle": "Membros",
+  "roomMemberAway": "Fora de alcance",
+  "hiveOpenChatOf": "Abrir a conversa de {name}",
+  "@hiveOpenChatOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveAsksTitle": "Aguardando você",
+  "hiveAsksMore": "mais {count}",
+  "@hiveAsksMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveAsksApproveAllOnce": "Permitir tudo uma vez ({count})",
+  "@hiveAsksApproveAllOnce": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveAskWantsLeave": "precisa do seu OK",
+  "hiveAskAsksYou": "pergunta a você",
+  "hiveAskAllow": "Permitir",
+  "hiveAskAlways": "Permitir sempre",
+  "hiveAskDeny": "Negar",
+  "hiveAskAllowForRoom": "Permitir {name} na sala",
+  "@hiveAskAllowForRoom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveAskRejectWithReason": "Negar com motivo",
+  "hiveAskRejectReasonHint": "Motivo da recusa…",
+  "hiveAskOwnWords": "Responda com suas palavras…",
+  "hiveAskFailed": "Não entregue. Tente de novo",
+  "hiveModeAsk": "Perguntar",
+  "hiveModeAuto": "Auto",
+  "hiveModePlan": "Planejar",
+  "hiveModeReadOnly": "Somente leitura",
+  "hiveModeBypass": "Ignorar",
+  "hiveModeSemantics": "Permissões de {name}: {mode}",
+  "@hiveModeSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveSeatModeTitle": "Permissões de {name}",
+  "@hiveSeatModeTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveNewRoomPermissions": "Permissões",
+  "hiveKeyTooltip": "Colmeia",
+  "hiveKeyRoom": "Voltar para “{room}”",
+  "@hiveKeyRoom": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveSend": "Enviar",
+  "hiveClose": "Fechar",
+  "hiveExchanged": "{count} mensagens",
+  "hiveThisDevice": "Na sua mão",
+  "hiveConnected": "Conectado",
+  "roomMembers": "{agents} agentes e você",
+  "roomBoard": "Tarefas",
+  "roomProgress": "{done} de {total} concluídas",
+  "roomNobody": "Ninguém ainda",
+  "roomYourCall": "Sua decisão",
+  "roomTook": "{agent} levou {minutes} min",
+  "roomGiveTo": "Entregar a",
+  "roomAddTo": "Adicionar uma observação para {agent}…",
+  "roomAbout": "“{task}”: {text}",
+  "roomWhole": "Ler tudo · {count} caracteres",
+  "roomLess": "Menos",
+  "roomWorking": "{agent}: {task}",
+  "roomPaused": "Todos pararam. Diga algo e eles continuam",
+  "roomAddTask": "Adicionar tarefa",
+  "roomStopAll": "Parar todos",
+  "roomOther": "Outra coisa…",
+  "roomFailed": "Não entregue: {reason}",
+  "roomWaitsFor": "Após “{task}”",
+  "hiveTrouble": "não pôde continuar: {reason}",
+  "hiveAfresh": "perdeu a conversa e segue em uma nova",
+  "roomNewTask": "O que precisa ser feito?",
+  "roomHeldUp": "{agent} aguarda sua permissão",
+  "hiveStuck": "Travado em “{task}”",
+  "@hiveStuck": {
+    "placeholders": {
+      "task": {
+        "type": "String"
+      }
+    }
+  },
+  "roomStuck": "Travado em “{task}”. Diga algo e ele continua",
+  "@roomStuck": {
+    "placeholders": {
+      "task": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveStill": "nada por {minutes} min",
+  "hiveStillWho": "{agent}: nada por {minutes} min",
+  "hiveHow": "Como",
+  "hiveHowSplit": "Dividir",
+  "hiveHowSplitAbout": "Partes, uma para cada",
+  "hiveHowEach": "Cada um sozinho",
+  "hiveHowEachAbout": "Várias respostas, uma conclusão",
+  "hiveNewRoomSplit": "{agent} divide as partes e os outros as assumem. As permissões podem ser definidas por agente agora ou a qualquer momento na sala.",
+  "hiveNewRoomFirst": "Quem começa",
+  "hiveNewRoomSplitWith": "{agent} divide as partes enquanto {others} estudam o assunto; os outros assumem o restante. As permissões podem ser definidas por agente agora ou a qualquer momento na sala.",
+  "hiveNewRoomEach": "Nenhum vê os outros; quando todos terminarem, {agent} junta tudo. As permissões podem ser definidas por agente.",
+  "hiveNewRoomElsewhere": "Em outro dispositivo: a pasta com o mesmo nome, senão a inicial",
+  "hiveAcross": "Conversar entre dispositivos",
+  "hiveAcrossAbout": "Por este celular: perguntem uns aos outros, compartilhem salas",
+  "roomAway": "Fora de alcance: {agents}. Eles continuam quando voltarem",
+  "hiveLook": "Pedir revisão a outro agente",
+  "hiveLookHint": "Ele analisa sozinho; o que encontra volta para cá",
+  "hiveLookFocus": "O que observar? Pode ficar vazio",
+  "hiveLookGo": "Pedir",
+  "hiveLookAsk": "Peça a {agents} que revise, sozinho, o que você acabou de fazer. Depois me diga o que encontrou, com o que concorda e o que mudou.",
+  "hiveLookAskFocus": "Peça a {agents} que revise, sozinho, o que você acabou de fazer, sobretudo: {focus}. Depois me diga o que encontrou, com o que concorda e o que mudou.",
+  "hiveViewOf": "O que {agent} acha",
+  "@hiveViewOf": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveThinking": "{agents}: ainda pensando",
+  "@hiveThinking": {
+    "placeholders": {
+      "agents": {
+        "type": "String"
+      }
+    }
+  },
+  "roomSee": "Dar uma olhada",
+  "roomSideOpen": "Detalhes da sala",
+  "roomSideStarted": "Iniciada {ago}",
+  "@roomSideStarted": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "roomSideTasks": "Tarefas",
+  "roomSideSaid": "Mensagens",
+  "roomSideTime": "Tempo",
+  "roomSpanMinutes": "{minutes} min",
+  "@roomSpanMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "roomSpanHours": "{hours} h {minutes} min",
+  "@roomSpanHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "roomSideSayTo": "Falar com {agent}",
+  "@roomSideSayTo": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "roomSideFiles": "Imagens e arquivos",
+  "roomSideFolder": "Pasta de trabalho",
+  "roomSideCopyFolder": "Copiar pasta de trabalho",
+  "roomLiveThinking": "Pensando…",
+  "roomLiveBefore": "Antes: {what}",
+  "@roomLiveBefore": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "roomMade": "Resultados",
+  "roomMadeGone": "O arquivo sumiu ou é grande demais para exibir aqui",
+  "roomMadeNoPreview": "Este tipo de arquivo não pode ser exibido aqui",
+  "hiveNowTitle": "Agora",
+  "hiveLastHourCount": "{count} eventos",
+  "@hiveLastHourCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomDigestProgress": "Progresso",
+  "roomDigestStuck": "Travado",
+  "roomDigestYours": "Seus",
+  "roomDigestNothing": "Nada concluído ainda",
+  "roomDigestSilent": "{agent} está em silêncio em “{task}” há {minutes} min",
+  "@roomDigestSilent": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      },
+      "task": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "roomDigestWaits": "“{task}” aguarda “{other}”",
+  "@roomDigestWaits": {
+    "placeholders": {
+      "task": {
+        "type": "String"
+      },
+      "other": {
+        "type": "String"
+      }
+    }
+  },
+  "roomChronicleTitle": "Crônica",
+  "roomChronicleGap": "Ociosa por {span}",
+  "@roomChronicleGap": {
+    "placeholders": {
+      "span": {
+        "type": "String"
+      }
+    }
+  },
+  "roomChronicleSteps": "{count} etapas depois",
+  "@roomChronicleSteps": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomChronicleSaid": "{count} mensagens",
+  "@roomChronicleSaid": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomChronicleMore": "{count} anteriores",
+  "@roomChronicleMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveMsgInRoomToYou": "para você em “{room}”",
+  "@hiveMsgInRoomToYou": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgInRoomToAll": "em “{room}”",
+  "@hiveMsgInRoomToAll": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgOpenedRoom": "abriu “{room}”",
+  "@hiveMsgOpenedRoom": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgEachAlone": "cada um sozinho em “{room}”",
+  "@hiveMsgEachAlone": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgAssignedInRoom": "atribuiu uma tarefa em “{room}”",
+  "@hiveMsgAssignedInRoom": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgAnsweredInRoom": "respondeu em “{room}”",
+  "@hiveMsgAnsweredInRoom": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgTookOver": "assumiu",
+  "hiveMsgCompletedTask": "concluiu",
+  "hiveMsgTaskOffer": "tarefa livre",
+  "hiveMsgTaskAssigned": "tarefa atribuída",
+  "hiveMsgTaskReminder": "lembrete",
+  "hiveMsgTaskRefusedNote": "A ação anterior não foi permitida; tente outro caminho ou pergunte",
+  "hiveMsgSynthesize": "sintetizar",
+  "hiveMsgFinalReview": "tudo pronto · revisar",
+  "hiveMsgFinalReviewBody": "Todas as tarefas foram concluídas. Verifique se o conjunto faz sentido e resuma o resultado.",
+  "hiveMsgNotice": "Mensagem da colmeia",
+  "hiveMsgEmptyReply": "Terminou sem dizer nada",
+  "hiveMsgContextTasks": "{count, plural, =1{1 tarefa} other{{count} tarefas}}",
+  "@hiveMsgContextTasks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveMsgContextNews": "{count, plural, =1{1 atualização} other{{count} atualizações}}",
+  "@hiveMsgContextNews": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveMsgContextRoom": "“{room}”",
+  "@hiveMsgContextRoom": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgTaskYours": "sua",
+  "hiveMsgTaskDoneBy": "feita por {who}",
+  "@hiveMsgTaskDoneBy": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgTaskDoingBy": "{who} trabalhando",
+  "@hiveMsgTaskDoingBy": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgSessionReset": "Nova sessão iniciada para esta sala",
+  "roomSeatActions": "Gerenciar {name}",
+  "@roomSeatActions": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomManage": "Gerenciar sala",
+  "roomSeatRename": "Renomear",
+  "roomSeatRenameTitle": "Renomear {name}",
+  "@roomSeatRenameTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomSeatRenameHint": "Digite um novo nome",
+  "roomSeatRenameCaption": "Deixe em branco para restaurar o nome padrão; evite espaços para menções com @",
+  "roomSeatRebind": "Vincular a uma nova sessão",
+  "roomSeatRebindAbout": "Limpa o vínculo com a sessão atual e continua em uma nova na próxima vez",
+  "roomSeatRebindAgent": "Trocar para outro agente",
+  "roomSeatRebindAgentAbout": "Mantém este assento e seu histórico e o entrega a outro agente online",
+  "roomSeatRemove": "Remover da sala",
+  "roomSeatRemoveTitle": "Remover {name}?",
+  "@roomSeatRemoveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomSeatRemoveBody": "Quaisquer tarefas em andamento com ele voltam ao quadro para os outros. As mensagens anteriores da sala e o histórico de conversa dele são mantidos.",
+  "roomSeatRemoveConfirm": "Remover",
+  "roomDelete": "Excluir sala",
+  "roomDeleteTitle": "Excluir “{title}”?",
+  "@roomDeleteTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "roomDeleteBody": "Isso interrompe o trabalho ativo nesta sala e exclui o histórico de discussão, o quadro de tarefas e os anexos da sala. O histórico de conversa e os arquivos do espaço de trabalho de cada agente são mantidos. Não é possível desfazer.",
+  "roomDeleteConfirm": "Excluir sala",
+  "hivePairSshNode": "Parear como computador",
+  "hivePairSshNodeAbout": "Pareie diretamente com o serviço de agente deste host para sincronizar entre dispositivos sem SSH",
+  "hivePairSshNodeDone": "{name} pareado",
+  "@hivePairSshNodeDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
+}

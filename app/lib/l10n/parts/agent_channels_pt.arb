@@ -1,0 +1,209 @@
+{
+  "@@locale": "pt",
+  "channelOfficial": "Login oficial",
+  "channelOfficialTitle": "Login oficial (OAuth)",
+  "channelOfficialHint": "A própria conta ou assinatura do agente",
+  "channelOfficialGroup": "Login oficial",
+  "channelCustomGroup": "Canais personalizados e de terceiros",
+  "channelOauthSignedIn": "Conectado",
+  "channelOauthMissing": "Não conectado",
+  "channelOauthUnknown": "Desconhecido",
+  "channelInUse": "Em uso",
+  "channelTransportGateway": "Gateway",
+  "channelTransportGatewayLong": "Gateway local (recomendado)",
+  "channelTransportDirect": "Direto",
+  "channelTransportGatewayHint": "Passa pelo gateway local do host: traduz entre protocolos, alterna sem reiniciar e pode fazer failover",
+  "channelTransportDirectHint": "Grava o endereço e a chave na configuração do próprio agente; só para agentes que falam o mesmo protocolo, e a troca exige reinício",
+  "channelTranslated": "Traduzido",
+  "channelTranslatedNote": "Traduzido pelo gateway local",
+  "channelActions": "Mais ações",
+  "channelEdit": "Editar",
+  "channelProbe": "Testar velocidade",
+  "channelProbeHint": "Se responde agora e com que rapidez",
+  "channelProbeTitle": "Testar conexão",
+  "channelProbeRun": "Testar",
+  "channelProbeIdle": "Teste antes de salvar",
+  "channelProbing": "Conectando…",
+  "channelProbeOk": "Conectado",
+  "channelProbeChat": "teste de chat",
+  "channelProbeModels": "/models lista {count} modelos",
+  "@channelProbeModels": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelProbeFailed": "Não foi possível conectar",
+  "channelAddForAgent": "A chave de um provedor ou relay dá a {agent} outra rota",
+  "@channelAddForAgent": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "channelAgentNote": "Um canal de gateway entra em vigor a partir da próxima mensagem; um canal direto, ou a troca a partir do login oficial, exige reiniciar as sessões em execução.",
+  "channelAgentSubtitle": "O login oficial ou um canal abaixo, toque para alternar",
+  "channelAllView": "Todos os canais",
+  "channelAccountsNote": "Logins oficiais pertencem a cada agente e não podem ser compartilhados; toque em um agente para ver todas as opções.",
+  "channelProtocolCount": "{count} protocolos",
+  "@channelProtocolCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelGateway": "Gateway local",
+  "channelGatewayOff": "Não em execução · inicia quando um agente usa um canal de gateway",
+  "channelGatewayRoutes": "{count, plural, =1{1 rota} other{{count} rotas}}",
+  "@channelGatewayRoutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelGatewayTranslated": "{count} traduzidos",
+  "@channelGatewayTranslated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelGatewayFailovers": "{count, plural, =1{1 failover} other{{count} failovers}}",
+  "@channelGatewayFailovers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelGatewayRequests": "{count, plural, =1{1 requisição} other{{count} requisições}}",
+  "@channelGatewayRequests": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelGatewayIdle": "Nenhum agente passou pelo gateway ainda",
+  "channelSwitchedHot": "Alternado para {name}; vale a partir da próxima mensagem",
+  "@channelSwitchedHot": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "channelSwitchedNewChats": "Alternado para {name} nas novas conversas",
+  "@channelSwitchedNewChats": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "channelRestartTitle": "As sessões em execução ainda estão na rota antiga",
+  "channelRestartBody": "{agent} tem sessões em execução. Reinicie-as agora para movê-las para “{name}”, mantendo o histórico e a pasta, ou deixe a troca para as novas conversas.",
+  "@channelRestartBody": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "channelRestartLater": "Só novas conversas",
+  "channelRestartNow": "Reiniciar sessões agora",
+  "channelRestarted": "Sessões reiniciadas em {name}",
+  "@channelRestarted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "channelSavedRestartHint": "Canal salvo; as sessões em execução o usarão após reiniciar",
+  "channelSheetTitle": "Trocar canal",
+  "channelSheetTitleOf": "Em que {agent} roda",
+  "@channelSheetTitleOf": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "channelManage": "Gerenciar e adicionar canais",
+  "channelCurrent": "Canal",
+  "channelCurrentLabel": "Canal: {label}, toque para alternar",
+  "@channelCurrentLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "channelSlashLabel": "Trocar canal",
+  "channelSlashHint": "Alternar entre o login oficial e canais personalizados",
+  "channelSignInRow": "Canal personalizado / chave de API",
+  "channelSignInRowHint": "Um relay, um agregador ou sua própria chave, alternável com o login oficial a qualquer momento",
+  "channelPreset": "Predefinições",
+  "channelPresetHint": "Um toque preenche o endereço e os modelos; tudo continua editável",
+  "channelNote": "Nota (opcional)",
+  "channelNoteHint": "p. ex. conta de trabalho, pagamento por uso",
+  "channelEndpoints": "Endpoints",
+  "channelEndpointOf": "Endpoint {protocol}",
+  "@channelEndpointOf": {
+    "placeholders": {
+      "protocol": {
+        "type": "String"
+      }
+    }
+  },
+  "channelEndpointAdd": "Adicionar outro protocolo",
+  "channelEndpointAddHint": "Um agregador pode responder em vários protocolos; uma chave serve a todos os agentes",
+  "channelModelsHint": "Busque do provedor ou adicione manualmente abaixo",
+  "channelModelsFetch": "Buscar modelos",
+  "channelModelsEmpty": "Nenhum modelo ainda",
+  "channelModelTypeHint": "Digite o nome de um modelo e pressione Enter",
+  "channelModelAdd": "Adicionar modelo",
+  "channelModelsMissing": "Pelo menos um modelo: busque ou adicione um",
+  "channelNeedsAddressAndKey": "Preencha o endpoint e a chave primeiro",
+  "channelAdvanced": "Avançado",
+  "channelAdvancedHint": "Conexão, níveis de modelo, cabeçalho de autenticação, failover, cabeçalhos",
+  "channelTransport": "Conexão",
+  "channelSlots": "Níveis de modelo (Claude Code)",
+  "channelSlotsHint": "O modelo que o Claude Code recebe por nível; vazio usa o padrão",
+  "channelSlotSubagent": "Subagente",
+  "channelSlotFast": "Rápido",
+  "channelOauthFromFile": "Conectado por um arquivo de credenciais local",
+  "channelOauthFromEnv": "Token de uma variável de ambiente",
+  "channelOauthFromKeychain": "Credenciais no keychain do sistema",
+  "channelOauthFromCli": "Conforme informado pela CLI",
+  "channelKeyLost": "O host não tem mais a chave deste canal; digite-a de novo",
+  "channelKeyLostShort": "Chave de API ausente",
+  "channelAuthHeader": "Cabeçalho de autenticação",
+  "channelAuthAuto": "Auto",
+  "channelFallback": "Failover",
+  "channelFallbackHint": "Quando este falha, o gateway tenta estes em sequência, até {count}",
+  "@channelFallbackHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelHeaders": "Cabeçalhos personalizados",
+  "channelHeadersHint": "Enviados ao provedor com cada requisição",
+  "channelExtraEnv": "Ambiente extra",
+  "channelExtraEnvHint": "Adicionado quando um agente ACP ou CLI personalizado inicia",
+  "channelPairAdd": "Adicionar",
+  "channelPairValue": "valor",
+  "channelUsers": "Usar para estes agentes",
+  "channelUsersNote": "Novas conversas dos agentes ativados rodam neste canal; pelo gateway, agentes de outro protocolo também podem usá-lo."
+}

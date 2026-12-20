@@ -1,0 +1,9 @@
+{
+  "@@locale": "pt",
+  "seamsTitle": "Interface no app",
+  "seamsOverlay": "Sobreposição no chat",
+  "seamsOverlayNote": "Fica sobre o chat e sai quando a memória aperta",
+  "seamsSidebarPage": "Entrada na barra lateral",
+  "seamsSettingsPage": "Página de configurações do plugin",
+  "seamsDetailPage": "Extensão de detalhes do plugin"
+}

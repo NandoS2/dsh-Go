@@ -1,0 +1,384 @@
+{
+  "@@locale": "pt",
+  "agentBackendGroup": "Motor do agente",
+  "agentBackendDsh": "DSH",
+  "agentBackendDshSubtitle": "Integrado ao DSH Go",
+  "agentBackendDetecting": "Procurando agentes neste host…",
+  "agentBackendReady": "Pronto",
+  "agentBackendNeedsLogin": "Precisa entrar",
+  "agentBackendNotInstalled": "Não instalado",
+  "agentBackendInstallComponent": "Toque para instalar",
+  "agentBackendInstalling": "Instalando…",
+  "agentBackendInstallFailed": "Falha na instalação: {detail}",
+  "@agentBackendInstallFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendInstalled": "{name} está pronto",
+  "@agentBackendInstalled": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendStale": "Desatualizado",
+  "agentBackendAcp": "ACP",
+  "agentBackendHowToInstall": "Instale {name} neste host",
+  "@agentBackendHowToInstall": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendLoginHint": "{name} não está conectado. Execute-o uma vez no host para entrar, ou siga o pedido dele depois de iniciar uma conversa.",
+  "@agentBackendLoginHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendBusy": "Ainda trabalhando na última mensagem; envie quando terminar",
+  "agentBackendOffline": "Conexão com o host perdida; reconectando",
+  "agentBackendStarting": "Iniciando {name}…",
+  "@agentBackendStarting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendRunning": "Em execução",
+  "agentBackendPlaceholder": "Mensagem para {name}…",
+  "@agentBackendPlaceholder": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendEmptyHint": "{name} executa esta conversa no host e continua mesmo se você sair.",
+  "@agentBackendEmptyHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendHistory": "Sessões anteriores",
+  "agentBackendHistoryTitle": "Sessões do {name}",
+  "@agentBackendHistoryTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendHistoryEmpty": "Nenhuma sessão para continuar ainda",
+  "agentBackendHistoryFailed": "Não foi possível ler as sessões anteriores",
+  "agentBackendDetectFailed": "Não foi possível verificar; toque para tentar de novo",
+  "agentBackendMore": "Mais agentes",
+  "agentBackendUseAnyway": "Usar mesmo assim",
+  "agentOpenTooMany": "O host já está com o máximo de sessões de agente; encerre uma primeiro",
+  "agentOpenNotInstalled": "{name} ainda não está instalado no host; instale e tente de novo",
+  "@agentOpenNotInstalled": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentOpenSignIn": "{name} não está conectado; entre e tente de novo",
+  "@agentOpenSignIn": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentOpenTimeout": "O host não respondeu; tente de novo em instantes",
+  "agentSubmitUnsure": "Não deu para confirmar se esta mensagem foi enviada. Verifique a conversa antes de enviar de novo",
+  "agentProvidersNone": "Nenhum serviço de modelo conectado ainda",
+  "agentProvidersReadyCount": "{count} serviços conectados",
+  "@agentProvidersReadyCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentProvidersConnected": "Conectado",
+  "agentProvidersAccounts": "Entrar com uma conta",
+  "agentProvidersPlan": "Usa um plano que você já paga, sem cobrança separada por uso",
+  "agentProvidersKeys": "Usar uma chave de API",
+  "agentProvidersAll": "Todos os provedores ({count})",
+  "@agentProvidersAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentProvidersCustom": "Endpoint personalizado",
+  "agentProvidersCustomHint": "Uma URL e uma chave de um serviço que fala a API da OpenAI ou da Anthropic",
+  "agentProvidersNote": "Logins e chaves ficam no host e valem para novas conversas",
+  "agentProvidersViaAccount": "Conta",
+  "agentProvidersViaHost": "Configurado no host",
+  "agentProvidersFromHost": "De {source} no host",
+  "@agentProvidersFromHost": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "agentProvidersDisconnectTitle": "Desconectar {name}?",
+  "@agentProvidersDisconnectTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentProvidersDisconnectBody": "O login ou a chave que o host salvou será apagado.",
+  "agentProvidersUnavailable": "Não foi possível ler o login de {name}; instale ou atualize na página Agentes primeiro",
+  "@agentProvidersUnavailable": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentProviderLoginTitle": "Conectar {name}",
+  "@agentProviderLoginTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentProviderStarting": "Preparando…",
+  "agentProviderWorking": "Trabalhando…",
+  "agentProviderOpen": "Abrir página de login",
+  "agentProviderDeviceHint": "Abra a página de login e digite este código",
+  "agentProviderBrowserHint": "Conclua o login no navegador e depois volte",
+  "agentProviderPasteHint": "Depois de entrar, cole aqui o endereço da barra do navegador, ou o código que a página mostra",
+  "agentProviderDone": "{name} conectado",
+  "@agentProviderDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentProviderFailed": "Não foi possível conectar",
+  "agentEndpointsTitle": "Endpoints personalizados",
+  "agentEndpointsSaved": "Endpoints salvos",
+  "agentEndpointsAdd": "Adicionar um endpoint",
+  "agentEndpointsEdit": "Editar endpoint",
+  "agentEndpointsHint": "Um serviço que fala a API da OpenAI ou da Anthropic: sua URL, chave e nomes de modelos",
+  "agentEndpointsNote": "Depois de salvo, os modelos dele aparecem na lista de modelos de uma nova conversa",
+  "agentEndpointName": "Nome",
+  "agentEndpointProtocol": "Tipo de API",
+  "agentEndpointModels": "Modelos",
+  "agentEndpointModelsHint": "Nomes de modelos da documentação do provedor; separe vários por vírgulas",
+  "agentEndpointModelsMissing": "Informe ao menos um nome de modelo",
+  "agentEndpointSaved": "{name} salvo",
+  "@agentEndpointSaved": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "modelChannelsTitle": "Canais de modelo",
+  "modelChannelsSubtitle": "Digite a chave uma vez; todo agente que puder usá-la compartilha",
+  "modelChannelsOf": "Canais de modelo de {name}",
+  "@modelChannelsOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "modelChannelsOneHint": "Novas conversas rodam na conta, ou em um canal abaixo",
+  "modelChannelsManyHint": "Vários canais ao mesmo tempo; escolha o modelo na conversa",
+  "modelChannelsKeys": "Canais de API",
+  "modelChannelsAdd": "Adicionar um canal",
+  "modelChannelsAddHint": "A chave de um provedor, ou seu próprio endpoint e chave",
+  "modelChannelsUnused": "Nenhum agente usa ainda",
+  "modelChannelsAccounts": "No que cada agente roda",
+  "modelChannelsAccountsNote": "Os logins de conta pertencem a cada agente e não podem ser compartilhados; toque para entrar ou trocar.",
+  "modelChannelsAccount": "Login de conta",
+  "modelChannelsAll": "Gerenciar todos os canais",
+  "modelChannelsDshHint": "Canais e assinaturas do próprio DSH",
+  "modelChannelsRunsOn": "Roda em {name}",
+  "@modelChannelsRunsOn": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "modelChannelsCount": "{count} canais",
+  "@modelChannelsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "modelChannelsLoadFailed": "Não foi possível ler os canais de modelo",
+  "modelChannelsUnsupported": "Este host ainda não suporta canais de modelo; atualize-o primeiro",
+  "modelChannelAddresses": "Endereços",
+  "modelChannelOfficial": "endereço oficial",
+  "modelChannelGeminiUrlHint": "Deixe vazio para o endereço do próprio Google",
+  "modelChannelKeyKeep": "Deixe vazio para manter a chave atual ({tail}); uma nova chega a todo agente que a usa",
+  "@modelChannelKeyKeep": {
+    "placeholders": {
+      "tail": {
+        "type": "String"
+      }
+    }
+  },
+  "modelChannelUsers": "Quem usa",
+  "modelChannelNoUsers": "Do jeito que está, nenhum agente pode usar este canal ainda",
+  "modelChannelSwitches": "Ativado, as novas conversas dele rodam neste canal",
+  "modelChannelDshNote": "O DSH guarda as próprias chaves: para ativar isto, digite a chave acima de novo primeiro",
+  "modelChannelDshNeedsKey": "Digite a chave de novo para entregá-la ao DSH",
+  "modelChannelGiveFailed": "Salvo, mas não foi possível entregar para {names}",
+  "@modelChannelGiveFailed": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "modelChannelModelsWait": "Listados automaticamente assim que o endereço e a chave forem informados",
+  "modelChannelModelsFound": "{count} modelos encontrados. Toque em Escolher para selecionar os que usar",
+  "@modelChannelModelsFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "modelChannelModelsChoose": "Escolher",
+  "modelChannelModelsUse": "Usar estes {count}",
+  "@modelChannelModelsUse": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "modelChannelModelsDefaultHint": "O aceso é o modelo padrão. Toque em outro para trocar",
+  "modelChannelModelsManual": "Não foi possível listar os modelos ({reason}). Digite os nomes, separados por vírgulas",
+  "@modelChannelModelsManual": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "modelChannelModelsPick": "Escolha os modelos a usar",
+  "modelChannelRemove": "Apagar canal",
+  "modelChannelRemoveBody": "Ele é retirado de todo agente que o usa; eles voltam para o login de conta.",
+  "agentSettingsChannels": "Canais de modelo",
+  "agentOpenGone": "O host não tem mais esta sessão; inicie uma nova conversa",
+  "agentSessionEnded": "Esta sessão parou no host; sua próxima mensagem a retoma",
+  "agentOpeningSession": "Abrindo a sessão",
+  "agentAsleep": "Dormindo",
+  "agentWaking": "Despertando",
+  "agentLoginTitle": "Entrar em {name}",
+  "@agentLoginTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentLoginChecking": "Verificando login…",
+  "agentLoginSignedIn": "{name} está conectado neste host",
+  "@agentLoginSignedIn": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentLoginStarting": "Gerando um código de login…",
+  "agentLoginEnterCode": "Entre no navegador e depois digite este código",
+  "agentLoginTapToCopy": "Toque para copiar",
+  "agentLoginOpenPage": "Abrir página de login",
+  "agentLoginOnHost": "{name} faz login no host: execute este comando num terminal lá.",
+  "@agentLoginOnHost": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentLoginBusy": "Outro login ainda não terminou",
+  "agentLoginExpired": "O código expirou. Tente de novo.",
+  "agentLoginFailed": "O login não foi concluído",
+  "agentBackendChecking": "Verificando…",
+  "agentBackendBroken": "Verificação falhou",
+  "agentBackendNeedsComponent": "CLI encontrada · precisa de componente",
+  "agentScanRescan": "Verificar de novo",
+  "agentScanRescanning": "Verificando…",
+  "agentScanCliGroup": "CLI e caminho",
+  "agentScanExecutablePath": "Caminho do executável",
+  "agentScanSourceOverride": "Caminho personalizado",
+  "agentScanSourceEnv": "Ambiente",
+  "agentScanSourceNative": "Instalação nativa",
+  "agentScanOffPathTag": "Fora do PATH",
+  "agentScanOffPathHint": "Encontrada numa pasta padrão de ferramentas fora do PATH do terminal. O DSH Go ainda pode executá-la diretamente.",
+  "agentScanNeedsComponentHint": "A CLI do {name} está instalada; instale o componente de runtime para usá-la no DSH Go.",
+  "@agentScanNeedsComponentHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentScanInstallComponent": "Instalar componente",
+  "agentScanBrokenFallback": "O binário foi encontrado, mas a verificação falhou. Verifique de novo ou defina o caminho do executável abaixo.",
+  "agentScanCustomPath": "Caminho personalizado da CLI",
+  "agentScanAutoDetect": "Detectar automaticamente",
+  "agentScanCustomPathHint": "Informe o caminho completo do executável. Deixe vazio para voltar à detecção automática.",
+  "agentScanBrowseFile": "Procurar",
+  "agentScanSaveAndCheck": "Salvar e verificar",
+  "agentScanResetAuto": "Voltar à detecção automática",
+  "agentScanPathSaved": "Caminho da CLI atualizado",
+  "agentScanPathReset": "Detecção automática restaurada",
+  "agentScanManualConfig": "Configurar caminho do motor",
+  "agentScanManualConfigHint": "Defina o caminho do executável neste host para Claude, Codex e outros",
+  "agentWslTitle": "WSL",
+  "agentWslScanToggle": "Procurar CLIs no WSL",
+  "agentWslNoAutoWake": "Só distribuições em execução são verificadas. Distribuições suspensas mostram o último instantâneo e não são acordadas automaticamente.",
+  "agentWslRunning": "Em execução",
+  "agentWslAsleep": "Suspensa · em cache",
+  "agentWslNoClis": "Nenhuma CLI de agente encontrada",
+  "agentWslNoDistros": "Nenhuma distribuição WSL encontrada",
+  "agentWslFoundIn": "Encontrado no WSL",
+  "agentWslToggleFailed": "Não foi possível atualizar a verificação do WSL: {detail}",
+  "@agentWslToggleFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "agentStartupTitle": "Agente inicial padrão",
+  "agentStartupSubtitle": "Motor aberto ao iniciar o app",
+  "agentStartupNote": "Salvo por host. Trocar de conversa ou abrir o histórico não sobrescreve isto.",
+  "agentStartupLastUsed": "Seguir o último usado",
+  "agentStartupLastUsedSubtitle": "Reabre o último motor que você usou",
+  "agentStartupUnavailable": "Não detectado no momento"
+}

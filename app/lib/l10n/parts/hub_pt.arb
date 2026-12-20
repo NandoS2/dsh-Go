@@ -1,0 +1,386 @@
+{
+  "@@locale": "pt",
+  "hubSessionDetails": "Detalhes da conversa",
+  "hubTerminal": "Terminal",
+  "hubSessionNoTurns": "Nenhum turno concluído ainda",
+  "hubSessionElapsed": "Tempo",
+  "hubSessionSteps": "Etapas",
+  "hubSessionChangedFiles": "Arquivos alterados",
+  "hubSessionTrajectoryHint": "Etapas e tempo de cada turno aparecem aqui",
+  "hubSessionLoadEarlier": "Carregar turnos anteriores",
+  "hubSessionShowInChat": "Mostrar na conversa",
+  "hubSessionShowSteps": "Mostrar etapas",
+  "hubSessionError": "Erro",
+  "hubSessionInterrupted": "Interrompido",
+  "hubSessionOutputLimit": "Limite de saída atingido",
+  "hubSessionNoChanges": "Nenhum arquivo alterado ainda",
+  "hubSessionShellChangesHint": "Arquivos alterados por comandos de shell não aparecem aqui",
+  "hubSessionChanges": "Alterações da conversa",
+  "hubSessionChangesNote": "Inclui apenas alterações feitas com as ferramentas write e edit no histórico carregado",
+  "hubSessionNoGoal": "Nenhuma meta ou tarefa ainda",
+  "hubSessionGoalHint": "A IA lista tarefas para tarefas complexas. Acompanhe o progresso aqui",
+  "hubSessionGoal": "Meta",
+  "hubSessionPlanMode": "Modo de planejamento",
+  "hubSessionPlanSwitching": "Trocando modo de planejamento",
+  "hubSessionPlanHint": "A IA planeja primeiro, sem alterar arquivos",
+  "hubSessionTodos": "Tarefas",
+  "hubSessionNotStarted": "Não iniciado",
+  "hubSessionTokenSpeed": "tokens/s",
+  "hubSessionTurnUsage": "Uso por turno",
+  "hubSessionNoSubagents": "Nenhum subagente enviado",
+  "hubSessionDelegations": "Histórico de delegações",
+  "hubTabTrajectory": "Trajetória",
+  "hubTabChanges": "Alterações",
+  "hubTabFiles": "Arquivos",
+  "hubTabProgress": "Progresso",
+  "hubTabContext": "Contexto",
+  "hubTabSubagents": "Subagentes",
+  "hubTabJobs": "Tarefas",
+  "hubSessionJobs": "Tarefas",
+  "hubPlugins": "Plugins",
+  "hubSettingsFullAccessTitle": "Ativar Acesso total?",
+  "hubSettingsFullAccessBody": "A IA não perguntará antes de executar comandos ou alterar arquivos.",
+  "hubSettingsStorageTitle": "Permitir que a IA acesse arquivos do celular?",
+  "hubSettingsStorageAllow": "Permitir acesso",
+  "hubSettingsStorageDenied": "O acesso ao armazenamento não foi concedido. Permita “Acesso a todos os arquivos” para o DSH Go nas configurações do sistema e tente de novo.",
+  "hubSettingsRestartRequired": "Entra em vigor após reiniciar o motor",
+  "hubSettingsRestartNow": "Reiniciar agora",
+  "hubSettingsInterface": "Interface",
+  "hubSettingsChat": "Conversa",
+  "hubSettingsAutoCommands": "Executar comandos automaticamente",
+  "hubSettingsPhoneFiles": "Acessar arquivos do celular",
+  "hubSettingsPhoneFilesHint": "A IA pode ler e gravar no armazenamento do celular",
+  "hubSettingsVisualReplies": "Respostas visuais",
+  "hubSettingsVisualRepliesHint": "Gráficos, comparações e opções tocáveis",
+  "hubSettingsPhoneControl": "Controle do celular",
+  "hubSettingsPhoneControlHint": "Vê sua tela e toca por você",
+  "hubSettingsPreferences": "Preferências pessoais",
+  "hubSettingsAppearance": "Aparência",
+  "hubSettingsChatTextSize": "Tamanho do texto da conversa",
+  "hubSettingsCollapseSteps": "Recolher etapas ao concluir",
+  "hubSettingsCollapseStepsHint": "Agrupa raciocínio e chamadas de ferramenta em uma linha",
+  "hubSettingsWebPhoneLayout": "Layout de celular na Web",
+  "hubSettingsWebPhoneLayoutHint": "Adapta o DSH Web às telas de celular",
+  "hubSettingsEngineExtensions": "Motor e extensões",
+  "hubSettingsEngine": "Motor local",
+  "hubSettingsProviders": "Modelos",
+  "hubSettingsEngineSettings": "Parâmetros do motor",
+  "hubSettingsShareConfig": "Compartilhar configuração",
+  "hubSettingsAllFeatures": "Todos os recursos",
+  "hubSettingsAbout": "Sobre",
+  "hubSettingsCommunity": "Comunidade",
+  "hubSettingsLicenses": "Licenças de código aberto",
+  "hubSettingsAccount": "Conta DeepSeek",
+  "hubSettingsSigningIn": "Entrando…",
+  "hubSettingsInvalidKey": "Chave de API inválida. Não é possível verificar o saldo",
+  "hubSettingsNoApiKey": "Nenhuma chave de API definida",
+  "hubSettingsApiKeyHint": "Adicione uma chave de API para começar a conversar",
+  "hubSettingsSignInAccount": "Entrar na DeepSeek",
+  "hubSettingsOrApiKey": "Ou adicione uma chave de API",
+  "hubPluginShare": "Compartilhar plugin",
+  "hubPluginDetails": "Detalhes do plugin",
+  "hubPluginFeatured": "Escolha do editor",
+  "hubPluginWebOnly": "Só na Web",
+  "hubPluginStars": "Estrelas",
+  "hubPluginSource": "Origem",
+  "hubPluginInstalledVersion": "Versão instalada",
+  "hubPluginRequiresDsh": "Requer DSH",
+  "hubPluginPackageName": "Nome do pacote",
+  "hubPluginHomepage": "Página inicial",
+  "hubPluginRepository": "Repositório",
+  "hubPluginManageTitle": "Gerenciar plugin",
+  "hubPluginManage": "Gerenciar",
+  "hubPluginSafeModeInstall": "Não é possível instalar no Modo seguro",
+  "hubPluginInstallCommand": "Obter comando de instalação",
+  "hubPluginInstallComputer": "Instalar no computador",
+  "hubPluginInstalling": "Instalando…",
+  "hubPluginAllowBuilds": "Permitir scripts e tentar de novo",
+  "hubPluginRetryInstall": "Tentar instalar novamente",
+  "hubPluginOfficial": "Oficial do DSH",
+  "hubPluginNotLoaded": "Não foi possível carregar",
+  "hubPluginComponents": "Componentes",
+  "hubPluginSafeModeRemove": "Não é possível desinstalar no Modo seguro",
+  "hubPluginRemoveCommand": "Obter comando de desinstalação",
+  "hubPluginRemoveComputer": "Desinstalar no computador",
+  "hubPluginUninstall": "Desinstalar",
+  "hubSessionTurns": "{count, plural, =1{1 turno} other{{count} turnos}}",
+  "hubSessionTurnsRunning": "{count, plural, =1{1 turno · Em andamento} other{{count} turnos · Em andamento}}",
+  "hubSessionStepCount": "{count, plural, =1{1 etapa} other{{count} etapas}}",
+  "hubSessionWaitTime": "Esperou {duration} por você",
+  "hubSessionTurn": "Turno {turn}",
+  "hubSessionFileCount": "{count, plural, =1{1 arquivo alterado} other{{count} arquivos alterados}}",
+  "hubSessionEditCount": "{count, plural, =1{Editado uma vez} other{Editado {count} vezes}}",
+  "hubSessionTurnOf": "Turno {turn} / {total}",
+  "hubSessionCacheHit": "{percent} em cache",
+  "hubSessionBlocked": "Bloqueado",
+  "hubSessionBlockedReason": "Bloqueado: {reason}",
+  "hubSessionTodoSemantics": "{content}, {status}",
+  "hubSettingsStorageBody": "A IA pode ler e alterar suas fotos, downloads e documentos. O motor reinicia uma vez.",
+  "hubSettingsBalance": "Saldo {amount}",
+  "hubSettingsBalanceLow": "Saldo {amount} · Saldo baixo",
+  "hubSettingsAccountSemantics": "Conta: {title}, {subtitle}",
+  "hubSettingsHostSemantics": "Host remoto: {name}, {status}",
+  "hubSettingsApiKey": "Chave de API da DeepSeek",
+  "hubPluginBrowserFailed": "Não foi possível abrir o navegador. Acesse {address} manualmente",
+  "hubPluginYearMonth": "{month, select, 1{Jan} 2{Fev} 3{Mar} 4{Abr} 5{Mai} 6{Jun} 7{Jul} 8{Ago} 9{Set} 10{Out} 11{Nov} 12{Dez} other{{month}}} {year}",
+  "hubPluginUpdateTo": "Atualizar para {version}",
+  "hubPluginInstallOn": "Instalar em {host}",
+  "hubPluginComponentCount": "{count, plural, =1{1 componente} other{{count} componentes}}",
+  "hubPluginComponentSeparator": ", ",
+  "hubGroupAi": "IA",
+  "hubGroupCapabilities": "Recursos",
+  "hubGroupGeneral": "Geral",
+  "hubGroupHosts": "Hosts",
+  "hubGroupHelp": "Ajuda e sobre",
+  "hubPersonalization": "Personalização",
+  "hubPersonalizationAboutYou": "Sobre você",
+  "hubPersonalizationReplies": "Respostas",
+  "hubPersonalizationWorkStyle": "Estilo de trabalho",
+  "hubPrivacy": "Privacidade e compartilhamento",
+  "hubPrivacySharing": "Compartilhamento",
+  "hubInterfaceHome": "Início",
+  "hubInterfaceWebHint": "O app web do próprio DSH",
+  "hubInterfaceOpenWeb": "Abrir o app web",
+  "hubInterfacePhoneLayout": "Layout de celular",
+  "hubTableTint": "Tom das tabelas",
+  "hubTableTintFollow": "Tema",
+  "hubTableTintFill": "Com tom",
+  "hubTableTintNone": "Simples",
+  "hubTableTintFillHint": "Linhas alternadas, mais fácil de ler tabelas longas",
+  "hubTableTintFollowHint": "Só o cabeçalho tem tom, o corpo segue a resposta",
+  "hubTableTintNoneHint": "Só linhas de grade, o mais leve",
+  "hubAbout": "Sobre o DSH Go",
+  "hubAboutAuthor": "Autor original do DSH Go",
+  "hubAboutWebsite": "Site pessoal",
+  "hubAboutBilibili": "Perfil no Bilibili",
+  "hubAboutX": "Perfil no X",
+  "hubAboutGithub": "Perfil no GitHub",
+  "hubAboutNewVersion": "Atualização disponível",
+  "hubValueSet": "Definido",
+  "hubValueOff": "Desativado",
+  "hubValueOneStep": "Falta um passo",
+  "hubValueAllowed": "Permitido",
+  "hubValueNeedsSetup": "Configurar",
+  "hubValueHosts": "{count, plural, =1{1 host} other{{count} hosts}}",
+  "@hubValueHosts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hubValueNoHosts": "Nenhum",
+  "hubValuePlugins": "{count, plural, =1{1 plugin} other{{count} plugins}}",
+  "@hubValuePlugins": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hubEngineStartup": "Inicialização",
+  "hubThemeLightDark": "Claro e escuro",
+  "hubPermissionPhone": "Celular",
+  "hubPermissionPhoneConfirm": "Confirmação do controle do celular",
+  "hubHardwareEnterSends": "Enviar com Enter do teclado físico",
+  "hubHardwareEnterSendsHint": "Quando ativado, Shift+Enter insere uma nova linha. O teclado na tela mantém quebras de linha; Ctrl/⌘+Enter sempre envia.",
+  "hubQuickPanel": "Atalhos com deslizar à esquerda",
+  "hubQuickPanelSwipe": "Abrir com deslizar à esquerda",
+  "hubQuickPanelSwipeHint": "Deslize da direita para a esquerda sobre a conversa. Blocos de código, tabelas e outros conteúdos que rolam na horizontal não são afetados.",
+  "hubQuickPanelItems": "O que ele lista",
+  "hubQuickPanelItemsNone": "Nada escolhido: deslizar à esquerda não o abre",
+  "easterEggKnockHint": "{remaining, plural, =1{Falta 1 batida} other{Faltam {remaining} batidas}}",
+  "@easterEggKnockHint": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "easterEggKeepsakePill": "{unlocked}/{total} lembranças",
+  "@easterEggKeepsakePill": {
+    "placeholders": {
+      "unlocked": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "easterEggTicketEyebrow": "SONAR DE ALTO-MAR · CANAL OCULTO",
+  "easterEggTicketTitle": "Você encontrou a porta sob a chaminé",
+  "easterEggTicketBody": "Obrigado por tocar até aqui embaixo. O DSH Go é um pequeno peixe-voador nadando dentro do seu celular — que ele ajude a transformar suas ideias mais loucas em realidade.",
+  "easterEggTicketFirstEcho": "Primeiro eco",
+  "easterEggTicketHull": "Casco",
+  "easterEggTicketBadges": "Lembranças",
+  "easterEggOpenCabinet": "Abrir caixa de lembranças",
+  "easterEggKeepTicket": "Guardar passe",
+  "easterEggCabinetTitle": "Lembranças do alto-mar",
+  "easterEggCabinetSubtitle": "Marcas discretas da viagem, prontas para futuros cartões do peixe-voador",
+  "easterEggViewTicket": "Ver cartão de embarque",
+  "easterEggBadgeUnlit": "Apagada",
+  "easterEggBadgeKnockerTitle": "Batedor da Chaminé",
+  "easterEggBadgeKnockerDesc": "Dez batidas no nome do autor acordaram um eco chaminé abaixo",
+  "easterEggBadgeNightTitle": "Vigia Noturno",
+  "easterEggBadgeNightDesc": "Sintonizou o alto-mar nas horas tranquilas após a meia-noite",
+  "easterEggBadgeNightHint": "Dica: Visite aqui entre meia-noite e 5:00",
+  "easterEggBadgeCabinTitle": "Confidente da Cabine",
+  "easterEggBadgeCabinDesc": "Alguém mora na Cabine da Companhia para dividir o segredo",
+  "easterEggBadgeCabinHint": "Dica: Convide alguém para a Cabine da Companhia e ouça o que ela diz",
+  "easterEggBadgeVoyagerTitle": "Viajante do Horizonte",
+  "easterEggBadgeVoyagerDesc": "Visitou a costa do chimneys.ai ou vinculou um host distante",
+  "easterEggBadgeVoyagerHint": "Dica: Visite chimneys.ai acima ou adicione um host remoto",
+  "easterEggBadgeWorkshopTitle": "Criador da Oficina",
+  "easterEggBadgeWorkshopDesc": "Sua criação está no ar na Oficina para outros capitães aproveitarem",
+  "easterEggBadgeWorkshopHint": "Dica: Publique uma criação aprovada na Oficina",
+  "stargazerBadgeTitle": "Observador de Estrelas",
+  "stargazerBadgeDesc": "Acendeu uma estrela para o DSH Go no GitHub · Gravado para @{login}",
+  "@stargazerBadgeDesc": {
+    "placeholders": {
+      "login": {
+        "type": "String"
+      }
+    }
+  },
+  "stargazerBadgeHint": "Dica: Dê uma estrela ao DSH Go no GitHub e verifique na página Sobre para forjar esta medalha dourada",
+  "stargazerInviteEyebrow": "OBSERVADOR DE ESTRELAS · MEDALHA DE LEMBRANÇA",
+  "stargazerInviteTitle": "Etiqueta Pixel do Observador",
+  "stargazerInviteBody": "Dê uma estrela no GitHub para incrustar a estrela dourada e carimbar o verso",
+  "stargazerInviteAction": "Inspecionar",
+  "stargazerPlaqueEyebrow": "ETIQUETA DO OBSERVADOR",
+  "stargazerPlaqueTitle": "Toque para inspecionar em 3D",
+  "stargazerTiltHint": "Arraste 360° para inspecionar · Vire para ver o carimbo do verso",
+  "stargazerSheetTitle": "Inspecionar etiqueta",
+  "stargazerInspectFront": "Frente",
+  "stargazerInspectBack": "Verso",
+  "stargazerInspectZoom": "Macro",
+  "stargazerSheetLead": "Cada estrela no GitHub é um farol que guia este pequeno peixe-voador mais longe no mar. Verifique com acesso de leitura e escopo zero ao GitHub para gravar seu nome para sempre.",
+  "stargazerSignInTitle": "Conecte o GitHub para verificar a estrela",
+  "stargazerSignInLead": "Lê apenas seu perfil público e o status público de estrela (sem escopos de repositório ou escrita).",
+  "stargazerVerifySignedIn": "Verificar @{login} e forjar medalha",
+  "@stargazerVerifySignedIn": {
+    "placeholders": {
+      "login": {
+        "type": "String"
+      }
+    }
+  },
+  "stargazerConnectAndVerify": "Conectar GitHub e verificar",
+  "stargazerOpenRepo": "Dar estrela ao DSH Go no GitHub",
+  "stargazerChecking": "Verificando a estrela no GitHub de @{login}…",
+  "@stargazerChecking": {
+    "placeholders": {
+      "login": {
+        "type": "String"
+      }
+    }
+  },
+  "stargazerNotYetStarred": "Conectado como @{login}, mas nenhuma estrela encontrada no repositório ainda. Dê a estrela abaixo e toque em Verificar de novo para forjar sua medalha!",
+  "@stargazerNotYetStarred": {
+    "placeholders": {
+      "login": {
+        "type": "String"
+      }
+    }
+  },
+  "stargazerVerifyAgain": "Dei a estrela — verificar de novo",
+  "stargazerNetworkError": "Não foi possível acessar o GitHub agora. Tente de novo em instantes.",
+  "stargazerUnconfigured": "O login pelo GitHub não está configurado nesta versão.",
+  "stargazerForgedTitle": "Sua Medalha de Estrela Dourada está forjada",
+  "stargazerForgedBody": "Exibida permanentemente em Sobre e na sua Caixa de Lembranças — e alguém na Cabine da Companhia tem um agradecimento esperando por você.",
+  "stargazerEngravedAccount": "Gravada para",
+  "stargazerEngravedDate": "Estrela em",
+  "stargazerSwitchAccount": "Trocar conta do GitHub",
+  "whaleIslandTitle": "Ilha da Baleia · Cabine 3D",
+  "whaleIslandNumberedTitle": "Ilha da Baleia #{serialNo}",
+  "@whaleIslandNumberedTitle": {
+    "placeholders": {
+      "serialNo": {
+        "type": "int"
+      }
+    }
+  },
+  "whaleIslandCardLitPendingSubtitle": "A luz quente está acesa · Sincronize o número global da sua ilha",
+  "whaleIslandOneTapStarCta": "Dê estrela no GitHub e resgate sua ilha",
+  "whaleIslandVerifyNowSignedIn": "Já deu a estrela? Verifique @{login}",
+  "@whaleIslandVerifyNowSignedIn": {
+    "placeholders": {
+      "login": {
+        "type": "String"
+      }
+    }
+  },
+  "whaleIslandVerifyNowConnect": "Já deu a estrela? Conecte o GitHub para resgatar",
+  "whaleIslandReturnGuideSignedIn": "Volte aqui depois de dar a estrela — vamos verificar e gravar seu número automaticamente",
+  "whaleIslandReturnGuideSignIn": "Depois de dar a estrela, conecte o GitHub em um passo para resgatar seu número exclusivo",
+  "whaleIslandDaysTogether": "{days, plural, =1{1 dia juntos} other{{days} dias juntos}}",
+  "@whaleIslandDaysTogether": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "whaleIslandMoodNight": "Noite",
+  "whaleIslandMoodSunset": "Pôr do sol",
+  "whaleIslandMoodMorning": "Manhã",
+  "whaleIslandCamOverview": "Visão geral",
+  "whaleIslandCamWhale": "Baleia",
+  "whaleIslandCamPlaque": "Placa",
+  "whaleIslandSyncNumber": "Sincronizar número da ilha",
+  "whaleIslandSyncingNumber": "Resgatando o número global da sua ilha…",
+  "whaleIslandClaimSyncError": "Sua estrela foi verificada! Não foi possível acessar o registro das ilhas agora — toque em Sincronizar número da ilha quando quiser para resgatar seu número sequencial.",
+  "whaleIslandClaimUnauthorized": "Seu login no GitHub expirou. Reconecte o GitHub para sincronizar o número da sua ilha.",
+  "whaleIslandStageLoading": "Acendendo a luz da cabine 3D…",
+  "whaleIslandStageUnavailable": "Não foi possível carregar a cena 3D da Ilha da Baleia agora. Tente de novo.",
+  "whaleIslandZeroScopeNote": "Escopo de escrita zero · Verifica apenas o status público de estrela",
+  "whaleIslandUnlockCelebration": "Bem-vindo de volta, guardião da Ilha da Baleia #{serialNo}",
+  "@whaleIslandUnlockCelebration": {
+    "placeholders": {
+      "serialNo": {
+        "type": "int"
+      }
+    }
+  },
+  "whaleIslandStatsScarcity": "{claimed} observadores instalados · Próximo Nº {nextSerial}",
+  "@whaleIslandStatsScarcity": {
+    "placeholders": {
+      "claimed": {
+        "type": "int"
+      },
+      "nextSerial": {
+        "type": "String"
+      }
+    }
+  },
+  "whaleIslandSettingsEntryTitle": "Ilha da Baleia · Diorama 3D",
+  "whaleIslandSettingsEntryUnlit": "Dê a estrela para resgatar seu próprio número",
+  "whaleIslandEntryValueUnlit": "Dê a estrela para resgatar",
+  "whaleIslandSettingsEntryLit": "Ilha #{serial} · Entrar no diorama 360°",
+  "@whaleIslandSettingsEntryLit": {
+    "placeholders": {
+      "serial": {
+        "type": "int"
+      }
+    }
+  },
+  "whaleIslandStarPromptCardTitle": "Dê a estrela para resgatar seu diorama 3D numerado e exclusivo",
+  "whaleIslandStarPromptCardSub": "829.440 quartos exclusivos · Placa de número em relevo",
+  "whaleIslandStarPromptPreviewBtn": "Ver 3D",
+  "whaleIslandPosterBtn": "Cartão",
+  "whaleIslandPosterTitle": "Cartão da Ilha da Baleia",
+  "whaleIslandPosterSave": "Salvar em Fotos",
+  "whaleIslandPosterShare": "Compartilhar cartão",
+  "whaleIslandPosterSaved": "Salvo em Fotos",
+  "whaleIslandPosterSaveFailed": "Não foi possível salvar — tente compartilhar pelo sistema",
+  "whaleIslandPosterUnlitHint": "Dê uma estrela ao DSH Go para receber seu número",
+  "whaleIslandCardUnnumbered": "Ilha da Baleia · sem número",
+  "whaleIslandCardPalette": "Cores do cartão",
+  "whaleIslandCardVerseCreamStudio": "Luz de tarde na tela.\nNada tem pressa.",
+  "whaleIslandCardVerseMidnightGalaxy": "No fundo da noite,\nas estrelas e a luz ainda estão acordadas.",
+  "whaleIslandCardVerseForestLetter": "No meio de uma carta,\nas árvores lá fora ficaram um pouco mais verdes.",
+  "whaleIslandCardVerseSunsetAmber": "Quando o sol se pôs,\na casinha se iluminou.",
+  "whaleIslandCardVerseDeepseaCabin": "Lá fora, o mar profundo.\nAqui dentro, uma luz quente.",
+  "whaleIslandCardVerseSakuraLoft": "O chá quase frio,\nas flores ainda caindo."
+}

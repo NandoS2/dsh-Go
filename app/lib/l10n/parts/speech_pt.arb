@@ -1,0 +1,141 @@
+{
+  "@@locale": "pt",
+  "speechReadAloud": "Ler em voz alta",
+  "speechReadAloudStop": "Parar de ler",
+  "speechReadSection": "Leitura em voz alta",
+  "speechReadFooter": "Usado pelo botão de leitura em voz alta nas respostas, pela sala de companhia e pelas chamadas de voz.",
+  "speechVoiceTitle": "Voz de leitura",
+  "speechVoiceHello": "Olá, esta é a voz de leitura.",
+  "speechVoiceDeepseek": "DeepSeek",
+  "speechVoiceDeepseekHint": "Cobra primeiro sua conta DeepSeek e, se não houver, usa sua chave de API nas Configurações. Sem configuração",
+  "speechVoiceDeepseekFooter": "Cobrado por caractere lido (veja os preços na plataforma DeepSeek). Blocos de código, tabelas e links são ignorados.",
+  "speechVoiceStella": "Stella (feminina)",
+  "speechVoiceTide": "Tide (masculina)",
+  "speechVoiceStellaShort": "Stella",
+  "speechVoiceTideShort": "Tide",
+  "speechVoiceFollow": "Igual à leitura em voz alta",
+  "speechVoiceFollowHint": "Usa a voz em Configurações › Voz",
+  "speechNotSetUp": "Nenhuma voz de leitura definida—confira Configurações › Voz",
+  "speechNoCredential": "Entre no DeepSeek ou adicione uma chave de API nas Configurações primeiro",
+  "speechAccountUnusable": "Sua conta DeepSeek não pode usar voz diretamente.\\nAdicione uma chave de API nas Configurações.",
+  "speechSignIn": "A conta DeepSeek não pode usar fala (login expirado ou chave de API necessária). Entre de novo ou adicione uma chave de API",
+  "speechUnauthorized": "A chave de API do DeepSeek foi recusada. Verifique-a nas Configurações",
+  "speechBalance": "Saldo DeepSeek insuficiente",
+  "speechRateLimited": "Muitas solicitações. Tente de novo em instantes",
+  "speechNothingToRead": "Esta resposta não tem texto para ler",
+  "speechNotHeard": "Não entendi. Repita",
+  "speechTooLong": "Essa gravação é longa demais. Tente em partes menores",
+  "speechBusy": "O serviço de fala está ocupado. Tente de novo em instantes",
+  "speechNetwork": "Não foi possível acessar o serviço de fala. Verifique a rede",
+  "speechReadFailed": "Não foi possível ler em voz alta",
+  "speechListenFailed": "Não foi possível reconhecer",
+  "speechCloudNotice": "O áudio é enviado ao DeepSeek. Mude para o modelo de voz para mantê-lo no dispositivo.",
+  "speechCloudNotSetUp": "Nenhum serviço de reconhecimento na nuvem configurado",
+  "speechCallTile": "Chamada de voz",
+  "speechCallSection": "Chamadas de voz",
+  "speechCallFooter": "Numa chamada, faça uma pausa após falar e a fala é enviada; a resposta é lida enquanto é escrita.",
+  "speechCallBargeIn": "Interromper falando",
+  "speechCallBargeInHint": "Quando você fala por cima da IA, ela fica quieta; um “sim” deixa continuar, qualquer outra coisa a interrompe",
+  "speechCallSpoken": "Respostas faladas",
+  "speechCallSpokenHint": "A primeira mensagem da chamada pede respostas curtas e conversacionais",
+  "speechCallSpeaker": "Viva-voz por padrão",
+  "speechCallSpeakerHint": "Fones de ouvido sempre têm prioridade quando conectados",
+  "speechCallHint": "(Esta é uma chamada de voz; o que digo vem por reconhecimento de fala. Responda de forma breve e conversacional, sem Markdown, listas, tabelas ou blocos de código.)",
+  "speechCallCutNote": "(Interrompi você em “{heard}”; não ouvi o resto.)",
+  "@speechCallCutNote": {
+    "placeholders": {
+      "heard": {
+        "type": "String"
+      }
+    }
+  },
+  "speechCallCutEarly": "(Interrompi você antes de dizer algo; não ouvi essa resposta.)",
+  "speechCallCue": "Som de pensamento",
+  "speechCallCueHint": "Um som suave quando a resposta demora a começar",
+  "speechCallBackground": "Manter chamada em segundo plano",
+  "speechCallBackgroundHint": "Continue a conversa ao trocar de app ou bloquear a tela; termina se for desativado ou restringido pelo sistema",
+  "speechLiveSection": "Legendas ao vivo",
+  "speechLiveName": "Reconhecedor de streaming",
+  "speechLiveSystemName": "Reconhecedor do sistema (mandarim)",
+  "speechLiveSystemReadyNote": "Fornecido pelo HarmonyOS, sem modelo para baixar; as chamadas o usam automaticamente",
+  "speechLiveSystemBusy": "Em uso",
+  "speechLiveSystemBusyNote": "Entrada de voz ou outro reconhecimento está usando; toque em Tentar de novo quando terminar",
+  "speechLiveSystemFailedNote": "O reconhecimento do sistema não está disponível neste telefone agora: {reason}",
+  "@speechLiveSystemFailedNote": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "speechLiveSystemFooter": "Legendas ao vivo e interrupção por fala rodam localmente no HarmonyOS.\\n\\nTexto enviado à IA ainda usa o reconhecedor acima (a nuvem envia o áudio).",
+  "speechLiveAbsentNote": "Mostra as palavras enquanto você fala e reage mais rápido quando você interrompe. Cerca de {mb}, roda localmente no seu telefone",
+  "@speechLiveAbsentNote": {
+    "placeholders": {
+      "mb": {
+        "type": "String"
+      }
+    }
+  },
+  "speechLiveReadyNote": "Usando {mb}. As chamadas o usam automaticamente",
+  "@speechLiveReadyNote": {
+    "placeholders": {
+      "mb": {
+        "type": "String"
+      }
+    }
+  },
+  "speechLiveBlocked": "Desligado",
+  "speechLiveBlockedNote": "As legendas ao vivo travaram neste telefone e foram desativadas (as chamadas ainda funcionam). Exclua e baixe de novo para tentar.",
+  "speechLiveFooter": "Legendas ao vivo e interrupção por fala rodam no dispositivo.\\n\\nTexto enviado à IA ainda usa o reconhecedor acima (a nuvem envia o áudio).",
+  "speechLiveDeleteTitle": "Excluir o reconhecedor de streaming?",
+  "speechLiveDeleteBody": "As chamadas deixarão de mostrar legendas ao vivo. Você pode baixá-lo de novo a qualquer momento.",
+  "speechCallStarting": "Conectando",
+  "speechCallListening": "Ouvindo",
+  "speechCallHearing": "Você está falando",
+  "speechCallThinking": "Pensando",
+  "speechCallSpeaking": "Falando. Toque na luz para pular",
+  "speechCallMuted": "Sem áudio",
+  "speechCallEnded": "Chamada encerrada",
+  "speechCallEndPermission": "Sem permissão de microfone",
+  "speechCallEndMicrophone": "O microfone está ocupado ou não pode ser aberto",
+  "speechCallEndNoRecognizerSignedIn": "Não é possível reconhecer o áudio da chamada: sua conta conectada não pode pagar pela fala do DeepSeek nesta conexão (DSH mais antigo ou via DSH Remote).\\n\\nAdicione uma chave de API do DeepSeek nas Configurações ou baixe o modelo de voz em Configurações › Voz.",
+  "speechCallEndNoRecognizer": "As chamadas precisam de reconhecimento de fala: entre no DeepSeek, adicione uma chave de API ou baixe o modelo de voz.",
+  "speechCallEndBackground": "As chamadas terminam quando o app vai para segundo plano",
+  "speechCallEndFailed": "A gravação falhou; a chamada foi encerrada",
+  "speechCallSendFailed": "Não foi enviado. Repita",
+  "speechCallSkipHint": "Pular esta resposta",
+  "speechCallTranscript": "Legendas",
+  "speechCallTranscriptHint": "Tudo o que foi dito nesta chamada",
+  "speechCallTranscriptEmpty": "Nada dito ainda. O que vocês dois dizem é registrado aqui, linha por linha.",
+  "speechCallTranscriptCut": "Você interrompeu aqui",
+  "speechCallMute": "Silenciar",
+  "speechCallUnmute": "Reativar áudio",
+  "speechCallHangUp": "Desligar",
+  "speechCallSpeakerOn": "Viva-voz",
+  "speechCallEarpiece": "Fone",
+  "speechBackdropTitle": "Fundo da chamada",
+  "speechCallSettings": "Configurações da chamada",
+  "speechCallPause": "Pausa antes da resposta dela",
+  "speechCallPauseQuick": "Curta",
+  "speechCallPauseNormal": "Média",
+  "speechCallPausePatient": "Longa",
+  "speechCallPauseHint": "Escolha Longa se ela interrompe enquanto você pausa; Curta se ela demora a responder.",
+  "speechCallSpeechSection": "Voz e reconhecimento",
+  "speechCallVoice": "A voz dela",
+  "speechCallSpeechHint": "As alterações valem a partir da próxima frase.",
+  "speechBackdropSea": "Mar profundo",
+  "speechBackdropImage": "Minha imagem",
+  "speechBackdropImagePick": "Escolher uma imagem",
+  "speechBackdropCompanion": "Companhia",
+  "speechBackdropHint": "As imagens são suavizadas e escurecidas para as legendas continuarem legíveis. Com sua companhia, ela fala junto com a voz.",
+  "speechBackdropHintChange": "Toque em Minha imagem de novo para alterar. Com sua companhia, ela fala junto com a voz.",
+  "speechBackdropNoCompanion": "Configure-a primeiro na sala de companhia para trazê-la às chamadas.",
+  "speechBackdropReplace": "Alterar imagem",
+  "speechBackdropPickFailed": "Essa imagem não pode ser usada. Tente outra",
+  "speechCallVisual": "Luz",
+  "speechCallVisualRing": "Anel",
+  "speechCallVisualMono": "Linha",
+  "speechCallVisualGlass": "Orbe",
+  "speechInsecure": "A URL do serviço não é HTTPS—sua chave não será enviada."
+}

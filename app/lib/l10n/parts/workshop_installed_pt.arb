@@ -1,0 +1,62 @@
+{
+  "@@locale": "pt",
+  "workshopInstalledEmptyTitle": "Ainda nada da Oficina",
+  "workshopInstalledEmptyMessage": "Pets e companheiros que você pega em Explorar aparecem aqui.",
+  "workshopInstalledEmptyAction": "Explorar",
+  "workshopInstalledLoadFailedTitle": "Não é possível ler o que está instalado",
+  "workshopInstalledLoadStale": "Não foi possível ler este celular de novo. Mostrando o último resultado.",
+  "workshopInstalledCatalogStale": "As informações de atualização e remoção podem estar desatualizadas.",
+  "workshopInstalledCatalogUnknown": "As informações de atualização e remoção não estão disponíveis agora.",
+  "workshopInstalledStatusUpdate": "Atualização disponível",
+  "workshopInstalledStatusWithdrawn": "Esta versão foi removida",
+  "workshopInstalledStatusOtherOrigin": "De outra Oficina",
+  "workshopInstalledStatusNotListed": "Não está na Oficina agora",
+  "workshopInstalledStatusCompanionOff": "Os itens de companheiro estão desligados por enquanto",
+  "workshopInstalledStatusRewritten": "Diferente da mesma versão na Oficina",
+  "workshopInstalledStatusRemoving": "Desinstalando…",
+  "workshopInstalledStatusRemoveFailed": "Não foi possível desinstalar",
+  "workshopInstalledStatusRemoved": "Desinstalado",
+  "workshopInstalledIssueBroken": "Este pacote está danificado",
+  "workshopInstalledIssueUnreadable": "Não é possível ler este pacote",
+  "workshopInstalledIssueRecord": "O registro de instalação não confere",
+  "workshopInstalledIssueOther": "Algo está errado com este item",
+  "workshopInstalledNoteBroken": "Este pacote está danificado e pode não funcionar.",
+  "workshopInstalledNoteUnreadable": "Não foi possível ler os arquivos deste pacote.",
+  "workshopInstalledNoteRecord": "O registro de instalação dele não confere.",
+  "workshopInstalledNoteOther": "Algo está errado com este item, e não é possível ler mais nada.",
+  "workshopInstalledNoteUntrusted": "O registro de instalação não é confiável, então não dá para desinstalar daqui.",
+  "workshopInstalledNoteOtherOrigin": "Isto veio de outra Oficina, então as atualizações não podem ser verificadas aqui.",
+  "workshopInstalledNoteNotListed": "A Oficina não lista isto agora. A cópia neste celular não é afetada.",
+  "workshopInstalledNoteRewritten": "A mesma versão na Oficina tem conteúdos diferentes. A cópia neste celular não foi alterada.",
+  "workshopInstalledNoteMinApp": "A versão que está na Oficina agora precisa de um app mais novo.",
+  "workshopInstalledNoteUnavailable": "A versão que está na Oficina agora não pode ser instalada no momento.",
+  "workshopInstalledNoteGone": "Este item não está mais neste celular.",
+  "workshopInstalledNoteUnread": "Os registros de instalação deste celular não podem ser lidos agora. Isto é o que havia momentos atrás.",
+  "workshopInstalledRemoveFailed": "Não foi possível desinstalar. {reason}",
+  "@workshopInstalledRemoveFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopInstalledFactKind": "Tipo",
+  "workshopInstalledFactId": "ID do item",
+  "workshopInstalledFactOrigin": "De",
+  "workshopInstalledFactLocalId": "ID local",
+  "workshopInstalledRemoveTitle": "Desinstalar \"{title}\"?",
+  "@workshopInstalledRemoveTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopInstalledRemoveMessage": "Isto apaga a cópia neste celular. Para usar de novo, pegue outra vez na Oficina.",
+  "workshopInstalledRemoveNoReinstall": "A Oficina não lista isto agora, então talvez você não consiga recuperar.",
+  "workshopInstalledRemovedRefreshIssue": "Desinstalado, mas a lista não pôde ser atualizada. Puxe para baixo para atualizar.",
+  "workshopInstalledRemovedLocalIssue": "Desinstalado, mas alguns lugares não acompanharam. Reabra o app para atualizá-los.",
+  "workshopInstalledDismissFailure": "Entendi",
+  "workshopInstalledShareSetup": "Compartilhar minha configuração",
+  "workshopInstalledShareSetupHint": "Compartilhar itens da Oficina instalados e plugins num só código"
+}

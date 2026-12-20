@@ -1,0 +1,52 @@
+{
+  "@@locale": "pt",
+  "tavernScripts": "Biblioteca de scripts",
+  "tavernScriptsEmpty": "Ainda não há scripts globais",
+  "tavernScriptsEmptyMessage": "Importe um JSON de script do Tavern Helper; os que estiverem ligados rodam na tela de página inteira.",
+  "tavernScriptsImport": "Importar scripts",
+  "tavernScriptsImported": "{count, plural, =1{1 script adicionado à biblioteca} other{{count} scripts adicionados à biblioteca}}",
+  "@tavernScriptsImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernScriptsExportAll": "Exportar tudo",
+  "tavernScriptsOrder": "Reordenar",
+  "tavernScriptsOrderNote": "Eles rodam de cima para baixo. Arraste a alça à direita para mover um.",
+  "tavernScriptCount": "{count}",
+  "@tavernScriptCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernScriptUnnamed": "Script sem título",
+  "tavernScriptOpenFolder": "Abrir pasta",
+  "tavernScriptExport": "Exportar",
+  "tavernScriptDelete": "Excluir",
+  "tavernScriptDeleteTitle": "Excluir {name}?",
+  "@tavernScriptDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernScriptDeleteMessage": "As variáveis e os botões dele vão junto. Não dá para recuperar.",
+  "tavernChatScripts": "Scripts",
+  "tavernChatScriptsNote": "Na ordem em que rodam",
+  "tavernScriptSourceGlobal": "Global",
+  "tavernScriptSourcePreset": "Preset",
+  "tavernScriptSourceCard": "Ficha",
+  "tavernChatScriptsSkipped": "{count, plural, =1{1 script não rodou} other{{count} scripts não rodaram}}",
+  "@tavernChatScriptsSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

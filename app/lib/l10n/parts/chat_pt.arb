@@ -1,0 +1,632 @@
+{
+  "@@locale": "pt",
+  "chatBackgroundTaskNotice": "Aviso de tarefa em segundo plano",
+  "chatBackgroundTaskMessage": "Mensagem de tarefa em segundo plano",
+  "chatHeaderJobs": "{count, plural, =1{1 tarefa em segundo plano} other{{count} tarefas em segundo plano}}",
+  "chatDeclineQuestion": "Pular",
+  "chatChats": "Conversas",
+  "chatViewChatDetails": "Ver detalhes da conversa",
+  "chatUnsent": "Não enviada",
+  "chatFailedSubmission": "Falhou · texto mantido",
+  "chatEditFailedSubmission": "Editar e reenviar",
+  "chatErrReasoningEffortUnsupported": "Este modelo não aceita o nível de raciocínio escolhido. Mude o esforço ou o modelo.",
+  "chatSteerNextStep": "Guiar · próximo passo",
+  "chatQueuedAfterTurn": "Na fila · próximo turno",
+  "chatSteering": "Guiando",
+  "chatQueued": "Na fila",
+  "chatStoppingTurn": "Parando este turno",
+  "chatSending": "Enviando",
+  "chatSendNow": "Enviar agora",
+  "chatSwitchToSteer": "Guiar em vez disso",
+  "chatWithdraw": "Desfazer",
+  "chatContinuedInNewChat": "Continuou numa nova conversa",
+  "chatReadOriginalImageFailed": "Não foi possível ler a imagem original. Tente de novo.",
+  "chatRegenerateFailed": "Não foi possível gerar de novo",
+  "chatRegeneratedInNewChat": "Gerando a resposta de novo",
+  "chatRegenerateQueueUnknown": "Não foi possível verificar se havia mensagens na fila na nova conversa, então seu texto voltou para a caixa para você enviar quando quiser",
+  "chatOpenedInNewChatReattach": "Enviar salva uma nova versão. Anexe novamente.",
+  "chatOpenedInNewChat": "Editando. Envie para salvar uma nova versão.",
+  "chatForkQueuedLeft": "{left, plural, =1{{message} (1 mensagem na fila ficou aqui)} other{{message} ({left} mensagens na fila ficaram aqui)}}",
+  "chatReturnToOriginal": "Voltar à conversa original",
+  "chatWaitingCount": "{count, plural, =1{1 item precisa de aprovação} other{{count} itens precisam de aprovação}}",
+  "chatWaitingBackToBottom": "{count, plural, =1{1 item precisa de aprovação, ir ao fim} other{{count} itens precisam de aprovação, ir ao fim}}",
+  "chatBackToBottom": "Ir para o fim",
+  "chatCreateFailed": "Não foi possível criar a conversa",
+  "chatPresetFallback": "O preset “{missing}” não está carregado, então esta conversa começa em “{used}”",
+  "@chatPresetFallback": {
+    "placeholders": {
+      "missing": {
+        "type": "String"
+      },
+      "used": {
+        "type": "String"
+      }
+    }
+  },
+  "chatPresetFallbackNoDefault": "Não há preset padrão definido, então esta conversa começa em “{used}”",
+  "@chatPresetFallbackNoDefault": {
+    "placeholders": {
+      "used": {
+        "type": "String"
+      }
+    }
+  },
+  "chatSendMode": "Modo de envio",
+  "chatSteer": "Guiar",
+  "chatSteerHint": "A IA vê no próximo passo, sem interromper",
+  "chatInterruptAndSend": "Interromper e enviar",
+  "chatInterruptHint": "Parar a tarefa atual e tratar isto primeiro",
+  "chatQueue": "Fila",
+  "chatQueueHint": "Enviar depois deste turno",
+  "chatDictateMore": "Continuar falando",
+  "chatDictateMoreHint": "Suas palavras vão para o rascunho",
+  "chatKeyContextSemantics": "Contexto {percent} usado",
+  "@chatKeyContextSemantics": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "chatWithdrawnEditable": "Desfeito. Edite e envie de novo.",
+  "chatWithdrawn": "Desfeito",
+  "chatAttachmentLimit": "{count, plural, =1{Até 1 anexo por mensagem} other{Até {count} anexos por mensagem}}",
+  "chatAttachmentPermission": "Permissão necessária — ative nas configurações do sistema.",
+  "chatOpenAttachmentFailed": "Não foi possível abrir o anexo",
+  "chatReadFailed": "Não foi possível ler",
+  "chatReadImageFailed": "Não foi possível ler a imagem",
+  "chatOpenChatFirst": "Abra uma conversa primeiro",
+  "chatTurnCompleted": "Este turno terminou",
+  "chatTurnError": "Algo deu errado neste turno",
+  "chatAnswerHint": "Digite sua resposta…",
+  "chatAnswerMode": "Enviar texto como resposta",
+  "chatMessageMode": "Enviar uma nova mensagem",
+  "chatQuestionAnswered": "Respondida",
+  "chatStarting": "Iniciando",
+  "chatConnecting": "Conectando",
+  "chatDisconnected": "Desconectado",
+  "chatReconnecting": "Reconectando",
+  "chatGenerating": "Gerando",
+  "chatGoToSettings": "Abrir configurações",
+  "chatListeningEllipsis": "Ouvindo…",
+  "chatTranscribingEllipsis": "Transcrevendo…",
+  "chatConnectToSend": "Conecte ao motor para enviar",
+  "chatGeneratingSteerHint": "Gerando · escreva para guiar",
+  "chatComposerHint": "Mensagem para o DSH…",
+  "chatStopGenerating": "Parar de gerar",
+  "chatVoiceInput": "Entrada de voz",
+  "chatStopVoiceInput": "Parar entrada de voz",
+  "chatGoal": "Objetivo",
+  "chatGoalActions": "Ações do objetivo",
+  "chatGoalBlocked": "Bloqueado",
+  "chatGoalRoundLimit": "Rodada {rounds} / {max}",
+  "chatGoalRound": "Rodada {rounds}",
+  "chatEditGoal": "Editar objetivo",
+  "chatPauseGoal": "Pausar",
+  "chatPauseGoalHint": "Pausar o avanço automático",
+  "chatResumeGoal": "Retomar",
+  "chatResumeGoalHint": "Retomar o avanço automático",
+  "chatClearGoal": "Limpar objetivo",
+  "chatGoalHint": "O que você quer concluir?",
+  "chatClearGoalTitle": "Limpar objetivo?",
+  "chatTodoCurrent": "Trabalhando em: {content}",
+  "chatTodoNext": "A seguir: {content}",
+  "chatTodoAllDone": "Tudo concluído",
+  "chatTodoSemantics": "Tarefa {count}, {label}",
+  "chatCollapseTodos": "Recolher lista",
+  "chatExpandTodos": "Expandir lista",
+  "chatDockFolded": "{count, plural, =1{1 barra de status empilhada} other{{count} barras de status empilhadas}}",
+  "@chatDockFolded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDockSpread": "Expandir",
+  "chatDockFold": "Empilhar as barras de status",
+  "chatDockNext": "Próximo cartão",
+  "chatDockPrevious": "Cartão anterior",
+  "chatTodoNotStarted": "Não iniciada",
+  "chatFile": "Arquivo",
+  "chatFolder": "Pasta",
+  "chatChat": "Conversa",
+  "chatSubagent": "Subagente",
+  "chatRecent": "Recentes",
+  "chatMentionSearching": "Pesquisando…",
+  "chatMentionNoFiles": "Nenhum arquivo encontrado",
+  "chatMentionNoMatches": "Nenhum arquivo ou conversa encontrado",
+  "chatQuote": "Citar",
+  "chatOpenFolder": "Abrir pasta",
+  "chatJustNow": "Agora mesmo",
+  "chatMentionAgeMinutes": "{count, plural, =1{1 min} other{{count} min}}",
+  "chatMentionAgeHours": "{count, plural, =1{1 h} other{{count} h}}",
+  "chatMentionAgeDays": "{count, plural, =1{1 dia} other{{count} dias}}",
+  "chatMentionAgeMonths": "{count, plural, =1{1 mês} other{{count} meses}}",
+  "chatMentionAgeYears": "{count, plural, =1{1 ano} other{{count} anos}}",
+  "chatMermaidChart": "Gráfico Mermaid",
+  "chatPreview": "Prévia",
+  "chatUnwrapLines": "Desquebrar linhas",
+  "chatWrapLines": "Quebrar linhas",
+  "chatAlertNote": "Nota",
+  "chatAlertTip": "Dica",
+  "chatAlertImportant": "Importante",
+  "chatAlertWarning": "Aviso",
+  "chatAlertCaution": "Cuidado",
+  "chatImage": "Imagem",
+  "chatImageNotFound": "Imagem não encontrada",
+  "chatImageOffline": "Sem conexão com o DSH",
+  "chatImageTooLarge": "Imagem muito grande",
+  "chatImageReadFailed": "Não é possível ler o arquivo",
+  "chatImageDisplayFailed": "Não é possível exibir",
+  "chatImageTapToView": "Toque para ver",
+  "chatImageTapToRetry": "Toque para tentar de novo",
+  "chatImageUnsupportedAddress": "Endereço não suportado",
+  "chatMermaidNeedsNetwork": "Precisa de internet",
+  "chatMermaidSyntaxError": "Sintaxe de gráfico inválida",
+  "chatChartPreview": "Prévia do gráfico",
+  "chatCopyCode": "Copiar código",
+  "chatChartClosed": "Gráfico fechado",
+  "chatVoiceMicrophoneFailed": "Não foi possível abrir o microfone",
+  "chatVoicePermissionOff": "O acesso ao microfone está desligado",
+  "chatVoicePermissionNeeded": "A entrada de voz precisa de acesso ao microfone",
+  "chatVoiceUnavailable": "Reconhecimento de fala não disponível neste celular",
+  "chatVoiceNotHeard": "Não entendi. Tente de novo.",
+  "chatVoiceTranscriptionFailed": "Não foi possível transcrever esta gravação",
+  "chatVoiceNetworkFailed": "Não foi possível transcrever. Verifique sua conexão.",
+  "chatVoiceLanguageUnsupported": "Este idioma ainda não é suportado",
+  "chatVoiceMicrophoneBusy": "O microfone está em uso",
+  "chatVoiceBusy": "O reconhecimento de fala está ocupado. Tente mais tarde.",
+  "chatVoiceRecognitionFailed": "Falha no reconhecimento de fala",
+  "chatListening": "Ouvindo",
+  "chatTranscribing": "Transcrevendo",
+  "chatCancelVoiceInput": "Cancelar entrada de voz",
+  "chatViewTurnTrace": "Ver a trajetória do turno",
+  "chatTokensPerSecond": "{count, plural, =1{Cerca de 1 token/s} other{Cerca de {count} tokens/s}}",
+  "chatNoTokensStreaming": "Nenhum texto chegando",
+  "chatCurrentStep": "Este passo {step}",
+  "chatTodoProgress": "Progresso das tarefas {done}/{total}",
+  "chatProgress": "Progresso {done}/{total}",
+  "chatApproveCommand": "Permitir este comando?",
+  "chatApproveWrite": "Permitir gravar este arquivo?",
+  "chatApproveEdit": "Permitir editar este arquivo?",
+  "chatApproveWebpage": "Permitir abrir esta página?",
+  "chatApproveSearch": "Permitir busca na web?",
+  "chatApproveTool": "Permitir “{name}”?",
+  "chatDecline": "Recusar",
+  "chatAllowOnce": "Permitir uma vez",
+  "chatAllowSimilar": "Permitir similares",
+  "chatAllowSimilarRule": "Permitir similares · {rule}",
+  "chatAllowSessionBypass": "Permitir tudo nesta conversa",
+  "chatAllowForChat": "Permitir nesta conversa",
+  "chatSaveToDownloads": "Salvar em Downloads",
+  "chatCopyPath": "Copiar caminho",
+  "chatOpenInDefaultApp": "Abrir no app padrão",
+  "chatDownloadsFolderHint": "pasta Downloads/DSH-Go",
+  "chatSavedToDownloadsPath": "Salvo em Downloads/{path}",
+  "chatSavedToPath": "Salvo em {path}",
+  "chatDeliveredFiles": "{count, plural, =1{1 arquivo entregue} other{{count} arquivos entregues}}",
+  "chatGeneratedFiles": "{count, plural, =1{1 arquivo gerado} other{{count} arquivos gerados}}",
+  "chatAllFiles": "{count, plural, =1{1 arquivo no total} other{Todos os {count} arquivos}}",
+  "chatCollapseFileList": "Recolher lista de arquivos",
+  "chatExpandAllFiles": "{count, plural, =1{Expandir 1 arquivo} other{Expandir todos os {count} arquivos}}",
+  "chatDownloading": "Baixando…",
+  "chatDownloadingPercent": "Baixando… {percent}%",
+  "chatOpening": "Abrindo…",
+  "chatSavingToDownloads": "Salvando em Downloads…",
+  "chatOpenInPhoneApp": "Abrir num app deste celular",
+  "chatMoreActions": "Mais ações",
+  "chatAlreadyInDownloads": "Já está em Downloads neste celular",
+  "chatArtifactCopyPathOnly": "Esta conexão não consegue ler arquivos. Você pode copiar o caminho.",
+  "chatReplying": "Respondendo",
+  "chatInterrupted": "Interrompido",
+  "chatGallery": "Fotos",
+  "chatTakePhoto": "Tirar foto",
+  "chatAddAttachment": "Adicionar imagem ou arquivo",
+  "chatRemoveAttachment": "Remover “{name}”",
+  "chatAutoApproveCommands": "Permitir comandos automaticamente",
+  "chatAutoApproving": "Aprovando automaticamente",
+  "chatViewMoreChanges": "{count, plural, =1{Ver alterações, mais 1 arquivo} other{Ver alterações, mais {count} arquivos}}",
+  "chatViewChanges": "Ver alterações",
+  "chatChangedFiles": "{count, plural, =1{1 arquivo alterado} other{{count} arquivos alterados}}",
+  "chatMoreFiles": "{count, plural, =1{Mais 1 arquivo} other{Mais {count} arquivos}}",
+  "chatFileChangeSemantics": "{path}, {added, plural, =1{1 linha adicionada} other{{added} linhas adicionadas}}, {removed, plural, =1{1 linha removida} other{{removed} linhas removidas}}",
+  "chatNewFileSuffix": "  Novo",
+  "chatPathCopied": "Caminho copiado",
+  "chatCommandCompacted": "{count, plural, =1{1 item de histórico compactado (~{tokens} tokens)} other{{count} itens de histórico compactados (~{tokens} tokens)}}",
+  "chatCommandPermissionChanged": "Trocado para {name}",
+  "chatCommandCurrentPermission": "Permissões atuais: {name}",
+  "chatCommandUnknownPermission": "Não existe esse preset de permissão",
+  "chatCommandFeedbackRequired": "Adicione um comentário antes de enviar",
+  "chatCommandFeedbackSubmitted": "Comentário enviado",
+  "chatCommandNothingToCompact": "Ainda não há nada para compactar",
+  "chatCommandCompactionCancelled": "Compactação cancelada",
+  "chatCommandCompactionRunning": "Compactando contexto…",
+  "chatCommandCompactionCancelling": "Cancelando a compactação. Aguardando o host…",
+  "chatCommandCompactionUnconfirmed": "Não é possível confirmar o estado da compactação agora.",
+  "chatCommandCompactionPrevious": "Último resultado não confirmado. Confira a conversa primeiro.",
+  "chatCommandCompactionCheck": "Verificar estado",
+  "chatCommandCompactionResume": "Retomar",
+  "chatCommandCompactionStorage": "Não foi possível salvar o pedido de compactação. Nada foi enviado.",
+  "chatCommandCompactionBusy": "Ocupado. Tente compactar mais tarde.",
+  "chatCommandCompactedSaveFailed": "Compactado, mas não foi possível salvar",
+  "chatCommandCompactUsage": "/compact não aceita argumentos",
+  "chatCommandHistoryChanged": "A conversa mudou. Tente de novo.",
+  "chatCommandCompactionFailed": "Não foi possível compactar. Tente de novo.",
+  "chatCommandCompactionIncomplete": "Compactação incompleta. Confira a conversa.",
+  "chatCommandPlanEnabled": "Modo plano ativado",
+  "chatCommandPlanEnabling": "O modo plano começa no próximo passo",
+  "chatCommandPlanDisabled": "Modo plano desativado",
+  "chatCommandPlanDisabling": "O modo plano acaba no próximo passo",
+  "chatCommandPlanCancelled": "Entrada no modo plano cancelada",
+  "chatCommandPlanInactive": "O modo plano está desligado",
+  "chatCommandPlanNoAttachments": "Não é possível anexar arquivos ao sair do modo plano",
+  "chatCommandNoGoal": "Ainda não há objetivo",
+  "chatCommandGoalRequired": "Adicione um novo objetivo antes de enviar",
+  "chatCommandGoalAttachments": "Envie anexos junto com um objetivo",
+  "chatCommandGoalCleared": "Objetivo limpo",
+  "chatCommandGoalInvalid": "Não dá para fazer isso agora. Confira o objetivo.",
+  "chatCommandGoalExists": "Já existe um objetivo. Edite ou limpe antes.",
+  "chatCommandGoalCreated": "Objetivo definido",
+  "chatCommandGoalUpdated": "Objetivo atualizado",
+  "chatCommandGoalPaused": "Objetivo pausado",
+  "chatCommandGoalResumed": "Objetivo retomado",
+  "chatCommandCurrentGoal": "Objetivo atual",
+  "chatCommandGoalBlocked": "Precisa de atenção",
+  "chatCommandGoalSummary": "{title}\n{objective}\n{status} · Rodada {rounds}/{max}",
+  "chatCommandFailed": "Comando falhou",
+  "chatImageStorageDenied": "Não foi possível salvar. O acesso ao armazenamento está desligado.",
+  "chatImageCannotSave": "Não é possível salvar esta imagem",
+  "chatImageDownloadFailed": "Não foi possível baixar a imagem. Tente de novo.",
+  "chatImageSaveFailed": "Não foi possível salvar. Tente de novo.",
+  "chatImageSavedToPhotos": "Salvo em Fotos",
+  "chatShareFailed": "Não foi possível abrir o compartilhamento",
+  "chatSubmit": "Enviar",
+  "chatSelectText": "Selecionar texto",
+  "chatRegenerate": "Gerar de novo",
+  "chatPreviousReplyVersion": "Versão anterior da resposta",
+  "chatNextReplyVersion": "Próxima versão da resposta",
+  "chatBranchFromHere": "Ramificar daqui",
+  "chatEditAndResend": "Editar e reenviar",
+  "chatRegenerateHint": "Mantém a resposta original e permite trocar de versão nesta conversa.",
+  "chatBranchHint": "Continua numa nova conversa. A original fica como está.",
+  "chatEditResendHint": "Edite na caixa e envie para adicionar uma versão. Anexe de novo.",
+  "chatSaveToPhotos": "Salvar em Fotos",
+  "chatCopyAll": "Copiar tudo",
+  "chatRequestRetrying": "Pedido falhou, tentando de novo",
+  "chatRequestRetryAttempt": "{count, plural, =1{Pedido falhou, tentando de novo (tentativa 1)} other{Pedido falhou, tentando de novo (tentativa {count})}}",
+  "chatRequestRetryLimit": "Pedido falhou, tentando de novo ({count}/{max})",
+  "chatSubscriptionExpired": "A sessão de {name} expirou",
+  "chatProviderKeyMissing": "Nenhuma chave de API definida para este provedor",
+  "chatDeepSeekKeyMissing": "Ainda não há chave de API do DeepSeek",
+  "chatStillOnApiKeyChannel": "Esta conversa ainda usa um canal com chave de API",
+  "chatUseDeepSeekAccount": "Usar conta DeepSeek",
+  "chatMovedToDeepSeekAccount": "Sem chave de API; passou para sua conta DeepSeek",
+  "chatOutputLimitReached": "Limite de saída atingido",
+  "chatTurnBlocked": "Este turno foi bloqueado",
+  "chatTurnEngineRestarted": "Este turno foi interrompido, ou ainda está rodando em outro processo do motor",
+  "chatSignInAgain": "Entrar de novo",
+  "chatQuestionsTitle": "{count, plural, =1{1 pergunta para você} other{{count} perguntas para você}}",
+  "chatOneQuestion": "Uma pergunta para você",
+  "chatMultipleChoices": "Selecione as que quiser",
+  "chatCustomAnswer": "Outra resposta",
+  "chatCustomAnswerHint": "Digite sua resposta",
+  "chatQuoteSemantics": "Citação: {text}",
+  "chatRemoveQuote": "Remover citação",
+  "chatReadOnlySubagent": "Subagente de uso único · só leitura",
+  "chatThinkingActive": "Pensando",
+  "chatThinking": "Pensando",
+  "chatTranslate": "Traduzir",
+  "chatTranslationUnavailable": "Tradução indisponível",
+  "chatViewOriginal": "Ver original",
+  "chatViewTranslation": "Ver tradução",
+  "chatTranslating": "Traduzindo",
+  "chatToolFailures": "{count, plural, =1{{label}, 1 falhou} other{{label}, {count} falharam}}",
+  "chatToolNeedsApproval": "Precisa de aprovação para rodar",
+  "chatCommand": "Comando",
+  "chatToolLineRange": " · Linhas {first}⁠–⁠{last}",
+  "chatParameters": "Parâmetros",
+  "chatOutput": "Saída",
+  "chatResult": "Resultado",
+  "chatError": "Erro",
+  "chatChanges": "Alterações",
+  "chatContent": "Conteúdo",
+  "chatNoOutput": "Sem saída",
+  "chatSearchIncomplete": "Algumas pastas não puderam ser lidas, então os resultados podem estar incompletos",
+  "chatToolDeclined": "Esta chamada de ferramenta foi recusada",
+  "chatToolRunning": "Executando…",
+  "chatNoDetails": "Ainda sem detalhes",
+  "chatOutputHiddenLines": "{count, plural, =1{1 linha oculta} other{{shown} linhas ocultas}}",
+  "chatOutputHiddenChars": "{count} caracteres ocultos",
+  "chatOutputSummary": "{count, plural, =1{1 linha} other{{lines} linhas}} · {chars} caracteres",
+  "chatOutputViewAll": "Ver tudo",
+  "chatOutputCopyAll": "Copiar tudo",
+  "chatOutputCopied": "Texto completo copiado",
+  "chatOutputToEnd": "Ir para o fim",
+  "chatOutputToStart": "Voltar ao topo",
+  "chatErrApiKey": "A chave de API é inválida ou expirou",
+  "chatErrForbidden": "Credenciais indisponíveis ou permissão negada",
+  "chatErrBalance": "Saldo insuficiente",
+  "chatErrAccountQuota": "Cota da conta esgotada",
+  "chatErrRateLimit": "Muitos pedidos. Tente mais tarde.",
+  "chatErrContextLength": "Conversa longa demais. Se /compact falhar, tente uma nova conversa ou modelo.",
+  "chatErrModelUnavailable": "Serviço do modelo temporariamente indisponível",
+  "chatErrModelTimeout": "A resposta do modelo expirou",
+  "chatErrModelConnection": "Não foi possível alcançar o serviço do modelo",
+  "chatErrModelEmpty": "O modelo não retornou conteúdo",
+  "chatErrEngineOutdated": "Este modelo precisa de um motor mais novo",
+  "chatErrModelUnsupported": "Este modelo não está disponível",
+  "chatSwitchModel": "Trocar modelo",
+  "chatErrTurn": "Algo deu errado neste turno",
+  "chatTurnSteps": "{count, plural, =1{1 passo} other{{count} passos}}",
+  "chatTurnFootnoteSemantics": "Este turno: {summary}, ver a trajetória do turno",
+  "chatTurnToolCalls": "{count, plural, =1{1 chamada de ferramenta} other{{count} chamadas de ferramenta}}",
+  "chatTurnMessages": "{count, plural, =1{1 mensagem} other{{count} mensagens}}",
+  "chatTurnThoughts": "{count, plural, =1{1 bloco de raciocínio} other{{count} blocos de raciocínio}}",
+  "chatMe": "Eu",
+  "chatGoalSemantics": "Objetivo, {objective}",
+  "chatGoalStateSemantics": "Objetivo, {objective}, {state}",
+  "chatTodoItemSemantics": "{content}, {state}",
+  "chatMentionSemantics": "{kind}: {label}",
+  "chatArtifactSemantics": "{name}, {description}",
+  "chatTimeline": "Linha do tempo",
+  "chatTimelineSemantics": "Linha do tempo: {title}, {percent} concluído",
+  "@chatTimelineSemantics": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineTasks": "Tarefas",
+  "chatTimelineReports": "Relatórios",
+  "chatTimelineEmpty": "Ainda não há árvore de tarefas",
+  "chatTimelineBlockedBy": "Bloqueado: {reason}",
+  "@chatTimelineBlockedBy": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineUncertain": "Ainda incerto",
+  "chatTimelineForYou": "Para você fazer",
+  "chatTimelineDone": "Concluído",
+  "chatTimelineActive": "Em andamento",
+  "chatTimelinePending": "Não iniciado",
+  "chatTimelineBlocked": "Bloqueado",
+  "chatTimelineReportMinutes": "{minutes} min",
+  "@chatTimelineReportMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineReportHours": "{hours, plural, =1{1 hora} other{{hours} horas}}",
+  "@chatTimelineReportHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineNow": "Agora",
+  "chatTimelineUpdated": "atualizado {when}",
+  "@chatTimelineUpdated": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineShare": "{percent} do grupo dele",
+  "@chatTimelineShare": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineTaskCount": "{count, plural, =1{1 tarefa} other{{count} tarefas}}",
+  "@chatTimelineTaskCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineAsk": "Para você",
+  "chatTimelinePaused": "Pausado",
+  "chatTimelinePause": "Pausar",
+  "chatTimelineResume": "Retomar",
+  "chatTimelinePausePlan": "Pausar o plano todo",
+  "chatTimelineResumePlan": "Retomar o plano todo",
+  "chatTimelinePauseHint": "O DSH para num ponto seguro e mantém o progresso feito",
+  "chatTimelineResumeHint": "O DSH continua de onde parou",
+  "chatTimelineDiscuss": "Nota",
+  "chatTimelineDiscussHint": "Salva na linha do tempo; o DSH lê e responde num ponto seguro",
+  "chatTimelinePriority": "Prioridade",
+  "chatTimelinePriorityNone": "Nenhuma",
+  "chatTimelineActions": "Mais ações",
+  "chatTimelineAbout": "Sobre “{title}”",
+  "@chatTimelineAbout": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineNoteHint": "O que o DSH precisa saber…",
+  "chatTimelineNoteSend": "Enviar",
+  "chatTimelineYou": "Você",
+  "chatTimelineAsked": "O DSH vai agir num ponto seguro",
+  "chatTimelineNoted": "Nota enviada ao DSH",
+  "chatTimelineSavedOnly": "Salvo na linha do tempo, mas o DSH não foi avisado. Você pode avisar depois",
+  "chatTimelineUnavailable": "Este host não consegue mudar a linha do tempo pelo celular",
+  "chatTimelineEditFailed": "Não passou. Tente de novo",
+  "chatTimelineReceiptWaiting": "Aguardando o DSH",
+  "chatTimelineReceiptSending": "Enviando",
+  "chatTimelineReceiptUnknown": "Pode não ter chegado",
+  "chatTimelineOutcomeApplied": "Feito",
+  "chatTimelineOutcomeCompleted": "Concluído",
+  "chatTimelineOutcomeAnswered": "Respondido",
+  "chatTimelineOutcomeUnavailable": "Não foi possível fazer",
+  "chatTimelineOutcomeSuperseded": "Substituído por um pedido mais novo",
+  "chatTimelineMsgControls": "Controles de trabalho",
+  "chatTimelineMsgNotes": "Discussão",
+  "chatTimelineMsgTask": "Tarefa",
+  "chatTimelineMsgPlan": "Plano",
+  "chatTimelineMsgLatest": "Última atualização",
+  "chatTimelineMsgDetails": "Detalhes",
+  "chatTimelineMsgReference": "Referência da resposta",
+  "chatTimelineMsgPause": "Num ponto de verificação seguro, pause as tarefas ativas e pendentes deste escopo e registre o motivo. Mantenha o progresso salvo e os bloqueios existentes. Continue o outro trabalho pedido, se houver, ou encerre o turno.",
+  "chatTimelineMsgResume": "Continue o trabalho selecionado, preservando o progresso. Confira as dependências bloqueadas e ative uma folha elegível antes de trabalhar.",
+  "chatTimelineMsgControlReply": "Registre as mudanças de estado das tarefas. Use a referência da resposta com timeline_reply para informar o resultado ou o bloqueio.",
+  "chatTimelineMsgNoteRequest": "Num ponto de verificação seguro, responda à mensagem do usuário. Salve o resultado com timeline_reply usando a referência da resposta e depois continue o trabalho em andamento.",
+  "chatTimelineMsgUserNote": "Mensagem do usuário",
+  "chatTimelineChronicle": "Crônica",
+  "chatTimelineChronicleAll": "Tudo",
+  "chatTimelineChronicleReports": "Relatórios",
+  "chatTimelineChronicleMilestones": "Atualizações de tarefas",
+  "chatTimelineChronicleDiscussions": "Discussões",
+  "chatTimelineChronicleEmpty": "Ainda não há nada aqui",
+  "chatTimelineCalls": "{count, plural, =1{1 chamada} other{{count} chamadas}}",
+  "@chatTimelineCalls": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineMoved": "{count, plural, =1{1 tarefa movida} other{{count} tarefas movidas}}",
+  "@chatTimelineMoved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineHiatus": "Ocioso {span}",
+  "@chatTimelineHiatus": {
+    "placeholders": {
+      "span": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineShowMore": "mais {count}",
+  "@chatTimelineShowMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineShowLess": "Mostrar menos",
+  "chatTimelineReadMore": "Ler tudo",
+  "chatTimelineChildReports": "Relatórios filhos",
+  "chatTimelineInspectRollup": "Relatórios filhos ({levels})",
+  "@chatTimelineInspectRollup": {
+    "placeholders": {
+      "levels": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineAwaitingReply": "Aguardando o DSH",
+  "chatTimelineOpenDetails": "Detalhes",
+  "chatTimelineHistory": "Histórico",
+  "chatTimelineRelatedReports": "Relatórios relacionados",
+  "chatTimelineSubtasks": "Subtarefas",
+  "chatTimelineDescription": "Descrição",
+  "chatTimelineDetailsText": "Detalhes",
+  "chatTimelineLatestNote": "Última nota",
+  "chatTimelineUnits": "Concluído",
+  "chatTimelineWeight": "Peso",
+  "chatTimelineMode": "Ordem",
+  "chatTimelineSerial": "Uma de cada vez",
+  "chatTimelineParallel": "Em paralelo",
+  "chatTimelineCreated": "Criado",
+  "chatTimelineLastUpdate": "Atualizado",
+  "chatTimelineActiveWindow": "Ativo",
+  "chatTimelineCoverage": "Abrange",
+  "chatTimelineWorked": "Trabalhou",
+  "chatTimelineWorkedFor": "trabalhou {span}",
+  "@chatTimelineWorkedFor": {
+    "placeholders": {
+      "span": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineToolCalls": "Chamadas de ferramenta",
+  "chatTimelineCadence": "Ritmo",
+  "chatTimelineProgressLines": "Progresso",
+  "chatTimelineWindowTasks": "Tarefas movidas neste período",
+  "chatTimelineAllNotes": "Todas as {count} discussões",
+  "@chatTimelineAllNotes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineReportError": "O último relatório falhou: {error}",
+  "@chatTimelineReportError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineGone": "Isto não está mais na linha do tempo",
+  "chatTimelineRenamed": "Antes chamado “{title}”",
+  "@chatTimelineRenamed": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineMsgReport": "Relatório",
+  "chatTimelineMsgProgress": "Progresso",
+  "chatTimelineMsgUncertain": "Questões abertas",
+  "chatTimelineMsgUserActions": "O que você pode fazer",
+  "chatTimelineSpanDays": "{days}d {hours}h",
+  "@chatTimelineSpanDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineSpanDaysOnly": "{days, plural, =1{1 dia} other{{days} dias}}",
+  "@chatTimelineSpanDaysOnly": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "chatRetrying": "Tentando de novo…",
+  "chatContinuing": "Continuando…",
+  "chatHtmlPage": "Página web",
+  "chatHtmlFixMessage": "A página “{title}” deu erros:\n{errors}\nCorrija e envie o HTML completo de novo.",
+  "@chatHtmlFixMessage": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "errors": {
+        "type": "String"
+      }
+    }
+  }
+}

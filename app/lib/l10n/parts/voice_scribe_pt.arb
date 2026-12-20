@@ -1,0 +1,26 @@
+{
+  "@@locale": "pt",
+  "voiceScribeReadFailed": "Não foi possível ler as configurações de voz. Tente de novo.",
+  "voiceScribeSavedReadFailed": "Salvo. Atualize para ver as configurações mais recentes.",
+  "voiceScribeSaveUnconfirmed": "Não foi possível confirmar o salvamento. Atualize ou tente de novo.",
+  "voiceScribeTitle": "Configurações de voz",
+  "voiceScribePolishPrompt": "Prompt de polimento",
+  "voiceScribeLanguage": "Idioma de reconhecimento",
+  "voiceScribeRefresh": "Atualizar",
+  "voiceScribeHostChanged": "A conexão mudou. Abra de novo para continuar.",
+  "voiceScribeUnsupported": "As configurações de voz não estão disponíveis nesta conexão.",
+  "voiceScribePluginDefault": "Padrão",
+  "voiceScribeBuiltInPrompt": "Prompt integrado",
+  "voiceScribeProviders": "Serviços de reconhecimento",
+  "voiceScribeKeySet": "Chave definida",
+  "voiceScribeNoKey": "Sem chave",
+  "voiceScribeHotwords": "Palavras-chave",
+  "voiceScribeHotwordRules": "{count, plural, =1{1 regra} other{{count} regras}}",
+  "@voiceScribeHotwordRules": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

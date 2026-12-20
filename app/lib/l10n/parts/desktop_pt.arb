@@ -1,0 +1,252 @@
+{
+  "@@locale": "pt",
+  "desktopChats": "Conversas",
+  "desktopDevices": "Dispositivos",
+  "desktopAgents": "Agentes",
+  "desktopFoldSidebar": "Ocultar barra lateral",
+  "desktopUnfoldSidebar": "Mostrar barra lateral",
+  "desktopResizeSidebar": "Arraste para redimensionar a barra lateral",
+  "desktopMinimize": "Minimizar",
+  "desktopMaximize": "Maximizar",
+  "desktopRestore": "Restaurar",
+  "desktopClose": "Fechar",
+  "desktopRecent": "Recentes",
+  "desktopThisComputer": "Este computador",
+  "desktopStarting": "Iniciando",
+  "desktopFailed": "Não está em execução",
+  "desktopFailedText": "O host deste computador não foi iniciado",
+  "desktopDevicesOnline": "{count, plural, =1{1 dispositivo on-line} other{{count} dispositivos on-line}}",
+  "@desktopDevicesOnline": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "desktopNoDeviceOnline": "Nenhum dispositivo on-line",
+  "desktopShortcuts": "Atalhos de teclado",
+  "desktopKeySearch": "Pesquisar conversas",
+  "desktopKeyNewChat": "Nova conversa",
+  "desktopKeySections": "Conversas, Hive, Dispositivos, Agentes",
+  "desktopKeySidebar": "Ocultar ou mostrar a barra lateral",
+  "desktopKeySettings": "Configurações",
+  "desktopKeyBack": "Voltar",
+  "desktopKeySend": "Enviar",
+  "desktopKeyNewLine": "Nova linha",
+  "desktopKeyHelp": "Atalhos",
+  "desktopRenameComputer": "Renomear este computador",
+  "desktopComputerName": "Nome do computador",
+  "desktopPairTitle": "Conectar um celular",
+  "desktopPairHint": "Escaneie com o DSH Go no seu celular",
+  "desktopPairExpires": "Expira em {time}",
+  "@desktopPairExpires": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "desktopPairExpired": "Expirado",
+  "desktopPairRenew": "Novo código",
+  "desktopPairCopy": "Copiar link",
+  "desktopPaired": "Conectado",
+  "desktopPairAnother": "Conectar outro",
+  "desktopDevicesKnown": "Dispositivos pareados",
+  "desktopDevicesKnownHint": "Eles podem acessar os agentes deste computador",
+  "desktopDevicesNone": "Nenhum dispositivo ainda",
+  "desktopDevicesNoneHint": "Escaneie o código para conectar um celular",
+  "desktopOnline": "On-line",
+  "desktopAway": "Off-line",
+  "desktopAwaySince": "Off-line · {ago}",
+  "@desktopAwaySince": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "desktopPathLan": "Rede local",
+  "desktopPathP2p": "Direto",
+  "desktopPathRelay": "Relay",
+  "desktopRemove": "Remover",
+  "desktopRemoveAsk": "Remover “{name}”?",
+  "@desktopRemoveAsk": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "desktopRemoveText": "A conexão cai na hora; escaneie de novo para reconectar",
+  "desktopJoin": "Entrar em outro computador",
+  "desktopJoinHint": "Cole o link de pareamento desse computador",
+  "desktopJoinAction": "Entrar",
+  "desktopJoinFailed": "Não foi possível entrar; o link pode ter expirado",
+  "desktopHiveRooms": "Salas",
+  "desktopHiveActivity": "Atividade",
+  "desktopDshRunning": "Em execução",
+  "desktopDshFound": "Encontrado",
+  "desktopNeedsPart": "Precisa de um componente",
+  "desktopWelcome": "Bem-vindo ao DSH Go",
+  "desktopWelcomeText": "Primeiro o que este computador tem, depois seu celular",
+  "desktopStepComputer": "Este computador",
+  "desktopStepPhone": "Celular",
+  "desktopStepStart": "Iniciar",
+  "desktopScanTitle": "Agentes neste computador",
+  "desktopScanText": "Cada um encontrado funciona aqui e com seu celular",
+  "desktopScanLooking": "Procurando…",
+  "desktopCanInstall": "Pode ser instalado",
+  "desktopSignIn": "Entrar",
+  "desktopNext": "Avançar",
+  "desktopSkip": "Pular",
+  "desktopStart": "Iniciar",
+  "desktopPhoneTitle": "Conecte seu celular",
+  "desktopReadyTitle": "Tudo pronto",
+  "desktopReadyText": "Conecte um celular depois em Dispositivos",
+  "desktopReadyAgents": "{count, plural, =1{1 agente pronto} other{{count} agentes prontos}}",
+  "@desktopReadyAgents": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "desktopReadyPhone": "{name} conectado",
+  "@desktopReadyPhone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "desktopTipSteer": "Enquanto ele trabalha, clique com o botão direito em Enviar para orientar, enfileirar ou interromper",
+  "desktopTipReplyMenu": "Clique com o botão direito numa resposta para copiar, citar ou gerar de novo",
+  "desktopTipEditResend": "Clique com o botão direito na sua mensagem para editar e reenviar — a original fica",
+  "desktopTipDrawerMenu": "Clique com o botão direito numa conversa na barra lateral para fixar, renomear ou arquivar",
+  "desktopTipCopyPath": "Clique com o botão direito num arquivo do cartão de alterações para copiar o caminho",
+  "desktopTipShortcuts": "Enter envia, Shift+Enter adiciona uma linha — pressione Ctrl+/ para ver todos os atalhos",
+  "desktopTipSearch": "Pressione Ctrl+K para pesquisar conversas e use as setas e Enter para abrir",
+  "desktopAgentRunningHintBusy": "Trabalhando · botão direito em enviar para interromper",
+  "desktopActivityTipSpeed": "Botão direito na pílula para ver a velocidade ao vivo",
+  "desktopActivityTipSendModes": "Botão direito em Enviar para enfileirar/parar",
+  "desktopActivityTipFork": "Botão direito na resposta para ramificar/tentar de novo",
+  "desktopActivityTipEditResend": "Botão direito na mensagem para editar",
+  "desktopActivityTipSearch": "Pressione Ctrl+K para pesquisar conversas",
+  "desktopActivityTipShortcuts": "Pressione Ctrl+/ para ver todos os atalhos",
+  "desktopFirewallMissingTitle": "Permitir acesso à rede local",
+  "desktopFirewallMissingBody": "Para que celulares na mesma rede Wi-Fi encontrem este computador, o Windows precisa permitir o host do DSH Go em redes privadas (confirmação única).",
+  "desktopFirewallMissingAction": "Permitir no Firewall",
+  "desktopFirewallBlockedTitle": "Bloqueado pelo Firewall do Windows",
+  "desktopFirewallBlockedBody": "Uma regra de bloqueio do Firewall do Windows está impedindo que celulares na mesma rede Wi-Fi encontrem este computador. Confirme para substituí-la por uma regra de permissão de rede privada.",
+  "desktopFirewallBlockedAction": "Corrigir regra do firewall",
+  "desktopFirewallAllowing": "Aguardando confirmação…",
+  "desktopFirewallCancelled": "Confirmação cancelada. Este computador funciona normalmente, mas celulares no Wi-Fi ainda não conseguem conectar — você pode tentar de novo quando quiser.",
+  "desktopFirewallFailed": "Não foi possível adicionar a regra de firewall. Tente de novo.",
+  "desktopCloseToTray": "Minimizar para a bandeja ao fechar",
+  "desktopCloseToTrayHint": "Mantém o host rodando na bandeja; desative para encerrar ao fechar a janela",
+  "desktopFeelSoundsHint": "Sons curtos ao enviar, quando uma resposta termina ou para, para aprovações, perguntas, erros e trocas",
+  "desktopEnterSends": "Enviar com Enter",
+  "desktopEnterSendsHint": "Ativado, Enter envia e Shift+Enter insere uma linha. Desativado, Ctrl/⌘+Enter envia.",
+  "desktopSoundsSection": "Sons",
+  "desktopKeyPasteAttachment": "Colar imagem ou arquivo",
+  "desktopDropTitle": "Solte para anexar",
+  "desktopDropTitleCount": "{count, plural, =1{Solte para anexar 1 arquivo} other{Solte para anexar {count} arquivos}}",
+  "@desktopDropTitleCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "desktopDropHint": "Imagens e arquivos",
+  "desktopDropImagesOnlyHint": "Só imagens aqui",
+  "desktopFoldersNotSupported": "Não é possível anexar pastas diretamente",
+  "desktopStepPrefs": "Preferências",
+  "desktopBack": "Voltar",
+  "desktopAutoStart": "Iniciar ao entrar no sistema",
+  "desktopAutoStartHint": "Abre minimizado na bandeja ao entrar no Windows para o host continuar pronto",
+  "desktopReopenWizard": "Reabrir assistente de configuração",
+  "desktopReopenWizardHint": "Percorra de novo agentes locais, preferências, pareamento de celular e configuração do firewall",
+  "desktopPrefsTitle": "Ajuste o desktop ao seu jeito de trabalhar",
+  "desktopPrefsText": "Veja ao vivo a aparência e os hábitos de fundo — você pode ajustar tudo depois em Configurações.",
+  "desktopPrefsAutoUpdate": "Verificar atualizações do desktop automaticamente",
+  "desktopPrefsAutoUpdateHint": "Verifica em silêncio todo dia e permite atualizar no app com um toque",
+  "desktopScanSummaryReady": "{count} prontos",
+  "desktopScanSummaryInstallable": "{count} instaláveis",
+  "desktopScanSummarySignIn": "{count} precisam entrar",
+  "desktopPhoneStepsTitle": "Pareie em três passos",
+  "desktopPhoneStep1": "Abra o DSH Go no celular e vá em Dispositivos",
+  "desktopPhoneStep2": "Toque em Escanear e aponte a câmera para o QR code",
+  "desktopPhoneStep3": "Conexão instantânea na mesma LAN; ative Relay auto-hospedado ou DSH Remote em Dispositivos para acesso remoto",
+  "desktopFirewallAllowed": "A regra de entrada da LAN está permitida",
+  "desktopReadyCardAgents": "Agentes locais",
+  "desktopReadyCardAgentsNone": "Instale quando quiser em Agentes",
+  "desktopReadyCardDesktop": "Hábitos do desktop",
+  "desktopReadyCardPhone": "Pareamento do celular",
+  "desktopReadyCardPhoneLater": "Escaneie quando quiser em Dispositivos",
+  "desktopUpdateAvailablePill": "Atualização {version} disponível",
+  "desktopUpdateReadyPill": "Atualização {version} pronta",
+  "desktopCrossNetworkSection": "Entre redes",
+  "desktopRelayTitle": "Relay auto-hospedado",
+  "desktopRelayNoLoginBadge": "Sem login",
+  "desktopRelayHint": "Sem conta — informe a URL do seu relay para acesso criptografado entre redes",
+  "desktopRelayDeployNote": "Implante de forma independente com Docker ou Cloudflare Workers — sem depender do DSH Remote",
+  "desktopRelayStatusOff": "Desligado",
+  "desktopRelayStatusStandby": "Em espera",
+  "desktopRelayStatusConnecting": "Conectando…",
+  "desktopRelayStatusConnected": "Conectado",
+  "desktopRelayStatusError": "Erro",
+  "desktopRelayConfigure": "Configurar",
+  "desktopRelayUrlLabel": "URL do relay",
+  "desktopRelayUrlHint": "https://relay.exemplo.com",
+  "desktopRelayInvalidUrl": "Informe uma URL de relay https:// válida (http:// só é permitido para hosts locais/privados)",
+  "desktopRelayTokenLabel": "Token de acesso (opcional)",
+  "desktopRelayTokenHint": "Somente se o relay exigir RELAY_TOKEN",
+  "desktopRelayTokenKeepHint": "Configurado — deixe em branco para manter",
+  "desktopRelayTokenConfigured": "Token configurado",
+  "desktopRelayTokenClear": "Limpar token",
+  "desktopRelayTokenWillClear": "O token será apagado ao salvar",
+  "desktopRelaySaveFailed": "Não foi possível salvar as configurações do relay. Tente de novo.",
+  "desktopJoinRelayTokenBody": "O relay deste link exige um token de acesso. Informe-o para continuar entrando.",
+  "desktopJoinRelayAuthFailed": "Não foi possível entrar; o token de acesso do relay foi recusado",
+  "desktopRemoteAccountTitle": "DSH Remote",
+  "desktopRemoteOptionalBadge": "Opcional",
+  "desktopRemoteAccountHint": "Conecte vários computadores entre redes com uma conta, ou use um servidor auto-hospedado",
+  "desktopRemoteHostOnline": "Host on-line",
+  "desktopRemoteHostOnlyBadge": "Modo host pareado",
+  "desktopRemoteHostOnlyHint": "On-line via QR do celular; celulares podem conectar remotamente. Entre com uma conta para acessar o Hive de hosts irmãos.",
+  "desktopRemoteServerLabel": "URL do servidor",
+  "desktopRemoteServerApply": "Aplicar",
+  "desktopRemoteInvalidServer": "Informe uma URL de servidor https:// válida (http:// só é permitido para hosts locais/privados)",
+  "desktopRemoteOAuthWaiting": "Conclua o login no navegador…",
+  "desktopRemotePairStart": "Parear com QR do celular",
+  "desktopRemotePairQrHint": "Escaneie com o DSH Go no celular e digite o código de 8 dígitos que aparecer nele",
+  "desktopRemotePairClaimedBy": "Escaneado por “{name}”",
+  "@desktopRemotePairClaimedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "desktopRemotePairCodeHint": "Digite o código de 8 dígitos",
+  "desktopRemotePairConfirm": "Confirmar pareamento",
+  "desktopRemotePasswordLogin": "E-mail e senha",
+  "desktopRemote2faHint": "Informe o código de verificação em duas etapas",
+  "desktopRemote2faSubmit": "Verificar e entrar",
+  "desktopRemoteSiblingHosts": "Outros hosts desta conta",
+  "desktopRemoteNoSiblingHosts": "Nenhum outro host ainda — clique em atualizar para verificar",
+  "desktopRemoteJoinHive": "Entrar no Hive",
+  "desktopRemoteDisconnectHive": "Desconectar",
+  "desktopRemoteInHive": "No Hive",
+  "desktopRemoteActionFailed": "Não foi possível concluir a ação. Tente de novo.",
+  "desktopRemoteCollapse": "Ocultar",
+  "desktopSshTitle": "Hosts SSH",
+  "desktopSshHint": "Conecte direto aos seus próprios servidores — sem relay nem DSH",
+  "desktopSshLeaveHive": "Sair do Hive",
+  "desktopSshHiveEnabled": "Hive ativado",
+  "desktopSshHiveUnverified": "Impressão digital não verificada",
+  "desktopPairScopeLanOnly": "QR só para LAN · Ative Relay auto-hospedado ou DSH Remote à direita para acesso remoto",
+  "desktopPairScopeRelay": "Inclui relay auto-hospedado · Pronto para entre redes",
+  "desktopPairScopeLanWithRemote": "QR de LAN · Entre redes ativo via DSH Remote"
+}

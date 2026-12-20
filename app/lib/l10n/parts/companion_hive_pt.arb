@@ -1,0 +1,20 @@
+{
+  "@@locale": "pt",
+  "companionHiveLineDecide": "“{room}” precisa que você decida: {question}",
+  "companionHiveLineChoose": "“{room}” precisa que você decida: {question} ({options})",
+  "companionHiveLineAllow": "{agent} está esperando em “{room}” você permitir algo. Quer dar uma olhada?",
+  "companionHiveLineTrouble": "{agent} não consegue continuar em “{room}”: {reason}",
+  "companionHiveLineStuck": "“{room}” parou em “{task}”. Quer que eu dê um empurrãozinho?",
+  "companionHiveLinePaused": "Elas foram e voltaram muito em “{room}” e pararam. Continuar?",
+  "companionHiveLineDone": "“{room}” terminou: {result}",
+  "companionHiveLineDonePlain": "“{room}” terminou. Quer dar uma olhada?",
+  "companionHiveAway": "{device} não está conectado",
+  "companionHiveCard": "Sala “{room}”, {status}",
+  "companionHiveHelpers": "Quem ela chama para ajudar",
+  "companionHiveHelpersAbout": "Quando você manda ela colocar agentes para trabalhar e não cita ninguém, ela chama estes.",
+  "companionHiveHelpersAll": "Todo mundo conectado",
+  "companionHiveHelpersAllAbout": "No dispositivo em uso",
+  "companionHiveHelpersCount": "{count} escolhidos",
+  "companionHiveHelpersNotHere": "Não está neste dispositivo",
+  "companionHiveHelpersNobody": "Conecte um dispositivo que tenha agentes para escolher aqui."
+}

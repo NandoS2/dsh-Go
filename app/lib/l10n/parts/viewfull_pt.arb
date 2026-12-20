@@ -1,0 +1,10 @@
+{
+  "@@locale": "pt",
+  "viewFullOpen": "Ver em tela cheia",
+  "viewFullReset": "Redefinir visualização",
+  "viewFullPlotHint": "Pince para dar zoom · arraste para mover · toque duas vezes para redefinir",
+  "viewFullChartHint": "Pince para dar zoom · deslize para os lados",
+  "viewFullChart": "Gráfico",
+  "viewFullPlot": "Traçado",
+  "viewFullTable": "Tabela"
+}

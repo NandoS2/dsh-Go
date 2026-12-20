@@ -1,0 +1,55 @@
+{
+  "@@locale": "pt",
+  "selfUpdateTransport": "Rota de instalação",
+  "selfUpdateSystem": "Instalação normal (padrão)",
+  "selfUpdateShizuku": "Shizuku",
+  "selfUpdateAdb": "ADB local",
+  "selfUpdateSecurityNote": "Todas as rotas seguem as regras de assinatura de APK e de segurança do sistema; verificações ainda podem rodar. Root não é suportado, e rotas com falha não trocam sozinhas.",
+  "selfUpdateNativeConfirm": "Instala só atualizações verificadas deste app, ainda exigindo a confirmação do sistema. Autorizar o Shizuku não aprova a instalação, e o controle do celular pode continuar desligado.",
+  "selfUpdateAuthorize": "Pedir autorização do Shizuku para atualizações",
+  "selfUpdateRefresh": "Atualizar o estado da rota",
+  "selfUpdateShizukuStatus": "Shizuku: {status}",
+  "@selfUpdateShizukuStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "selfUpdateReady": "Autorizado",
+  "selfUpdatePermissionRequired": "Instale, inicie e autorize o Shizuku primeiro",
+  "selfUpdateUnsupportedIdentity": "Aceita só o shell UID 2000; root e outras identidades não são suportados",
+  "selfUpdateAdbHint": "Usa o pareamento de depuração sem fio deste celular e conecta só ao instalar — não precisa ligar o controle do celular nem o AI Shell. Códigos de pareamento e portas nunca são salvos nem registrados.",
+  "selfUpdatePairing": "Abrir o guia de pareamento do Android Shell",
+  "selfUpdateAdbPaired": "ADB local pareado",
+  "selfUpdateAdbNotPaired": "ADB local não pareado",
+  "selfUpdatePendingTitle": "Verificando o resultado da instalação",
+  "selfUpdatePendingMessage": "A instalação ainda pode estar rodando (sem nova tentativa automática nem troca de rota). Confira os avisos do sistema e atualize o estado instalado.",
+  "selfUpdateUnknownTitle": "Resultado da instalação desconhecido",
+  "selfUpdateUnknownMessage": "Um tempo esgotado ou uma queda de conexão não significa que falhou (sem nova tentativa automática nem troca de rota). Confira primeiro o estado real instalado.",
+  "selfUpdateReadResult": "Ler o estado real instalado",
+  "selfUpdateVerifiedTitle": "Versão instalada verificada",
+  "selfUpdateVerifiedVersion": "Verificado em {version} (build {code}).",
+  "@selfUpdateVerifiedVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "selfUpdateFailedTitle": "A instalação não foi concluída",
+  "selfUpdateFailedMessage": "A instalação falhou. Confira o aviso do sistema e o código de erro, depois escolha uma rota de instalação para tentar de novo.",
+  "selfUpdateErrorCode": "Código de erro: {code}",
+  "@selfUpdateErrorCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "selfUpdateEndWaiting": "Encerrar esta espera",
+  "selfUpdateEndWaitingNote": "Só encerre a espera quando o sistema terminar. Isto limpa nosso estado de espera sem cancelar a instalação do sistema nem tentar de novo automaticamente; reinstalar ainda exige confirmação."
+}

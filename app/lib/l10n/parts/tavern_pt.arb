@@ -1,0 +1,2244 @@
+{
+  "@@locale": "pt",
+  "tavernTitle": "Taverna",
+  "tavernImport": "Importar",
+  "tavernEmptyTitle": "Nenhum personagem ainda",
+  "tavernEmptyMessage": "Importe um cartão de personagem ou traga uma conversa do DeepSeek",
+  "tavernContinue": "Continuar",
+  "tavernCharacters": "Personagens",
+  "tavernImported": "“{name}” importado",
+  "@tavernImported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernImportLorebook": "Isto é um lorebook, não um cartão de personagem",
+  "tavernImportFailed": "Não foi possível ler este cartão",
+  "tavernCharacterGone": "Este personagem não existe mais",
+  "tavernDeleteCharacter": "Excluir personagem",
+  "tavernDeleteCharacterTitle": "Excluir “{name}”?",
+  "@tavernDeleteCharacterTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDeleteCharacterMessage": "As conversas dele também são excluídas.",
+  "tavernGreeting": "Saudação",
+  "tavernGreetingOf": "Saudação {index}/{count}",
+  "@tavernGreetingOf": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStart": "Começar",
+  "tavernContinueLast": "Continuar de onde parou",
+  "tavernStartNew": "Nova conversa com esta saudação",
+  "tavernChats": "Conversas",
+  "tavernMessageCount": "{count, plural, =1{1 mensagem} other{{count} mensagens}}",
+  "@tavernMessageCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernCreatorNotes": "Notas do criador",
+  "tavernDefinition": "Definição",
+  "tavernComposerHint": "Diga algo para {name}…",
+  "@tavernComposerHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernReplying": "Respondendo…",
+  "tavernReady": "Pronto",
+  "tavernPreviewStatus": "Prévia · respostas de exemplo",
+  "tavernRegenerate": "Gerar de novo",
+  "tavernContinueReply": "Continuar escrevendo",
+  "tavernDeleteFrom": "Excluir esta e todas as seguintes",
+  "tavernPrevious": "Resposta anterior",
+  "tavernNext": "Próxima resposta",
+  "tavernErrorNoKey": "Configure um modelo nas opções da Taverna: uma chave de API do DeepSeek ou um canal próprio",
+  "tavernKeyMissing": "Nenhum modelo ainda: adicione uma chave do DeepSeek ou um canal",
+  "tavernKeyMissingAction": "Configurar",
+  "tavernErrorBadKey": "A chave de API foi recusada; confira nas Configurações",
+  "tavernErrorBusy": "O modelo está ocupado; tente novamente em instantes",
+  "tavernErrorNetwork": "Sem conexão; verifique a rede e tente de novo",
+  "tavernErrorTooLong": "A conversa é maior que o contexto do modelo",
+  "tavernCutShort": "Atingiu o limite de resposta. Toque em Continuar ou aumente o limite no preset desta conversa.",
+  "tavernFiltered": "O filtro de conteúdo bloqueou parte desta resposta.",
+  "tavernErrorBalance": "Seu saldo do DeepSeek está baixo. Recarregue e tente de novo",
+  "tavernErrorParameters": "O modelo não aceitou os parâmetros desta requisição",
+  "tavernErrorParametersDetail": "O modelo não aceitou os parâmetros desta requisição: {detail}",
+  "@tavernErrorParametersDetail": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernErrorDetail": "Algo deu errado: {detail}",
+  "@tavernErrorDetail": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernSettings": "Opções da Taverna",
+  "tavernSettingsModel": "Modelo",
+  "tavernModelFlash": "Flash",
+  "tavernModelPro": "V4 Pro",
+  "tavernThinking": "Raciocínio",
+  "tavernThinkingSubtitle": "Pensar antes de responder",
+  "tavernApiKey": "Chave de API do DeepSeek",
+  "tavernApiKeySet": "Definida",
+  "tavernApiKeyMissing": "Não definida",
+  "tavernDeleteChat": "Excluir conversa",
+  "tavernDeleteChatTitle": "Excluir esta conversa?",
+  "tavernDeleteChatMessage": "Não é possível recuperá-la.",
+  "tavernDeleteFromTitle": "{count, plural, =1{Excluir esta mensagem?} other{Excluir estas {count} mensagens?}}",
+  "@tavernDeleteFromTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeleteFromMessage": "Exclui esta mensagem até a última, incluindo alternativas e ramificações. Não dá para desfazer.",
+  "tavernSwitchedBranch": "Mudou para outra ramificação",
+  "tavernUndo": "Desfazer",
+  "tavernSettingsDisplay": "Exibição",
+  "tavernPresets": "Presets",
+  "tavernPresetImport": "Importar preset",
+  "tavernPresetStDefault": "Padrão do SillyTavern",
+  "tavernPresetStDefaultNote": "Usado quando nenhum preset é escolhido",
+  "tavernPresetDefault": "Padrão",
+  "tavernPresetSetDefault": "Tornar padrão",
+  "tavernPresetUnsetDefault": "Deixar de usar como padrão",
+  "tavernPresetExport": "Exportar preset",
+  "tavernPresetDelete": "Excluir preset",
+  "tavernPresetDeleteTitle": "Excluir o preset “{name}”?",
+  "@tavernPresetDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPresetDeleteMessage": "As conversas que o usam passam a usar o preset padrão. Não dá para recuperá-lo.",
+  "tavernPresetImported": "“{name}” importado",
+  "@tavernPresetImported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPresetImportedWithIssues": "“{name}” importado, com {count} avisos",
+  "@tavernPresetImportedWithIssues": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPresetImportFailed": "Não foi possível importar: {reason}",
+  "@tavernPresetImportFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPresetNotText": "Este arquivo não é texto",
+  "tavernPresetsEmptyMessage": "Importe presets JSON do SillyTavern ou pacotes de compartilhamento do dsh-preset-enhance.",
+  "tavernPresetEnvelope": "Pacote de compartilhamento",
+  "tavernPresetCount": "{count}",
+  "@tavernPresetCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernRegex": "Regex",
+  "tavernRegexImport": "Importar regex",
+  "tavernRegexOn": "Ativado",
+  "tavernRegexOff": "Desativado",
+  "tavernRegexEnable": "Ativar",
+  "tavernRegexDisable": "Desativar",
+  "tavernRegexExport": "Exportar regex",
+  "tavernRegexDelete": "Excluir regex",
+  "tavernRegexDeleteTitle": "Excluir a regex “{name}”?",
+  "@tavernRegexDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernRegexImported": "{count} scripts de regex importados",
+  "@tavernRegexImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernRegexIncompatible": "Não pode ser executado aqui; ignorado",
+  "tavernRegexEmpty": "Nenhuma regex global ainda",
+  "tavernRegexEmptyMessage": "É possível importar regex JSON exportadas do SillyTavern, um script ou uma lista.",
+  "tavernRegexUnnamed": "Sem título",
+  "tavernRegexCount": "{count}",
+  "@tavernRegexCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLorebooks": "Lorebooks",
+  "tavernLorebookImport": "Importar lorebook",
+  "tavernLorebookGlobal": "Global",
+  "tavernLorebookBindGlobal": "Usar em todas as conversas",
+  "tavernLorebookUnbindGlobal": "Deixar de usar em todas as conversas",
+  "tavernLorebookExport": "Exportar lorebook",
+  "tavernLorebookDelete": "Excluir lorebook",
+  "tavernLorebookDeleteTitle": "Excluir o lorebook “{name}”?",
+  "@tavernLorebookDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLorebookDeleteMessage": "Ele será ignorado onde estiver associado. Não dá para recuperá-lo.",
+  "tavernLorebookImported": "“{name}” importado, {count} entradas",
+  "@tavernLorebookImported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLorebooksEmpty": "Nenhum lorebook avulso ainda",
+  "tavernLorebooksEmptyMessage": "É possível importar lorebooks JSON exportados do SillyTavern.",
+  "tavernLorebookCount": "{count}",
+  "@tavernLorebookCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPresetEdit": "Editar preset",
+  "tavernPresetParams": "Números",
+  "tavernPresetPrompts": "Prompts, na ordem em que são enviados",
+  "tavernPresetMarker": "Espaço reservado",
+  "tavernPresetPromptsEmpty": "Este preset não define ordem de prompts; usa-se a ordem padrão do SillyTavern.",
+  "tavernReport": "Verificação de importação",
+  "tavernVerdictUsable": "Funciona",
+  "tavernVerdictPartial": "Funciona em parte",
+  "tavernVerdictPreserve": "Mantido, não executado",
+  "tavernReportChecked": "Verificado em {time}",
+  "@tavernReportChecked": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernReportStale": "Alterado desde esta verificação",
+  "tavernReportRecheck": "Verificar de novo",
+  "tavernReportNone": "Ainda não verificado",
+  "tavernReportNoneMessage": "Isto foi importado antes de existirem verificações; verifique agora.",
+  "tavernReportCheckNow": "Verificar agora",
+  "tavernReportRender0": "Exibição sugerida: nativa",
+  "tavernReportRender1": "Exibição sugerida: uma visualização web na mensagem",
+  "tavernReportRender2": "Exibição sugerida: um canvas de página inteira",
+  "tavernReportCounts": "Contém",
+  "tavernReportFindings": "Não executado, ou vale uma olhada",
+  "tavernReportNoFindings": "Nada a observar",
+  "tavernPresetForChat": "Preset desta conversa",
+  "tavernPresetFollow": "Padrão",
+  "tavernPresetFollowDefault": "Padrão ({name})",
+  "@tavernPresetFollowDefault": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPresetPickerEmpty": "Importe presets em Biblioteca › Presets para dar outro a esta conversa.",
+  "tavernSectionShelf": "Estante",
+  "tavernSectionChats": "Conversas",
+  "tavernSectionLibrary": "Biblioteca",
+  "tavernSectionMe": "Eu",
+  "tavernNoChats": "Nenhuma conversa ainda",
+  "tavernNoChatsMessage": "Escolha um personagem na estante para começar sua primeira história.",
+  "tavernSettingsGeneration": "Geração",
+  "tavernMaxContext": "Limite de contexto",
+  "tavernMaxReply": "Limite de resposta",
+  "tavernTemperature": "Temperatura",
+  "tavernGenerationNote": "Mais contexto lembra mais, mas custa mais por turno (em tokens). Edita o preset padrão; conversas com preset próprio mantêm o seu.",
+  "tavernLayout": "Layout",
+  "tavernLayoutBubble": "Balões",
+  "tavernLayoutNovel": "Romance",
+  "tavernYou": "Você",
+  "tavernSearchHint": "Buscar personagens, criadores, tags",
+  "tavernAllTags": "Todas",
+  "tavernNoMatch": "Nenhum personagem correspondente",
+  "tavernLayoutVisualNovel": "Visual novel",
+  "tavernCharacterDetails": "Detalhes do personagem",
+  "tavernChatLayout": "Layout desta conversa",
+  "tavernFollowSettings": "Seguir opções da Taverna",
+  "tavernLog": "Histórico",
+  "tavernEditCharacter": "Editar personagem",
+  "tavernNameNeeded": "É preciso um nome",
+  "tavernFieldsBasics": "Básico",
+  "tavernFieldNickname": "Apelido",
+  "tavernFieldNicknameHelp": "Se definido, as conversas chamam o personagem assim",
+  "tavernFieldTags": "Tags",
+  "tavernFieldTagsHelp": "Separe com vírgulas",
+  "tavernFieldCreator": "Criador",
+  "tavernFieldVersion": "Versão",
+  "tavernFieldDescription": "Descrição",
+  "tavernFieldPersonality": "Personalidade",
+  "tavernFieldScenario": "Cenário",
+  "tavernGreetingNumber": "Saudação {n}",
+  "@tavernGreetingNumber": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernFieldGreetingsNote": "Uma nova conversa pode começar com qualquer uma delas.",
+  "tavernAddGreeting": "Adicionar saudação",
+  "tavernMoreFields": "Mais campos",
+  "tavernMoreFieldsSubtitle": "Diálogo de exemplo, prompt de sistema, instruções pós-histórico",
+  "tavernFieldExamples": "Diálogo de exemplo",
+  "tavernFieldExamplesHelp": "Comece cada exemplo com uma linha <START>",
+  "tavernFieldPrompts": "Prompts",
+  "tavernFieldPromptsNote": "Quando definidos, substituem a parte correspondente do preset; deixe vazio para usar a do preset.",
+  "tavernFieldSystemPrompt": "Prompt de sistema",
+  "tavernFieldPostHistory": "Instruções pós-histórico",
+  "tavernFieldNotesNote": "Para quem lê o cartão; não é enviado ao modelo.",
+  "tavernEditKeeps": "{count, plural, =1{1 item extra (lorebook, extensões…) não pode ser editado aqui — mantido intacto ao salvar; conversas existentes não mudam.} other{{count} itens extras (lorebook, extensões…) não podem ser editados aqui — mantidos intactos ao salvar; conversas existentes não mudam.}}",
+  "@tavernEditKeeps": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernEditKeepsChats": "Salvar não altera as conversas existentes.",
+  "tavernPersonas": "Personas",
+  "tavernPersona": "Persona",
+  "tavernPersonaNew": "Nova persona",
+  "tavernPersonasEmpty": "Nenhuma persona ainda",
+  "tavernPersonasEmptyMessage": "Uma persona é quem você interpreta — adicione um nome e uma biografia curta para os personagens te conhecerem.",
+  "tavernPersonasNote": "Pressione e segure para tornar uma padrão ou excluir.",
+  "tavernPersonaUnsetDefault": "Deixar de usar como padrão",
+  "tavernPersonaSetDefault": "Usar como padrão",
+  "tavernPersonaDeleteTitle": "Excluir “{name}”?",
+  "@tavernPersonaDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPersonaDeleteMessage": "As conversas que a usam passam a usar a persona padrão; o que já está escrito permanece.",
+  "tavernPersonaEdit": "Editar persona",
+  "tavernPersonaPickAvatar": "Alterar imagem",
+  "tavernPersonaRemoveAvatar": "Remover imagem",
+  "tavernPersonaAvatarFailed": "Não foi possível usar essa imagem",
+  "tavernPersonaNameHint": "Como os personagens te chamam",
+  "tavernPersonaDescriptionHelp": "Quem você é, como é, como conhece o personagem",
+  "tavernPersonaDescriptionHint": "ex.: A nova médica da cidade: quieta, sempre com uma velha maleta de couro.",
+  "tavernPersonaDefaultSubtitle": "Conversas sem persona própria usam esta",
+  "tavernPersonaDelete": "Excluir persona",
+  "tavernPersonaNone": "Sem persona",
+  "tavernPersonaAs": "Como {name}",
+  "@tavernPersonaAs": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPersonaForChat": "Nesta conversa, você é",
+  "tavernPersonaFollowDefault": "Usar a padrão",
+  "tavernPersonasManage": "Gerenciar personas",
+  "tavernSettingsYou": "Você",
+  "tavernDefaultPersona": "Persona padrão",
+  "tavernPersonaNotSet": "Não definida",
+  "tavernLibraryNone": "Nenhum",
+  "tavernFieldName": "Nome",
+  "tavernOpenFailed": "A Taverna não pôde abrir",
+  "tavernOpenFailedMessage": "Não foi possível abrir os dados da Taverna. Tente de novo ou reinicie o app se persistir.",
+  "tavernExportPng": "Exportar cartão (PNG)",
+  "tavernExportPngSubtitle": "O SillyTavern e outras tavernas conseguem importar",
+  "tavernExportJson": "Exportar como JSON",
+  "tavernExportFailed": "Não foi possível exportar este cartão",
+  "tavernInspectTitle": "O que este turno enviou",
+  "tavernInspectMenu": "Ver o que foi enviado",
+  "tavernInspectLatest": "O que o último turno enviou",
+  "tavernInspectNone": "Nada registrado",
+  "tavernInspectNoneMessage": "Saudações, mensagens anteriores ao motor e respostas de exemplo não têm registro.",
+  "tavernInspectSummary": "Resumo",
+  "tavernInspectKind": "Tipo",
+  "tavernTurnSend": "Enviar",
+  "tavernTurnImpersonate": "Escrever por mim",
+  "tavernInspectStatus": "Resultado",
+  "tavernInspectPreparing": "Preparando",
+  "tavernInspectReady": "Enviado",
+  "tavernInspectCompleted": "Concluído",
+  "tavernInspectFailed": "Falhou",
+  "tavernInspectPrompt": "Prompt",
+  "tavernTokens": "{count} tokens",
+  "@tavernTokens": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernTokensAbout": "cerca de {count} tokens",
+  "@tavernTokensAbout": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectBudget": "Orçamento de contexto restante",
+  "tavernInspectUsage": "Uso informado pelo modelo",
+  "tavernInspectNoUsage": "Não informado",
+  "tavernInspectUsageValue": "Entrada {prompt} (em cache {hit}) · saída {completion}",
+  "@tavernInspectUsageValue": {
+    "placeholders": {
+      "prompt": {
+        "type": "int"
+      },
+      "hit": {
+        "type": "int"
+      },
+      "completion": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectCost": "Custo estimado",
+  "tavernInspectCostPeak": "Pelos preços de tabela do DeepSeek, em horário de pico",
+  "tavernInspectCostOffPeak": "Pelos preços de tabela do DeepSeek, fora do pico (metade do preço)",
+  "tavernInspectSegments": "{count, plural, =1{1 parte enviada} other{{count} partes enviadas}}",
+  "@tavernInspectSegments": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectSegmentsNote": "Na ordem de envio. Toque para ver o texto completo; pressione e segure para copiar.",
+  "tavernInspectWorld": "{count, plural, =1{1 entrada de lorebook correspondida} other{{count} entradas de lorebook correspondidas}}",
+  "@tavernInspectWorld": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectWorldKey": "chave “{key}”",
+  "@tavernInspectWorldKey": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernInspectExcluded": "{count, plural, =1{1 parte deixada de fora} other{{count} partes deixadas de fora}}",
+  "@tavernInspectExcluded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernExcludeDisabled": "Desativada",
+  "tavernExcludeTrigger": "Não para este tipo de turno",
+  "tavernExcludeHidden": "Oculta do modelo",
+  "tavernExcludeSystem": "Mensagem de sistema",
+  "tavernExcludeHistoryBudget": "Acima do orçamento de contexto",
+  "tavernExcludeExampleBudget": "Exemplos acima do orçamento",
+  "tavernRoleSystem": "Sistema",
+  "tavernRoleUser": "Você",
+  "tavernRoleCharacter": "Personagem",
+  "tavernSourcePreset": "Preset",
+  "tavernSourceCard": "Cartão",
+  "tavernSourceWorld": "Lorebook",
+  "tavernSourcePersona": "Persona",
+  "tavernSourceHistory": "Conversa",
+  "tavernSourceControl": "Controle",
+  "tavernWriteForMe": "Escrever por mim",
+  "tavernHide": "Ocultar do modelo",
+  "tavernUnhide": "Mostrar ao modelo",
+  "tavernHiddenFromModel": "O modelo não pode ver isto",
+  "tavernTrySample": "Experimentar o cartão de exemplo",
+  "tavernImportChats": "Importar conversas",
+  "tavernImportChatsSubtitle": "Arquivos .jsonl do SillyTavern, um ou vários",
+  "tavernOnlyJsonl": "Só é possível importar arquivos .jsonl de conversa",
+  "tavernImportChatsFailed": "Não foi possível importar: {detail}",
+  "@tavernImportChatsFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernImportedChats": "{count, plural, =1{1 conversa importada} other{{count} conversas importadas}}",
+  "@tavernImportedChats": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernImportNoticesTitle": "Avisos da importação",
+  "tavernExportChat": "Exportar conversa",
+  "tavernExportChatFailed": "Não foi possível exportar esta conversa",
+  "tavernLorebook": "Lorebook",
+  "tavernLorebookSubtitle": "As entradas do próprio cartão",
+  "tavernLorebookEntries": "{count, plural, =1{1 entrada} other{{count} entradas}}",
+  "@tavernLorebookEntries": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLorebookNote": "Quando uma chave aparece na conversa, a entrada vai para o prompt; entradas “Sempre” vão toda vez.",
+  "tavernLorebookKeys": "Chaves: {keys}",
+  "@tavernLorebookKeys": {
+    "placeholders": {
+      "keys": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLorebookConstant": "Sempre",
+  "tavernLorebookOff": "Desativado",
+  "tavernLorebookEmpty": "Este cartão não tem lorebook",
+  "tavernImportFromFile": "De um arquivo",
+  "tavernImportFromFileSubtitle": "Cartões, presets, lorebooks e mais, reconhecidos para você",
+  "tavernImportFromLink": "De um link",
+  "tavernImportFromLinkSubtitle": "Chub, RisuRealm ou um link para o arquivo do cartão",
+  "tavernLinkInvalid": "Isso não é um endereço web",
+  "tavernLinkFailed": "Não foi possível baixar; verifique a conexão ou o link",
+  "tavernLinkStatus": "Não foi possível baixar (HTTP {status})",
+  "@tavernLinkStatus": {
+    "placeholders": {
+      "status": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLinkIsPage": "Isso é uma página web, não um arquivo de cartão. Páginas do Chub e do RisuRealm funcionam direto; em outros sites, cole o link de download .png ou .json.",
+  "tavernLinkSiteMissing": "O site não tem esse personagem; pode ter sido excluído ou ser privado",
+  "tavernQuickReplies": "Respostas rápidas",
+  "tavernQuickRepliesEmpty": "Nenhuma resposta rápida ainda",
+  "tavernQuickRepliesNote": "Mostradas acima do campo: toque para enviar, pressione e segure para editar antes de enviar.",
+  "tavernQuickReplyAdd": "Adicionar uma",
+  "tavernQuickReplyHint": "ex.: *olha em volta procurando alguém*",
+  "tavernQuickReplyCount": "{count, plural, =1{1 linha} other{{count} linhas}}",
+  "@tavernQuickReplyCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernEditMessage": "Editar mensagem",
+  "tavernBackground": "Imagem de fundo",
+  "tavernBackgroundNone": "Nenhuma",
+  "tavernBackgroundChange": "Alterar",
+  "tavernBackgroundRemove": "Remover a imagem",
+  "tavernDice": "Rolar dados",
+  "tavernDiceCount": "Dados",
+  "tavernDiceModifier": "Modificador",
+  "tavernDiceFewer": "Um dado a menos",
+  "tavernDiceMore": "Um dado a mais",
+  "tavernDiceModifierDown": "Modificador −1",
+  "tavernDiceModifierUp": "Modificador +1",
+  "tavernDiceRoll": "Rolar",
+  "tavernDiceAgain": "Rolar de novo",
+  "tavernDiceUse": "Colocar na caixa",
+  "tavernDiceLine": "🎲 {notation} deu {total}{working}",
+  "@tavernDiceLine": {
+    "placeholders": {
+      "notation": {
+        "type": "String"
+      },
+      "total": {
+        "type": "int"
+      },
+      "working": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDiceWorking": " ({working})",
+  "@tavernDiceWorking": {
+    "placeholders": {
+      "working": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStorybook": "Livro de histórias",
+  "tavernStorybookMenu": "Exportar como livro de histórias",
+  "tavernStorybookTitle": "Título",
+  "tavernStorybookDefaultTitle": "Uma história com {name}",
+  "@tavernStorybookDefaultTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStorybookByline": "{character} e {you}",
+  "@tavernStorybookByline": {
+    "placeholders": {
+      "character": {
+        "type": "String"
+      },
+      "you": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStorybookWhole": "A história toda",
+  "tavernStorybookWholeNote": "{count, plural, =1{1 linha} other{{count} linhas}}; mensagens ocultas ficam de fora.",
+  "@tavernStorybookWholeNote": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStorybookEpub": "E-book (EPUB)",
+  "tavernStorybookText": "Texto simples (TXT)",
+  "tavernStorybookImage": "Imagem longa",
+  "tavernStorybookLatest": "A mais recente",
+  "tavernStorybookLines": "{count, plural, =1{1 linha} other{{count} linhas}}",
+  "@tavernStorybookLines": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStorybookSave": "Salvar nas fotos",
+  "tavernStorybookShare": "Compartilhar a imagem",
+  "tavernStorybookEarlier": "{count, plural, =1{1 linha anterior fica} other{{count} linhas anteriores ficam}} de fora da imagem; exporte o e-book para ter tudo.",
+  "@tavernStorybookEarlier": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStorybookEarlierShort": "… {count, plural, =1{1 linha} other{{count} linhas}} antes desta …",
+  "@tavernStorybookEarlierShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStorybookMadeWith": "Escrito na Taverna do DSH Go",
+  "tavernStorybookContents": "Sumário",
+  "tavernStorybookChapter": "Capítulo {n}",
+  "@tavernStorybookChapter": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStorybookSaved": "Salvo nas fotos",
+  "tavernStorybookFailed": "Não foi possível exportar; tente de novo",
+  "tavernLive2d": "Modelo Live2D",
+  "tavernLive2dSubtitle": "Substitui a imagem do cartão no layout de visual novel",
+  "tavernLive2dNone": "Nenhum",
+  "tavernLive2dSet": "Importado",
+  "tavernLive2dImported": "Importado. Mude a conversa para o layout de visual novel para vê-la.",
+  "tavernLive2dReplace": "Substituir",
+  "tavernLive2dRemove": "Remover o modelo",
+  "tavernLive2dNoRuntime": "Ainda não há runtime Live2D — configure um personagem no Companion ou importe um pacote completo primeiro.",
+  "tavernTextSize": "Tamanho do texto",
+  "tavernTextSmall": "P",
+  "tavernTextMedium": "M",
+  "tavernTextLarge": "G",
+  "tavernTextHuge": "GG",
+  "tavernLineHeight": "Espaçamento entre linhas",
+  "tavernLineTight": "Estreito",
+  "tavernLineNormal": "Normal",
+  "tavernLineLoose": "Amplo",
+  "tavernReadingSample": "*Ela empurra uma caneca de barro até você; o brilho do fogo salta em seus olhos.*\n\n\"Ainda na estrada a esta hora? A neve não vai parar hoje à noite. Se estiver viajando, espere o amanhecer.\"",
+  "tavernPalette": "Cores",
+  "tavernPalettePlain": "Simples",
+  "tavernPaletteEmber": "Quente",
+  "tavernPaletteOcean": "Frio",
+  "tavernPaletteRose": "Rosé",
+  "tavernTextSpeed": "Velocidade do texto",
+  "tavernTextSlow": "Lenta",
+  "tavernTextNormal": "Média",
+  "tavernTextFast": "Rápida",
+  "tavernTextInstant": "Instantânea",
+  "tavernVnAuto": "Auto",
+  "tavernVnSkip": "Pular",
+  "tavernStage": "Palco",
+  "tavernStageSession": "Esta conversa",
+  "tavernSessionUsing": "Em uso",
+  "tavernSessionLook": "Aparência",
+  "tavernSessionMore": "Mais",
+  "tavernAudio": "Música e som",
+  "tavernAudioBgm": "Música",
+  "tavernAudioAmbient": "Efeitos sonoros",
+  "tavernAudioNothing": "Nada tocando",
+  "tavernAudioPlay": "Reproduzir",
+  "tavernAudioPause": "Pausar",
+  "tavernAudioMode": "Modo de reprodução",
+  "tavernAudioModeOne": "Uma",
+  "tavernAudioModeAll": "Todas",
+  "tavernAudioModeShuffle": "Aleatório",
+  "tavernAudioModeOnce": "Uma vez",
+  "tavernAudioVolume": "Volume",
+  "tavernAudioAllow": "Deixar o cartão reproduzir",
+  "tavernAudioAdd": "Adicionar música de fundo",
+  "tavernAudioAddTitle": "Link da música",
+  "tavernAudioAddNote": "Cole uma URL direta de áudio (mp3, ogg…) para adicioná-la à lista de músicas de fundo desta conversa.",
+  "tavernAudioAddConfirm": "Adicionar",
+  "tavernAudioAddInvalid": "Comece com http:// ou https://",
+  "tavernStageState": "Estado",
+  "tavernStageDirector": "Diretor",
+  "tavernStageTurn": "Este turno",
+  "tavernStageStateEmpty": "Este cartão ainda não guarda estado",
+  "tavernStageStateNote": "Quando um cartão define seu estado, relações, números e pertences aparecem aqui.",
+  "tavernStageDirectorEmpty": "Nenhum diretor ainda",
+  "tavernStageDirectorNote": "O diretor lê a história, deixa uma dica para o próximo turno e oferece três sugestões acima da caixa.",
+  "tavernStageTurnNone": "Nenhum turno para ver ainda",
+  "tavernStageTokensIn": "Prompt",
+  "tavernStageCache": "Acerto de cache",
+  "tavernStageTokensOut": "Resposta",
+  "tavernStageWorld": "Entradas de lorebook neste turno",
+  "tavernStageWorldNone": "Nenhuma entrada apareceu neste turno",
+  "tavernStageInspect": "Ver a inspeção completa",
+  "tavernLorebookNone": "Nenhum",
+  "tavernLorebooksBound": "Lorebooks associados",
+  "tavernLorebooksBoundCharacter": "Usados em todas as conversas com este personagem",
+  "tavernLorebooksBoundPersona": "Usados em todas as conversas em que você é esta persona",
+  "tavernLorebookForChat": "Lorebooks desta conversa",
+  "tavernLorebookForCharacter": "Lorebooks de {name}",
+  "@tavernLorebookForCharacter": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLorebookForPersona": "Lorebooks como {name}",
+  "@tavernLorebookForPersona": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLorebookChatNote": "Só nesta conversa. Os globais ficam ativos em todas as conversas.",
+  "tavernLorebookCharacterNote": "Todas as conversas com este personagem usam estes, junto com o lorebook do próprio cartão.",
+  "tavernLorebookPersonaNote": "Todas as conversas em que você é esta persona usam estes.",
+  "tavernLorebookPickEmpty": "Nenhum lorebook na biblioteca ainda",
+  "tavernLorebookOpenLibrary": "Importe um na biblioteca",
+  "tavernLorebookMissing": "Um lorebook excluído",
+  "tavernLorebookMissingSubtitle": "Ainda associado e ignorado nas respostas; desative para desvincular",
+  "tavernPresetOrder": "Reordenar",
+  "tavernPresetOrderNote": "Arraste pelas alças à direita para reordenar. Os prompts são enviados de cima para baixo; itens desativados ficam no lugar.",
+  "tavernPresetPromptOff": "Desativado",
+  "tavernPrefill": "Pré-preenchimento",
+  "tavernPrefillOn": "Começar a resposta com isto",
+  "tavernPrefillOnSubtitle": "O modelo continua a partir daí",
+  "tavernPrefillText": "Texto inicial",
+  "tavernPrefillTextEmpty": "Ainda não escrito",
+  "tavernPrefillTarget": "Vai em",
+  "tavernPrefillContent": "Resposta",
+  "tavernPrefillReasoning": "Raciocínio",
+  "tavernPrefillNote": "“Raciocínio” só vale com o raciocínio ativado (senão vai para a resposta). Ignorado ao continuar.",
+  "tavernPresetPromptEmpty": "Vazio",
+  "tavernThinkingSeconds": "{seconds}s",
+  "@tavernThinkingSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeletedCount": "{count, plural, =1{1 mensagem excluída} other{{count} mensagens excluídas}}",
+  "@tavernDeletedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeleteFromUndoable": "Desta até a última, com suas alternativas e ramificações. Dá para desfazer por alguns segundos.",
+  "tavernUndoFailed": "Não foi possível desfazer",
+  "tavernShowUsage": "Mostrar uso e custo sob cada resposta",
+  "tavernShowUsageSubtitle": "Mostra tokens de entrada/saída, além das estimativas de custo de pico/fora de pico do DeepSeek",
+  "tavernUsageLine": "Entrada {input} · saída {output}",
+  "@tavernUsageLine": {
+    "placeholders": {
+      "input": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "output": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "tavernUsageLineCached": "Entrada {input} ({cached} em cache) · saída {output}",
+  "@tavernUsageLineCached": {
+    "placeholders": {
+      "input": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "cached": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "output": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "tavernUsageCost": "cerca de {usd}",
+  "@tavernUsageCost": {
+    "placeholders": {
+      "usd": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernUsageCostUnder": "menos de {usd}",
+  "@tavernUsageCostUnder": {
+    "placeholders": {
+      "usd": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernCostAlert": "Lembrete de custo por turno",
+  "tavernCostAlertSubtitle": "Avisa acima do campo quando o custo estimado de um turno do DeepSeek passar disto (outros modelos não são estimados)",
+  "tavernCostAlertOff": "Desativado",
+  "tavernCostAlertNotice": "Este turno custou {cost}, acima da sua linha de lembrete de {line}",
+  "@tavernCostAlertNotice": {
+    "placeholders": {
+      "cost": {
+        "type": "String"
+      },
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernSearchChat": "Buscar nesta conversa",
+  "tavernSearchChatHint": "Uma linha, uma palavra",
+  "tavernSearchChatIdle": "Busca em todas as ramificações e mensagens ocultas (exceto raciocínio). Toque em um resultado para ler.",
+  "tavernSearchChatNone": "Nada encontrado para “{query}”",
+  "@tavernSearchChatNone": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernSearchChatFound": "{count, plural, =1{1 encontrado} other{{count} encontrados, mais recentes primeiro}}",
+  "@tavernSearchChatFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeleteOne": "Excluir só esta",
+  "tavernDeleteOneTitle": "Excluir só esta mensagem?",
+  "tavernDeleteOneMessage": "As mensagens seguintes continuam, unidas à anterior. Não dá para desfazer.",
+  "tavernLorebookAdd": "Adicionar uma entrada",
+  "tavernLorebookStart": "Nenhum lorebook ainda. Adicione uma entrada para inserir contexto sempre que suas palavras-chave aparecerem.",
+  "tavernLorebookEntryNew": "Nova entrada",
+  "tavernLorebookEntryEdit": "Editar entrada",
+  "tavernLorebookFieldName": "Nome da entrada",
+  "tavernLorebookFieldNameHelp": "Só para você localizá-la; não é enviado ao modelo.",
+  "tavernLorebookFieldKeys": "Chaves",
+  "tavernLorebookFieldKeysHelp": "Quando a conversa menciona alguma destas, o texto vai para o prompt. Separe com vírgulas.",
+  "tavernLorebookFieldSecondary": "Chaves secundárias",
+  "tavernLorebookFieldSecondaryHelp": "Se preenchidas, a entrada também é conferida com elas conforme definido abaixo.",
+  "tavernLorebookFieldContent": "Texto",
+  "tavernLorebookFieldConstantSubtitle": "Sempre incluída, com ou sem chaves",
+  "tavernLorebookFieldEnabled": "Ativada",
+  "tavernLorebookFieldPosition": "Vai",
+  "tavernLorebookBeforeChar": "Antes do personagem",
+  "tavernLorebookAfterChar": "Depois do personagem",
+  "tavernLorebookFieldOrder": "Ordem",
+  "tavernLorebookFieldOrderHelp": "Números maiores vêm primeiro e entram primeiro.",
+  "tavernLorebookEntryDelete": "Excluir esta entrada",
+  "tavernLorebookEntryDeleteTitle": "Excluir a entrada “{name}”?",
+  "@tavernLorebookEntryDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLorebookEntryDeleteMessage": "Ela sai do cartão de vez.",
+  "tavernNarrator": "Narrador",
+  "tavernSendOptions": "Outras formas de enviar",
+  "tavernSendOnly": "Enviar sem resposta",
+  "tavernNarrate": "Enviar como narração",
+  "tavernSendFailed": "Não foi possível enviar",
+  "tavernStateVariables": "Variáveis",
+  "tavernStateVariablesNote": "Variáveis salvas por macros como {{setvar}}, conforme a mensagem atual. Toque em uma para ver ou alterar.",
+  "tavernData": "Dados",
+  "tavernBackup": "Fazer backup da taverna inteira",
+  "tavernBackupSubtitle": "Cartões, conversas, presets, lorebooks, personas e opções, em um zip",
+  "tavernBackingUp": "Fazendo backup…",
+  "tavernBackedUp": "Backup feito: {count} arquivos, {size}",
+  "@tavernBackedUp": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernBackupFailed": "Não foi possível fazer backup: {error}",
+  "@tavernBackupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernRestore": "Restaurar de um backup",
+  "tavernRestoreSubtitle": "Substituir esta taverna por um backup",
+  "tavernRestoreTitle": "Substituir esta taverna por este backup?",
+  "tavernRestoreMessage": "Substitui todos os cartões, conversas, presets e opções atuais (faça backup antes se precisar). Um backup ruim deixa os dados atuais intactos.",
+  "tavernRestoreAction": "Restaurar",
+  "tavernRestoring": "Restaurando…",
+  "tavernRestored": "Restaurado: {count} arquivos",
+  "@tavernRestored": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernRestoreFailed": "Não foi possível restaurar; nada mudou aqui: {error}",
+  "@tavernRestoreFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLoreTest": "Testar",
+  "tavernLoreTestTitle": "Testar o lorebook",
+  "tavernLoreTestInput": "Diga algo",
+  "tavernLoreTestHint": "Uma linha que você espera que traga uma entrada",
+  "tavernLoreTestNote": "Testa só esta linha e as entradas sempre ativas (ignora histórico, fixação e recarga). Sem chamada ao modelo.",
+  "tavernLoreTestHits": "Vão para o prompt ({count})",
+  "@tavernLoreTestHits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLoreTestNone": "Esta linha não traz nenhuma entrada.",
+  "tavernLoreTestOverflow": "Acima do orçamento do lorebook; as entradas posteriores ficaram de fora.",
+  "tavernLoreTestFailed": "Não foi possível testar: {error}",
+  "@tavernLoreTestFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLoreReasonKeys": "Palavra-chave {keys}",
+  "@tavernLoreReasonKeys": {
+    "placeholders": {
+      "keys": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLoreReasonSticky": "Fixa, ainda ativa",
+  "tavernLoreReasonDecorator": "Decorador",
+  "tavernLoreAtDepth": "Na profundidade {depth}",
+  "@tavernLoreAtDepth": {
+    "placeholders": {
+      "depth": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLoreNearNote": "Junta à nota do autor",
+  "tavernLoreNearExamples": "Junto ao diálogo de exemplo",
+  "tavernLoreOutlet": "Saída",
+  "tavernLoreOrder": "Ordem {order}",
+  "@tavernLoreOrder": {
+    "placeholders": {
+      "order": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernBranches": "Ramificações",
+  "tavernBranchesNote": "Cada linha é uma ramificação; linhas recuadas derivam do fim da linha acima. Toque para trocar ou renomear; ramificações inativas podem ser excluídas.",
+  "tavernBranchesEmpty": "Nenhuma mensagem nesta conversa ainda.",
+  "tavernBranchCount": "{count} mensagens",
+  "@tavernBranchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernBranchUntil": "até “{text}”",
+  "@tavernBranchUntil": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernBranchCurrent": "Atual",
+  "tavernBranchSwitch": "Mudar para esta ramificação",
+  "tavernBranchSwitchSubtitle": "Continua de onde parou",
+  "tavernBranchName": "Dar nome a esta ramificação",
+  "tavernBranchRename": "Renomear",
+  "tavernBranchNameHint": "ex.: A rota do porão",
+  "tavernBranchNameCaption": "Só para você encontrá-la de novo; deixe vazio para remover.",
+  "tavernBranchSwitched": "Mudou para esta ramificação",
+  "tavernBranchFailed": "Não foi possível fazer isso: {error}",
+  "@tavernBranchFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernCardTheme": "Usar a aparência do cartão",
+  "tavernCardThemeSubtitle": "A cor de destaque, cores dos nomes, layout e fundo definidos pelo cartão; desativado, esta página decide",
+  "tavernShelfSort": "Ordenar",
+  "tavernShelfOrderRecent": "Jogados recentemente",
+  "tavernShelfOrderName": "Nome",
+  "tavernShelfOrderImported": "Importados recentemente",
+  "tavernFavorite": "Favorito",
+  "tavernUnfavorite": "Remover dos favoritos",
+  "tavernFavorited": "Favorito",
+  "tavernChatSearchHint": "Buscar conversas: quem, título, última linha",
+  "tavernNoChatMatch": "Nenhuma conversa correspondente",
+  "tavernCharacterTabChats": "Conversas",
+  "tavernCharacterTabCard": "Cartão",
+  "tavernCharacterTabSetup": "Configuração",
+  "tavernCharacterNoDefinition": "Este cartão não tem definição nem notas.",
+  "tavernNovelIndent": "Recuar parágrafos no modo 小说",
+  "tavernNovelIndentSubtitle": "Cada parágrafo começa dois caracteres à frente, como num livro",
+  "tavernShelfSelect": "Selecionar",
+  "tavernShelfPicked": "{count} selecionados",
+  "@tavernShelfPicked": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernShelfExport": "Exportar os cartões selecionados",
+  "tavernDeleteCharactersTitle": "Excluir estes {count} personagens?",
+  "@tavernDeleteCharactersTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernQuickRepliesAll": "Todas",
+  "tavernQuickRepliesManage": "Gerenciar respostas rápidas",
+  "tavernSpeakNext": "Deixar {name} continuar",
+  "@tavernSpeakNext": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernSettingsConnection": "Modelo e conexão",
+  "tavernDefaultPreset": "Preset padrão",
+  "tavernDefaultPresetPick": "O preset usado pelas novas conversas",
+  "tavernGenerationInPreset": "Alterar as opções de {name}",
+  "@tavernGenerationInPreset": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernGenerationPresetNote": "As novas conversas usam “{name}” — edite contexto, tamanho da resposta e temperatura lá. Conversas com preset próprio mantêm o seu.",
+  "@tavernGenerationPresetNote": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStorage": "Armazenamento",
+  "tavernStorageCounting": "Calculando…",
+  "tavernStorageCharacters": "Cartões de personagem",
+  "tavernStorageChats": "Conversas, presets e personas",
+  "tavernStorageLive2d": "Figuras Live2D",
+  "tavernStorageOther": "Fundos, lorebooks, regex e opções",
+  "tavernStorageNote": "Guardado só neste aparelho — faça backup da taverna antes de trocar de celular ou desinstalar.",
+  "tavernDefaultPresetEmpty": "Importe presets em Biblioteca › Presets para escolher outro.",
+  "tavernQuickRepliesAdded": "{count, plural, =1{1 resposta rápida adicionada} other{{count} respostas rápidas adicionadas}}",
+  "@tavernQuickRepliesAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernQuickRepliesAddedSkipped": "{count} respostas rápidas adicionadas; {skipped} eram comandos de barra do ST e ficaram de fora",
+  "@tavernQuickRepliesAddedSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernImportChatNoName": "Esta conversa não diz de quem é; importe-a pela página do personagem",
+  "tavernImportChatNoCharacter": "Nenhum “{name}” único na estante; importe esta conversa pela página do personagem",
+  "@tavernImportChatNoCharacter": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernImportedChatsTo": "{count, plural, =1{1 conversa importada para “{name}”} other{{count} conversas importadas para “{name}”}}",
+  "@tavernImportedChatsTo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernImportUnknown": "Não foi possível identificar o que é {name}",
+  "@tavernImportUnknown": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernImportFileFailed": "Não foi possível importar {name}: {reason}",
+  "@tavernImportFileFailed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernIslands": "Páginas web nas mensagens",
+  "tavernIslandsSubtitle": "Renderiza o HTML/CSS do cartão (barras de status, painéis) em uma visualização web isolada; desativado mostra texto simples",
+  "tavernSettingsSafety": "Segurança",
+  "tavernIslandNoScripts": "Sem scripts de cartão nessas páginas",
+  "tavernSPresetExternal": "Presets carregam seu próprio SPreset",
+  "tavernSPresetExternalSubtitle": "Por padrão usa o SPreset embutido, sem scripts externos; ative para carregar o do próprio preset",
+  "tavernIslandNoScriptsSubtitle": "O JavaScript do próprio cartão não roda; barras de status que dependem dele ficam paradas",
+  "tavernIslandOffline": "Manter essas páginas offline",
+  "tavernIslandOfflineSubtitle": "Só imagens e fontes dentro do cartão; nada é carregado da internet",
+  "tavernSessionUsage": "Uso desta conversa",
+  "tavernSessionUsageNote": "{count, plural, =1{1 resposta nesta ramificação} other{{count} respostas nesta ramificação}}, somadas; alternativas substituídas não contam",
+  "@tavernSessionUsageNote": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernSessionUsageNone": "O modelo ainda não informou nenhum uso",
+  "tavernSessionUsageCost": "≈ {usd} pelas tarifas de pico/fora de pico do DeepSeek (as estimativas ficam um pouco altas em feriados com fora de pico o dia todo)",
+  "@tavernSessionUsageCost": {
+    "placeholders": {
+      "usd": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStageCost": "Cerca de {usd} pelos preços de tabela do DeepSeek",
+  "@tavernStageCost": {
+    "placeholders": {
+      "usd": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernSessionUsageUnpriced": "{count, plural, =1{1 resposta usou um modelo fora da tabela de preços e não entra no custo} other{{count} respostas usaram modelos fora da tabela de preços e não entram no custo}}",
+  "@tavernSessionUsageUnpriced": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernComposerNoKey": "Configure um modelo para começar",
+  "tavernWriteOwn": "Criar seu próprio personagem",
+  "tavernWriteOwnSubtitle": "Começar com um cartão em branco",
+  "tavernNewCharacterName": "Novo personagem",
+  "tavernSearchGoTo": "Ir até ele na conversa",
+  "tavernBookmarks": "Marcadores",
+  "tavernBookmarkAdd": "Marcar",
+  "tavernBookmarkRemove": "Remover marcador",
+  "tavernBookmarkAdded": "Marcado; encontre em Palco › Esta conversa › Marcadores",
+  "tavernBookmarkRemoved": "Marcador removido",
+  "tavernBookmarksEmpty": "Nenhum marcador ainda",
+  "tavernBookmarksEmptyMessage": "Pressione e segure uma mensagem e escolha Marcar",
+  "tavernBookmarkGone": "Essa linha não existe mais; o marcador foi removido",
+  "tavernUsageStats": "Uso",
+  "tavernUsageStatsSubtitle": "Quantos tokens cada conversa consumiu e aproximadamente quanto custou",
+  "tavernUsageAllNote": "Respostas na linha atual de cada conversa, somadas; alternativas substituídas não contam",
+  "tavernUsageChatReplies": "{count} respostas · {completion} de saída",
+  "@tavernUsageChatReplies": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "completion": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernSlashNoReply": "Ainda não há resposta para fazer isso",
+  "tavernRegexTest": "Testar",
+  "tavernRegexTestFind": "Localizar",
+  "tavernRegexTestReplace": "Substituir por",
+  "tavernRegexTestInput": "Um texto",
+  "tavernRegexTestHint": "Cole uma resposta para testar",
+  "tavernRegexTestNote": "Testa esta regra localmente, independentemente de escopo ou ativação. Sem chamada ao modelo.",
+  "tavernRegexTestMacros": "Macros como {{char}} não são preenchidas aqui; são usadas como escritas.",
+  "tavernRegexTestNone": "Sem correspondência; o texto fica como está",
+  "tavernRegexTestResult": "Depois ({count} substituições)",
+  "@tavernRegexTestResult": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernRegexTestFailed": "Não foi possível testar: {reason}",
+  "@tavernRegexTestFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStateNote": "Conforme a mensagem atual. Toque em uma para ver ou alterar; as mudanças voltam com esta mensagem.",
+  "tavernStatePreview": "Nada salvo ainda; estes são os valores iniciais.",
+  "tavernStateChanged": "alterado",
+  "tavernStateHidden": "Spoiler · toque para ver",
+  "tavernStateWhole": "Tudo",
+  "tavernStateEdit": "Alterar",
+  "tavernStateEditText": "O texto é mantido como escrito",
+  "tavernStateEditJson": "Escreva JSON: um número, true / false, \"texto entre aspas\", […], {…}",
+  "tavernStateEditBad": "Isso não é JSON válido; nada mudou",
+  "tavernStateEditSaved": "Alterado",
+  "tavernStateEditSame": "Já era assim",
+  "tavernStateEditRefused": "Não alterado: {reason}",
+  "@tavernStateEditRefused": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDirectorAuto": "O diretor age sozinho",
+  "tavernDirectorAutoNote": "Só nesta conversa. A cada poucos turnos o modelo é consultado mais uma vez, o que gasta um pouco mais.",
+  "tavernDirectorRun": "Consultar o diretor agora",
+  "tavernDirectorRunning": "O diretor está pensando…",
+  "tavernDirectorBeat": "O próximo momento",
+  "tavernDirectorSuggestions": "Você poderia…",
+  "tavernDirectorSuggestionsNote": "Toque em uma para colocá-la na caixa",
+  "tavernDirectorNotes": "As notas do diretor",
+  "tavernDirectorStale": "Pensado para um momento anterior; guardado para leitura.",
+  "tavernDirectorFailed": "A última tentativa não funcionou: {reason}",
+  "@tavernDirectorFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDirectorRunFailed": "Não foi possível fazer isso: {reason}",
+  "@tavernDirectorRunFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernBranchHere": "Ramificar daqui",
+  "tavernBranchedHere": "Voltou a esta mensagem; o que veio depois fica em Ramificações",
+  "tavernBranchHereFailed": "Não foi possível voltar a esta mensagem",
+  "tavernStateItems": "{count} itens",
+  "@tavernStateItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStateSearch": "Buscar nos valores",
+  "tavernStateNoMatch": "Nada corresponde",
+  "tavernRuns": "Registro em segundo plano",
+  "tavernRunsNote": "Registra edições de estado, execuções do diretor, eventos do cartão e passos da história (mais recentes primeiro, até 100). Toque para ver detalhes brutos.",
+  "tavernRunsEmpty": "Nada ainda",
+  "tavernRunsEmptyMessage": "Alterações no estado e execuções do diretor aparecem aqui.",
+  "tavernRunUser": "Você",
+  "tavernRunModel": "O modelo",
+  "tavernRunRules": "Regras do cartão",
+  "tavernRunStopped": "Turno interrompido",
+  "tavernRunDirector": "Diretor",
+  "tavernRunDirectorFailed": "Falha no diretor",
+  "tavernRunEvent": "Evento do cartão",
+  "tavernRunStory": "História",
+  "tavernRunSecret": "Segredo",
+  "tavernRunNotKept": "Não mantido",
+  "tavernRunGone": "A mensagem dele não existe mais",
+  "tavernRunMore": "e mais {count}",
+  "@tavernRunMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectCache": "Cache",
+  "tavernInspectCacheKept": "Mesmo início do último turno",
+  "tavernInspectCacheBroken": "Alterado a partir da parte {index}",
+  "@tavernInspectCacheBroken": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectCacheMiss": "Sem cache daqui em diante (~{tokens} tokens; as partes anteriores coincidiram). Costuma ser uma entrada de lorebook no topo que mudou.",
+  "@tavernInspectCacheMiss": {
+    "placeholders": {
+      "tokens": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectCacheBreak": "O cache quebra aqui",
+  "tavernPaletteSt": "ST",
+  "tavernStTheme": "Tema do ST: {name}",
+  "@tavernStTheme": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStThemeNote": "Com as cores “ST”, citações e *ações* usam a paleta dele (ajustada automaticamente se muito fraca).",
+  "tavernStThemeImport": "Importar um tema do ST",
+  "tavernStThemeImportNote": "Pega as cores de citação e itálico e o CSS personalizado de um arquivo de tema exportado do SillyTavern.",
+  "tavernStThemeCss": "Usar o CSS personalizado dele",
+  "tavernStThemeCssSubtitle": "Aplica ao canvas de página inteira com as cores “ST”. Desative se o layout quebrar — as cores permanecem.",
+  "tavernStThemeRemove": "Remover",
+  "tavernStThemeImported": "Agora usando as cores do tema ST “{name}”",
+  "@tavernStThemeImported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStThemeNoColors": "“{name}” não tem cor de citação ou itálico nem CSS personalizado para usar",
+  "@tavernStThemeNoColors": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPromptContent": "Conteúdo",
+  "tavernPromptRole": "Falado como",
+  "tavernPromptRoleSystem": "Sistema",
+  "tavernPromptRoleUser": "Usuário",
+  "tavernPromptRoleAssistant": "Assistente",
+  "tavernPromptPosition": "Posição",
+  "tavernPromptRelative": "Em ordem",
+  "tavernPromptInChat": "Na conversa",
+  "tavernPromptDepth": "Profundidade",
+  "tavernPromptDepthNote": "Insere a {depth} mensagens do fim (0 = bem no fim), como o In-Chat do ST.",
+  "@tavernPromptDepthNote": {
+    "placeholders": {
+      "depth": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPromptRelativeNote": "Enviado onde a ordem do preset o coloca, como o Relative do ST.",
+  "tavernPromptPlace": "Na conversa · profundidade {depth}",
+  "@tavernPromptPlace": {
+    "placeholders": {
+      "depth": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPromptOrder": "Ordem nesta profundidade",
+  "tavernPromptOrderNote": "Quando vários ficam na mesma profundidade, o número menor vem primeiro (100 por padrão).",
+  "tavernPromptForbid": "Impedir o cartão de substituí-lo",
+  "tavernPromptForbidMain": "O prompt de sistema do próprio cartão não substituirá este.",
+  "tavernPromptForbidJailbreak": "As instruções pós-histórico do próprio cartão não substituirão estas.",
+  "tavernLoreCommon": "Comum",
+  "tavernLoreMore": "Mais",
+  "tavernLorePosAnTop": "Antes da nota do autor",
+  "tavernLorePosAnBottom": "Depois da nota do autor",
+  "tavernLorePosExampleTop": "Antes dos exemplos",
+  "tavernLorePosExampleBottom": "Depois dos exemplos",
+  "tavernLorePosOutlet": "Saída",
+  "tavernLoreLogic": "Como as chaves secundárias contam",
+  "tavernLoreLogicAndAny": "Qualquer",
+  "tavernLoreLogicAndAll": "Todas",
+  "tavernLoreLogicNotAny": "Nenhuma",
+  "tavernLoreLogicNotAll": "Não todas",
+  "tavernLoreProbability": "Chance",
+  "tavernLoreCase": "Maiúsculas e minúsculas",
+  "tavernLoreWhole": "Palavras inteiras",
+  "tavernLoreDefault": "Padrão",
+  "tavernLoreYes": "Sim",
+  "tavernLoreNo": "Não",
+  "tavernLorePosDepth": "Na profundidade",
+  "tavernLibraryBookOpen": "Entradas",
+  "tavernLibraryBookNote": "As alterações são gravadas neste livro; onde ele estiver associado, valem a partir do próximo turno.",
+  "tavernBranchDelete": "Excluir esta ramificação",
+  "tavernBranchDeleteTitle": "Excluir esta ramificação?",
+  "tavernBranchDeleteMessage": "Exclui {count} mensagens desta ramificação e de suas derivações (dá para desfazer por pouco tempo). Sua linha ativa fica intacta.",
+  "@tavernBranchDeleteMessage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLetterFrom": "Uma carta de {from}",
+  "@tavernLetterFrom": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLetter": "Uma carta",
+  "tavernComponentMore": "Mostrar tudo",
+  "tavernComponentLess": "Mostrar menos",
+  "tavernItemTaken": "Obtido",
+  "tavernClue": "Pista",
+  "tavernPhoneFrom": "Mensagem de {from}",
+  "@tavernPhoneFrom": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPhoneMessage": "Uma mensagem",
+  "tavernRollCheck": "Teste: {skill}",
+  "@tavernRollCheck": {
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernRoll": "Rolar",
+  "tavernRollSuccess": "Sucesso",
+  "tavernRollFailure": "Falha",
+  "tavernGameHere": "Um mini-game aparece aqui; ainda não dá para jogar aqui",
+  "tavernCanvasReplied": "{name} respondeu",
+  "@tavernCanvasReplied": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernMvuIssues": "As variáveis deste cartão tiveram um problema",
+  "tavernMvuUnfinished": "As variáveis desta mensagem não foram totalmente atualizadas; o texto foi mantido",
+  "tavernRegexEdit": "Editar regra",
+  "tavernRegexFieldName": "Nome",
+  "tavernRegexFieldFindHelp": "Escreva /padrão/flags, ex.: /(hi|bye)/gi",
+  "tavernRegexFieldReplaceHelp": "$1 é o primeiro grupo; {{match}} é a correspondência inteira",
+  "tavernRegexFieldTrim": "Remover antes",
+  "tavernRegexFieldTrimHelp": "Um por linha, cortados da correspondência antes da substituição",
+  "tavernRegexPlacement": "Aplica-se a",
+  "tavernRegexPlaceUser": "Suas mensagens",
+  "tavernRegexPlaceAi": "Respostas",
+  "tavernRegexPlaceSlash": "Comandos de barra",
+  "tavernRegexPlaceWorld": "Informações do mundo",
+  "tavernRegexPlaceReasoning": "Raciocínio",
+  "tavernRegexPhase": "Altera",
+  "tavernRegexPhaseWrite": "O texto",
+  "tavernRegexPhaseDisplay": "Exibição",
+  "tavernRegexPhasePrompt": "Prompt",
+  "tavernRegexPhaseBoth": "Ambos",
+  "tavernRegexPhaseNote": "O texto: reescreve a mensagem salva. Exibição: só o que você vê. Prompt: só o que é enviado ao modelo.",
+  "tavernRegexMinDepth": "Da profundidade",
+  "tavernRegexMaxDepth": "Até a profundidade",
+  "tavernRegexDepthHelp": "Vazio significa qualquer uma; 0 é a mensagem mais recente",
+  "tavernRegexSubstitute": "Macros no padrão",
+  "tavernRegexSubstituteNone": "Deixar",
+  "tavernRegexSubstituteRaw": "Expandir",
+  "tavernRegexSubstituteEscaped": "Expandir escapadas",
+  "tavernRegexRunOnEdit": "Também quando uma mensagem é editada",
+  "tavernRegexFieldEnabled": "Usar esta regra",
+  "tavernRegexSavedIncompatible": "Salvo. Esta regra não pode ser executada aqui, então é ignorada",
+  "tavernRegexGone": "Esta regra não existe mais; volte para a lista",
+  "tavernRegexDeferred": "Usa macros; só se sabe se roda quando rodar",
+  "tavernRegexTryDraft": "Testar como preenchido",
+  "tavernRegexDepthAny": "Qualquer",
+  "tavernCanvas": "Canvas de página inteira (teste)",
+  "tavernCardScriptsHint": "{count, plural, =1{1 script de cartão precisa do canvas de página inteira} other{{count} scripts de cartão precisam do canvas de página inteira}}",
+  "@tavernCardScriptsHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernCardScriptsHintAction": "Ativar",
+  "tavernRender": "Como aparece",
+  "tavernRenderSubtitle": "Vale para as conversas individuais deste personagem. Estilo exige visualização web ou canvas; scripts rodam só no canvas",
+  "tavernRenderText": "Texto",
+  "tavernRenderIslands": "Páginas",
+  "tavernRenderCanvas": "Canvas",
+  "tavernCanvasSubtitle": "Renderiza a conversa inteira como uma página web no estilo do ST, para os estilos abrangerem as mensagens e os scripts do cartão rodarem (desative o bloqueio de scripts acima para desligar). Não usado no modo visual novel.",
+  "tavernCanvasReloaded": "A página foi recarregada",
+  "tavernLowPower": "Páginas econômicas",
+  "tavernLowPowerSubtitle": "Sem desfoque nem animações em loop nas páginas web dos cartões, para o celular rodar mais fluido",
+  "tavernGroupSpeaking": "{name} está falando",
+  "@tavernGroupSpeaking": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernGroupThen": "depois {names}",
+  "@tavernGroupThen": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernGroupNoSpeakers": "Ninguém assumiu este turno. Toque em um nome acima para que fale.",
+  "tavernGroupSpeakNext": "Deixar continuar",
+  "tavernGroupNew": "Nova conversa em grupo",
+  "tavernGroupMembers": "Quem participa",
+  "tavernGroupMembersNote": "Na ordem escolhida; o primeiro é o anfitrião.",
+  "tavernGroupHost": "Anfitrião",
+  "tavernGroupTitle": "Nome",
+  "tavernGroupActivation": "Rodízio",
+  "tavernGroupNatural": "Natural",
+  "tavernGroupListOrder": "Em ordem",
+  "tavernGroupRandom": "Aleatório",
+  "tavernGroupManual": "Manual",
+  "tavernGroupDirector": "Diretor",
+  "tavernGroupNaturalNote": "Como no SillyTavern: quem é citado fala primeiro, os demais conforme o quão falantes são.",
+  "tavernGroupListOrderNote": "Cada turno desce a lista de cima para baixo (os silenciados são pulados).",
+  "tavernGroupRandomNote": "Cada turno escolhe alguém que não falou desde a sua última linha.",
+  "tavernGroupManualNote": "Ninguém fala sozinho; toque em um nome acima da caixa para que fale.",
+  "tavernGroupDirectorNote": "O diretor escolhe quem fala em seguida, conforme a história avança.",
+  "tavernGroupPickTwo": "Escolha pelo menos dois",
+  "tavernGroupCreate": "Criar ({count})",
+  "@tavernGroupCreate": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernGroupCreateFailed": "Não foi possível criar o grupo: {reason}",
+  "@tavernGroupCreateFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernGroupTag": "Grupo",
+  "tavernGroupMemberCount": "{count} membros",
+  "@tavernGroupMemberCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernGroupSettings": "Opções do grupo",
+  "tavernGroupMaxSpeakers": "Máximo por turno",
+  "tavernGroupSelfResponses": "Podem responder a si mesmos",
+  "tavernGroupSelfResponsesNote": "Quem falou por último pode falar de novo neste turno.",
+  "tavernGroupHostNote": "Anfitrião: {name}; o estado compartilhado da história fica nesse cartão.",
+  "@tavernGroupHostNote": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernGroupMuted": "Silenciado",
+  "tavernGroupMutedNote": "Não fala por conta própria; ainda fala quando citado.",
+  "tavernGroupTalkativeness": "Tagarelice",
+  "tavernGroupTalkativenessNote": "Em turnos naturais, quanto maior, mais chance de falar.",
+  "tavernGroupHelperModel": "Modelo auxiliar",
+  "tavernGroupHelperModelNote": "Ótimo para personagens secundários: auto usa o DeepSeek Flash (sem raciocínio), ou o modelo principal nos demais casos.",
+  "tavernGroupMoveUp": "Mover para cima",
+  "tavernGroupMoveDown": "Mover para baixo",
+  "tavernGroupRemove": "Remover do grupo",
+  "tavernGroupAdd": "Adicionar um personagem",
+  "tavernGroupNoOthers": "Todos da estante já estão nele",
+  "tavernGroupUnavailable": "Cartão ausente",
+  "tavernGroupSaveFailed": "Não foi possível salvar: {reason}",
+  "@tavernGroupSaveFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernGroupErrorNotGroup": "Isto não é mais uma conversa em grupo",
+  "tavernGroupErrorCharacterNotFound": "O cartão desse personagem não existe mais",
+  "tavernGroupErrorMemberExists": "Esse personagem já está no grupo",
+  "tavernGroupErrorMemberNotFound": "Esse personagem não está mais no grupo",
+  "tavernGroupErrorInvalidMembers": "Os membros não podem se repetir, e um grupo precisa de pelo menos um personagem",
+  "tavernGroupErrorInvalidTalkativeness": "A tagarelice vai de 0 a 1",
+  "tavernGroupErrorInvalidLimit": "Pelo menos um membro fala a cada rodada",
+  "tavernGroupErrorInvalidOrder": "Essa ordem não corresponde aos membros; abra de novo e reordene",
+  "tavernGroupErrorHostInUse": "Este personagem é anfitrião de uma conversa em grupo; exclua essa conversa primeiro",
+  "tavernGroupErrorInvalidTitle": "O nome de uma conversa em grupo não pode ficar em branco",
+  "tavernToolRollUnsettled": "🎲 {dice}: resultado ainda não confirmado",
+  "@tavernToolRollUnsettled": {
+    "placeholders": {
+      "dice": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernToolRollNotDone": "🎲 {dice}: não rolado",
+  "@tavernToolRollNotDone": {
+    "placeholders": {
+      "dice": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernToolRollPass": "alvo {target}, passou",
+  "@tavernToolRollPass": {
+    "placeholders": {
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernToolRollFail": "alvo {target}, errou",
+  "@tavernToolRollFail": {
+    "placeholders": {
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernToolMemory": "Quer lembrar: \"{text}\"",
+  "@tavernToolMemory": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernToolMemoryAccept": "Lembrar",
+  "tavernToolMemoryReject": "Não",
+  "tavernToolMemoryStaged": "Decidido quando este turno for escrito",
+  "tavernToolMemoryIneligible": "Não é possível decidir agora: {reason}",
+  "@tavernToolMemoryIneligible": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernToolMemoryAccepted": "Lembrado",
+  "tavernToolMemoryAuto": "Lembrado pela configuração automática",
+  "tavernToolMemoryRejected": "Não lembrado",
+  "tavernToolMemoryInactive": "Este turno não terminou normalmente; não lembrado",
+  "tavernToolMemoryWaiting": "Sua última decisão ainda não foi aplicada",
+  "tavernToolMemoryNotApplied": "Não lembrado: {reason}",
+  "@tavernToolMemoryNotApplied": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernToolMemoryFailed": "Não foi aplicado: {detail}",
+  "@tavernToolMemoryFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernToolReasonRevision": "mudou; atualize e decida de novo",
+  "tavernToolReasonResolved": "já decidido",
+  "tavernToolReasonContext": "a conversa mudou",
+  "tavernToolReasonDeleted": "essa resposta foi excluída",
+  "tavernToolReasonChanged": "essa resposta foi editada",
+  "tavernToolReasonBranch": "não está na ramificação atual",
+  "tavernToolReasonInactive": "não está mais ativo",
+  "tavernToolReasonUnknown": "motivo desconhecido",
+  "tavernToolPolicy": "Ferramentas",
+  "tavernToolPolicyRoll": "Deixar personagens rolarem dados",
+  "tavernToolPolicyRollSubtitle": "Quando uma resposta precisa de uma rolagem, a taverna rola e guarda o resultado",
+  "tavernToolPolicyRemember": "Deixar personagens fazerem anotações",
+  "tavernToolPolicyRememberSubtitle": "O que um personagem acha que vale lembrar vai para a memória, conforme definido abaixo",
+  "tavernToolPolicyMode": "Anotações",
+  "tavernToolPolicyModeAsk": "Perguntar antes",
+  "tavernToolPolicyModeAuto": "Automaticamente",
+  "tavernToolPolicyDiagnostics": "Parte desta configuração não pôde ser lida; a ferramenta a que pertence fica desligada por enquanto",
+  "tavernToolPolicyNote": "Ativo só no DeepSeek com raciocínio desligado. Vale a partir do próximo turno; os cartões podem substituir.",
+  "tavernToolPolicyFailed": "Não alterado: {detail}",
+  "@tavernToolPolicyFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernChatTools": "Ferramentas nesta conversa",
+  "tavernChatToolFollow": "Conforme definido",
+  "tavernChatToolOn": "Ativadas",
+  "tavernChatToolOff": "Desativadas",
+  "tavernChatToolNow": "Nesta conversa: dados {roll}, memórias {remember}",
+  "@tavernChatToolNow": {
+    "placeholders": {
+      "roll": {
+        "type": "String"
+      },
+      "remember": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernChatToolHeld": "O que as opções da Taverna desativaram continua desativado, mesmo se ativado aqui",
+  "tavernInspectRequests": "{count} requisições",
+  "@tavernInspectRequests": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectUsageTotals": "Entrada {prompt} (em cache {hit}) · saída {completion}",
+  "@tavernInspectUsageTotals": {
+    "placeholders": {
+      "prompt": {
+        "type": "String"
+      },
+      "hit": {
+        "type": "String"
+      },
+      "completion": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernReqUsagePrompt": "Entrada",
+  "tavernReqUsageCache": "Em cache",
+  "tavernReqUsageCompletion": "Saída",
+  "tavernReqUsageLine": "{field}: {parts}",
+  "@tavernReqUsageLine": {
+    "placeholders": {
+      "field": {
+        "type": "String"
+      },
+      "parts": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernReqUsageJoin": ", ",
+  "tavernReqUsageKnown": "{known} conhecidos",
+  "@tavernReqUsageKnown": {
+    "placeholders": {
+      "known": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernReqUsageUnknown": "{count} desconhecidos",
+  "@tavernReqUsageUnknown": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernReqUsageMissing": "{count} não informados",
+  "@tavernReqUsageMissing": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernReqUsageInvalid": "{count} informados com erro",
+  "@tavernReqUsageInvalid": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernToolFailBudget": "Atingiu o limite de ferramentas do turno e parou; dados já rolados ainda contam.",
+  "tavernToolFailBatch": "O modelo pediu ferramentas demais de uma vez; esse lote não foi executado",
+  "tavernToolFailProtocol": "A chamada de ferramenta do modelo estava malformada e não foi executada",
+  "tavernToolFailSnapshot": "A resposta deste modelo não pode continuar com ferramentas, então para aqui",
+  "tavernToolFailReceipt": "Não foi possível salvar o resultado de uma ferramenta; verifique este turno de novo em instantes",
+  "tavernToolFailAnchor": "A conversa mudou durante este turno, então ele não prosseguiu",
+  "tavernToolFail": "Algo deu errado com uma ferramenta",
+  "tavernToolFailDetail": "Algo deu errado com uma ferramenta: {detail}",
+  "@tavernToolFailDetail": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDiceUnsettled": "O resultado ainda não foi confirmado; verifique de novo",
+  "tavernDicePending": "Sua última rolagem ainda não foi confirmada",
+  "tavernDiceRecheck": "Verificar de novo",
+  "tavernDiceForget": "Deixar para lá",
+  "tavernDiceBusy": "Ocupado agora; role quando este turno for escrito",
+  "tavernDiceOff": "Os dados estão desativados nas opções da Taverna",
+  "tavernDiceFailed": "Não rolou: {detail}",
+  "@tavernDiceFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDiceNotSaved": "Não foi aplicado: {detail}",
+  "@tavernDiceNotSaved": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernChannel": "Canal",
+  "tavernChannelDeepSeek": "DeepSeek",
+  "tavernChannelDeepSeekNote": "Usa a chave do DeepSeek do app",
+  "tavernChannelAdd": "Adicionar um canal",
+  "tavernChannelEdit": "Editar canal",
+  "tavernChannelsNote": "Adicione qualquer endpoint compatível com OpenAI (relays, OpenRouter, modelos locais). As chaves ficam no armazenamento seguro deste celular. As estimativas de custo cobrem só o DeepSeek; os demais mostram tokens.",
+  "tavernChannelName": "Nome",
+  "tavernChannelNameHint": "Deixe vazio para usar o endereço",
+  "tavernChannelBaseUrlInvalid": "Comece com http:// ou https://",
+  "tavernChannelKeyOptional": "Um servidor local sem chave pode deixar isto vazio",
+  "tavernChannelKeyKept": "Uma chave está salva; deixe vazio para mantê-la",
+  "tavernChannelFetchModels": "Buscar lista",
+  "tavernChannelFetching": "Buscando…",
+  "tavernChannelFetchFailed": "Não foi possível obter a lista de modelos ({detail}). Você pode digitar o nome do modelo.",
+  "@tavernChannelFetchFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernChannelNoModels": "Este serviço não lista modelos. Digite o nome do modelo.",
+  "tavernChannelModelHint": "O nome do modelo que seu provedor informa",
+  "tavernChannelModelMissing": "Digite um nome de modelo",
+  "tavernChannelPickModel": "Escolher um modelo",
+  "tavernChannelSearchModels": "Buscar modelos",
+  "tavernChannelDeepSeekApi": "Enviar como API do DeepSeek",
+  "tavernChannelDeepSeekApiNote": "Habilita a continuação e o raciocínio do DeepSeek — ative só para o DeepSeek ou relays transparentes.",
+  "tavernChannelDelete": "Excluir canal",
+  "tavernChannelDeleteTitle": "Excluir “{name}”?",
+  "@tavernChannelDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernChannelDeleteMessage": "A chave dele também é excluída. Se estiver em uso, o DeepSeek assume.",
+  "tavernChannelCopyFromApp": "Copiar dos canais do app",
+  "tavernSetupDeepSeek": "Adicionar uma chave de API do DeepSeek",
+  "tavernSetupChannelNote": "Um modelo de terceiros, relay ou local",
+  "tavernChannelFromApp": "A Taverna agora usa “{name}” do app",
+  "@tavernChannelFromApp": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernModelName": "Nome do modelo",
+  "tavernNumberCustom": "Personalizado",
+  "tavernNumberType": "Digite um número",
+  "tavernNumberRange": "Digite um número de {min} a {max}",
+  "@tavernNumberRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernNumberRangeWhole": "Digite um número inteiro de {min} a {max}",
+  "@tavernNumberRangeWhole": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernTopP": "Top P",
+  "tavernPresencePenalty": "Penalidade de presença",
+  "tavernFrequencyPenalty": "Penalidade de frequência",
+  "tavernPresetSampling": "Amostragem",
+  "tavernChannelHeaders": "Cabeçalhos da requisição (opcional)",
+  "tavernChannelHeadersNote": "Um por linha, como “Nome: valor”. Guardados no armazenamento seguro deste celular, como a chave.",
+  "tavernChannelHeadersInvalid": "Escreva cada linha como “Nome: valor”",
+  "tavernAuxiliary": "Modelo auxiliar",
+  "tavernAuxiliaryNote": "Usado para o diretor, para escolher quem fala num grupo e para segredos",
+  "tavernAuxiliaryAuto": "Automático",
+  "tavernAuxiliaryAutoNote": "Segue o canal principal: Flash no DeepSeek, o mesmo modelo nos demais",
+  "tavernAuxiliaryDeepSeek": "DeepSeek Flash",
+  "tavernChannelKeyClear": "Limpar",
+  "tavernChannelKeyCleared": "A chave é limpa ao salvar",
+  "tavernDrafts": "Rascunhos",
+  "tavernDraftsSubtitle": "As mudanças ficam num rascunho até você escolher o que vai para o cartão real",
+  "tavernDraftsForCard": "Alterar este cartão com IA",
+  "tavernDraftsEmpty": "Nenhum rascunho ainda",
+  "tavernDraftsEmptyOwn": "Crie um rascunho e diga à IA como alterar este cartão.",
+  "tavernDraftsEmptyAll": "Crie um pela página de um personagem ou de um arquivo: ele continua rascunho, nada é importado.",
+  "tavernDraftNew": "Novo rascunho",
+  "tavernDraftFromFile": "Rascunho de um arquivo",
+  "tavernDraftSeedUnsupported": "{name} não é um cartão nem um lorebook",
+  "@tavernDraftSeedUnsupported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraft": "Rascunho",
+  "tavernDraftSubtitle": "Nada aqui está no cartão real ainda",
+  "tavernDraftGone": "Este rascunho não existe mais",
+  "tavernDraftKindCharacter": "Cartão",
+  "tavernDraftKindPreset": "Preset",
+  "tavernDraftNewSource": "{name} (ainda não salvo)",
+  "@tavernDraftNewSource": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraftGreetings": "Outras saudações",
+  "tavernDraftEntry": "Entrada {n}",
+  "@tavernDraftEntry": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftNoChanges": "Nenhuma mudança ainda",
+  "tavernDraftNoChangesHint": "Diga à IA abaixo o que mudar",
+  "tavernDraftBefore": "Era",
+  "tavernDraftAfter": "Fica",
+  "tavernDraftAbsent": "(nenhum)",
+  "tavernDraftRemoved": "Removido",
+  "tavernDraftAppliedChange": "Aplicado",
+  "tavernDraftDependsOn": "Vai junto com {n} alteração(ões) anterior(es)",
+  "@tavernDraftDependsOn": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftRemoveChange": "Tirar isto do rascunho",
+  "tavernDraftApply": "Aplicar {n}",
+  "@tavernDraftApply": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftSaveNew": "Salvar como novo",
+  "tavernDraftSavedNew": "Salvo como novo",
+  "tavernDraftChecked": "Verificado: nada encontrado",
+  "tavernDraftCannotApply": "Rascunhos de regex e preset podem ser visualizados, ainda não aplicados",
+  "tavernDraftApplied": "Aplicado a {name}",
+  "@tavernDraftApplied": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraftNoChange": "Igual ao atual: nada a mudar",
+  "tavernDraftNotApplied": "Não aplicado: {reason}",
+  "@tavernDraftNotApplied": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraftUnconfirmed": "A gravação ainda não foi confirmada. Não repita; confira o histórico em instantes.",
+  "tavernDraftApplyUnknown": "Sem resposta ({reason}); tocar de novo continua a mesma operação",
+  "@tavernDraftApplyUnknown": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraftBehind": "“{name}” mudou desde que este rascunho começou. Continue na versão mais recente e revise suas edições.",
+  "@tavernDraftBehind": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraftCatchUp": "Continuar a partir de agora",
+  "tavernDraftChangedMeanwhile": "O rascunho acabou de mudar; recarregado",
+  "tavernDraftPending": "A última gravação não foi confirmada; ainda não pode ser aplicada de novo",
+  "tavernDraftDelete": "Excluir rascunho",
+  "tavernDraftDeleteTitle": "Excluir este rascunho?",
+  "tavernDraftDeleteBody": "Só o rascunho vai embora; o que foi aplicado permanece.",
+  "tavernDraftAskHint": "O que mudar? ex.: uma saudação mais fria",
+  "tavernDraftAiSend": "Pedir à IA",
+  "tavernDraftAiStop": "Parar",
+  "tavernDraftAiTitle": "IA",
+  "tavernDraftAiRunning": "Trabalhando…",
+  "tavernDraftAiDone": "Pronto: as mudanças estão acima; escolha e aplique",
+  "tavernDraftAiStopped": "Parado",
+  "tavernDraftAiConflict": "O rascunho mudou nesse meio-tempo; a IA parou",
+  "tavernDraftAiBudget": "Quatro requisições usadas; parou aqui",
+  "tavernDraftAiFailed": "Algo deu errado",
+  "tavernDraftAiInterrupted": "Interrompido (o app fechou)",
+  "tavernDraftEarlier": "Pedido antes",
+  "tavernDraftRunReceipts": "{changes} edição(ões) · {requests} requisição(ões)",
+  "@tavernDraftRunReceipts": {
+    "placeholders": {
+      "changes": {
+        "type": "int"
+      },
+      "requests": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftHistory": "Versões",
+  "tavernDraftHistoryEmpty": "Nenhuma versão registrada ainda",
+  "tavernDraftHistoryNote": "Restaurar salva como uma nova versão; versões mais novas, imagens e conversas ficam intactas.",
+  "tavernDraftVersion": "Versão {n}",
+  "@tavernDraftVersion": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftVersionCurrent": "Atual",
+  "tavernDraftRestore": "Voltar para ela",
+  "tavernDraftRestoreTitle": "Voltar para a versão {n}?",
+  "@tavernDraftRestoreTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftRestoreBody": "Ela é salva como uma nova versão.",
+  "tavernDraftRestored": "De volta à versão {n}",
+  "@tavernDraftRestored": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftRestoreMoved": "Ela mudou nesse meio-tempo; tente de novo",
+  "tavernDraftPrompt": "Prompt com o rascunho",
+  "tavernDraftPromptSubtitle": "O que o próximo turno enviaria com as mudanças marcadas; nada é enviado",
+  "tavernDraftPromptFrom": "Depois de qual conversa",
+  "tavernDraftPromptFirst": "Uma nova conversa",
+  "tavernDraftPromptText": "Próxima linha (opcional)",
+  "tavernDraftPromptTextHint": "O que você diria",
+  "tavernDraftPromptShow": "Mostrar o prompt",
+  "tavernDraftPromptComplete": "Prompt",
+  "tavernDraftPromptUnsupported": "Parte deste cartão não pode ser montada fielmente numa prévia",
+  "tavernDraftPromptNote": "Os scripts do cartão não rodam numa prévia.",
+  "tavernDraftUsagePartial": "Informado: entrada {prompt} · saída {completion} (algumas requisições não informaram nada)",
+  "@tavernDraftUsagePartial": {
+    "placeholders": {
+      "prompt": {
+        "type": "String"
+      },
+      "completion": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraftTrial": "Testar",
+  "tavernDraftTrialSubtitle": "Algumas linhas com o rascunho numa conversa própria; conversas reais não são tocadas",
+  "tavernDraftTrialNote": "O modelo é realmente consultado e cobrado conforme o uso; no máximo quatro linhas.",
+  "tavernDraftTrialLine": "Linha {n}",
+  "@tavernDraftTrialLine": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftTrialMore": "Adicionar uma linha",
+  "tavernDraftTrialPlay": "Iniciar",
+  "tavernDraftTrialRunning": "Rodando…",
+  "tavernDraftTrialDone": "Pronto",
+  "tavernDraftTrialUnsupported": "Este rascunho ainda não pode ser testado",
+  "tavernImportFromDeepSeek": "Trazer do DeepSeek",
+  "tavernImportFromDeepSeekSubtitle": "Escolha o ZIP exportado nas opções do DeepSeek",
+  "tavernDeepSeekTitle": "Trazer conversas do DeepSeek",
+  "tavernDeepSeekFound": "{count} conversas encontradas. Marque as que deseja continuar.",
+  "@tavernDeepSeekFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeepSeekMessages": "{count} mensagens",
+  "@tavernDeepSeekMessages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeepSeekUntitled": "Conversa sem título",
+  "tavernDeepSeekAlready": "Já está aqui; toque para abrir",
+  "tavernDeepSeekMore": "Mostrar mais ({count} restantes)",
+  "@tavernDeepSeekMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeepSeekTake": "Trazer ({count})",
+  "@tavernDeepSeekTake": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeepSeekTaking": "Trazendo…",
+  "tavernDeepSeekNotExport": "Isto não é uma exportação de conversas do DeepSeek",
+  "tavernDeepSeekNotExportMessage": "Escolha o ZIP que o DeepSeek gera ao exportar todas as conversas",
+  "tavernDeepSeekFailed": "Não foi possível trazer; tente de novo",
+  "tavernDeepSeekTaken": "{count} conversas trazidas; as demais estão na lista de conversas",
+  "@tavernDeepSeekTaken": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernIslandStoryWaiting": "Carregando os dados desta mensagem…",
+  "tavernIslandStoryFailed": "Não foi possível ler os dados desta mensagem: {reason}",
+  "@tavernIslandStoryFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  }
+}

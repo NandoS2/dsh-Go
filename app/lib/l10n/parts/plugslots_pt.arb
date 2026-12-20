@@ -1,0 +1,233 @@
+{
+  "@@locale": "pt",
+  "plugslotsSurfaceComposerTools": "Ferramentas do painel +",
+  "plugslotsSurfaceSessionActions": "Ações da conversa",
+  "plugslotsSurfaceTurnNote": "Notas do turno",
+  "plugslotsSurfaceComposerActions": "Botões da caixa de entrada",
+  "plugslotsSurfaceMessageActions": "Menu da mensagem",
+  "plugslotsSurfaceComposerStrip": "Linha de status",
+  "plugslotsSurfacePanel": "Painéis",
+  "plugslotsNativeUi": "Interface nativa",
+  "plugslotsIssueCount": "{count, plural, =1{1 problema} other{{count} problemas}}",
+  "@plugslotsIssueCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "plugslotsAllGood": "Sem problemas",
+  "plugslotsViewSize": "Visão {size}",
+  "@plugslotsViewSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsInvokeMs": "{ms} ms",
+  "@plugslotsInvokeMs": {
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "plugslotsLastView": "Última visão",
+  "plugslotsLastInvoke": "Última resposta",
+  "plugslotsProblems": "Problemas",
+  "plugslotsNoProblems": "Sem problemas",
+  "plugslotsWantsDraft": "{plugin} quer ler seu rascunho",
+  "@plugslotsWantsDraft": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsWantsClipboard": "{plugin} quer ler sua área de transferência",
+  "@plugslotsWantsClipboard": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsWantsBoth": "{plugin} quer ler seu rascunho e área de transferência",
+  "@plugslotsWantsBoth": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsWantsWhen": "Só quando você tocar",
+  "plugslotsAllow": "Permitir",
+  "plugslotsNoResponse": "{plugin} não respondeu",
+  "@plugslotsNoResponse": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsFailed": "{plugin} encontrou um problema",
+  "@plugslotsFailed": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsNeedsChat": "Abra uma conversa primeiro",
+  "plugslotsFromPlugin": "De {plugin}",
+  "@plugslotsFromPlugin": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsPanelOffline": "Não é possível alcançar o plugin",
+  "plugslotsIssueTooMany": "Até {max}; o resto fica oculto",
+  "@plugslotsIssueTooMany": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "plugslotsIssueTrimmed": "Mais de {max} caracteres; encurtado",
+  "@plugslotsIssueTrimmed": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "plugslotsIssueNeedsApp": "Precisa do DSH Go {version} ou mais novo",
+  "@plugslotsIssueNeedsApp": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsIssueNewerProtocol": "Precisa de um app mais novo",
+  "plugslotsIssueUnknownIcon": "Ícone desconhecido; usando o padrão",
+  "plugslotsIssueUnknownEffect": "Efeito não suportado \"{name}\"",
+  "@plugslotsIssueUnknownEffect": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsIssueLate": "Voltou mais de 3 s depois do toque; ignorado",
+  "plugslotsIssueHttps": "Só links https",
+  "plugslotsIssueUnknownPage": "Não existe página chamada \"{page}\"",
+  "@plugslotsIssueUnknownPage": {
+    "placeholders": {
+      "page": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsIssueThrottled": "Avisos frequentes demais; ignorados",
+  "plugslotsIssueInvoke": "A chamada falhou: {message}",
+  "@plugslotsIssueInvoke": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsIssueStream": "Os dados falharam: {message}",
+  "@plugslotsIssueStream": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsIssueMissing": "Falta um campo obrigatório",
+  "plugslotsIssueDuplicate": "ID duplicado; ignorado",
+  "plugslotsIssueNoPlacement": "Nenhum lugar para mostrar",
+  "plugslotsWantsMessage": "{plugin} quer ler esta resposta",
+  "@plugslotsWantsMessage": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsCodeInvalidManifest": "A declaração é inválida; partes nativas desligadas",
+  "plugslotsCodeInvalidField": "Formato errado; ignorado",
+  "plugslotsCodeUnknownField": "Campo desconhecido; ignorado",
+  "plugslotsCodeUnknownSurface": "Ainda não suportado aqui; ignorado",
+  "plugslotsCodeTooMany": "Itens demais; os extras ficam ocultos",
+  "plugslotsCodeTooLong": "Longo demais; encurtado",
+  "plugslotsCodeNoHandler": "Ainda não tratado pelo plugin; oculto",
+  "plugslotsCodeUndeclared": "Registrado mas não declarado; ignorado",
+  "plugslotsCodeViewFile": "Não foi possível ler o arquivo da visão",
+  "plugslotsCodeBadEffect": "Ação malformada; ignorada",
+  "plugslotsCodeViolation": "Falhou {count, plural, =1{uma vez} other{{count} vezes}}",
+  "@plugslotsCodeViolation": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "plugslotsCodeDegraded": "Erros demais; desligado até o próximo início",
+  "plugslotsCodeTimeout": "O plugin não respondeu a tempo",
+  "plugslotsCodeRateLimited": "Toques rápidos demais",
+  "plugslotsCodeNotFound": "O plugin está desligado ou não existe",
+  "plugslotsCodePluginError": "O plugin falhou",
+  "plugslotsCodeInvalidView": "A visão é inválida",
+  "plugslotsCodeLimit": "Assinaturas demais",
+  "plugslotsCodeOther": "Outro problema",
+  "plugslotsCodeUnknownEffect": "Ação não suportada; ignorada",
+  "plugslotsNotDone": "Não terminou",
+  "plugslotsWorking": "Trabalhando",
+  "plugslotsTapToCancel": "Toque para cancelar",
+  "plugslotsCodeTooManyPending": "Duas ainda estão rodando",
+  "plugslotsCodeNoStream": "A conexão caiu",
+  "plugslotsVoiceAsk": "Deixar {plugin} ouvir você falar?",
+  "@plugslotsVoiceAsk": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsVoiceWhen": "A leitura para no momento em que você fala. Sua voz é verificada neste celular, nunca salva nem enviada",
+  "plugslotsVoiceDeny": "Não permitir",
+  "plugslotsVoiceSwitch": "Ouvir você falar",
+  "plugslotsPickerUnavailable": "A seleção de arquivos não está disponível neste aparelho",
+  "plugslotsPickerBusy": "Termine a seleção de arquivo atual primeiro",
+  "plugslotsPickerLimit": "Até {count} arquivos, 8 MiB cada e 16 MiB no total",
+  "@plugslotsPickerLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "plugslotsPickerFailed": "Não foi possível compartilhar os arquivos com este plugin. Tente de novo",
+  "plugslotsWebPlacesTitle": "No DSH Web",
+  "plugslotsPlaceBesideComposer": "Ao lado da caixa de mensagem",
+  "plugslotsPlaceHeader": "Cabeçalho da conversa",
+  "plugslotsPlaceMessages": "Nas mensagens",
+  "plugslotsPlaceOverlay": "Camada flutuante",
+  "plugslotsPlaceSidebar": "Barra lateral",
+  "plugslotsPlaceRightbar": "Barra lateral direita",
+  "plugslotsPlaceFiles": "Prévias de arquivo",
+  "plugslotsPlaceSettings": "Configurações",
+  "plugslotsPlacePlugins": "Página de plugins",
+  "plugslotsPlaceNewChat": "Nova conversa",
+  "plugslotsPlaceElsewhere": "Em outro lugar",
+  "plugslotsPlaceUnknown": "A interface web dele",
+  "plugslotsChatEntry": "Plugins",
+  "plugslotsChatWebFrom": "Plugins web · {names}"
+}

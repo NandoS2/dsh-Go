@@ -1,0 +1,10 @@
+{
+  "@@locale": "pt",
+  "modeSheetTitle": "Modo",
+  "modeKeyTooltip": "Trocar de modo",
+  "modeWork": "Trabalho",
+  "modeWorkSubtitle": "Resolva coisas com o DSH",
+  "modeCompanionShort": "Companheiro",
+  "modeTavernSubtitle": "Importe uma ficha de personagem e comece uma história",
+  "modeStartup": "Abrir ao iniciar"
+}

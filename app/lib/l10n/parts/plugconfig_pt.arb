@@ -1,0 +1,67 @@
+{
+  "@@locale": "pt",
+  "pluginConfigUnsaved": "Não salvo",
+  "pluginConfigSecretSet": "Definido",
+  "pluginConfigAdvanced": "Avançado",
+  "pluginConfigSearchHint": "Pesquisar configurações",
+  "pluginConfigNoMatch": "Nenhuma configuração encontrada",
+  "pluginConfigOpenWeb": "Configurar na web",
+  "pluginConfigOpenWebHint": "A página do próprio plugin",
+  "pluginConfigResetAll": "Redefinir tudo para o padrão",
+  "pluginConfigResetAllTitle": "Redefinir tudo para o padrão?",
+  "pluginConfigReset": "Redefinir",
+  "pluginConfigChanges": "{count, plural, =1{1 mudança} other{{count} mudanças}}",
+  "@pluginConfigChanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pluginConfigAppliesOnReload": "Salvar recarrega o plugin",
+  "pluginConfigSaving": "Salvando…",
+  "pluginConfigReloading": "Recarregando…",
+  "pluginConfigApplied": "Aplicado",
+  "pluginConfigFailed": "Não entrou em vigor",
+  "pluginConfigRestored": "Configurações anteriores restauradas",
+  "pluginConfigStopped": "Não entrou em vigor, e as configurações anteriores não puderam ser restauradas",
+  "pluginConfigRestore": "Restaurar",
+  "pluginConfigDiscard": "Descartar",
+  "pluginConfigNotStarted": "O plugin não iniciou",
+  "pluginConfigNone": "Nada para definir",
+  "pluginConfigInvalidOperation": "Esta mudança não pode ser aplicada",
+  "pluginConfigGone": "O plugin não está mais rodando. Atualizado.",
+  "pluginConfigUnknown": "Conexão perdida. Configurações recarregadas.",
+  "pluginConfigUnsupported": "Ainda não pode ser definido aqui",
+  "pluginConfigSecretUnbound": "Precisa de suporte do plugin",
+  "pluginConfigListFailed": "Não foi possível ler a lista de plugins. Tente mais tarde.",
+  "pluginConfigListUpdating": "A lista de plugins está sendo atualizada. Tente em instantes.",
+  "pluginConfigFixed": "Definido pelo arquivo de configuração",
+  "pluginConfigFixedNote": "Definido por um arquivo de configuração. Só visualização aqui.",
+  "pluginConfigReadOnly": "Só leitura",
+  "pluginConfigEntryTitle": "{bundle} · {entry}",
+  "@pluginConfigEntryTitle": {
+    "placeholders": {
+      "bundle": {
+        "type": "String"
+      },
+      "entry": {
+        "type": "String"
+      }
+    }
+  },
+  "pluginConfigNameSpeechToText": "Reconhecimento de fala",
+  "pluginConfigNameSenseVoice": "Reconhecimento SenseVoice",
+  "pluginConfigNameSpeechApi": "API de transcrição",
+  "pluginConfigNameTranslator": "Serviço de tradução",
+  "pluginConfigNameSessionIndex": "Índice de sessões",
+  "pluginConfigNameSessionSearchTool": "Ferramenta de busca de sessões",
+  "pluginConfigNameTerminalService": "Serviço de terminal",
+  "pluginConfigNameTerminalBash": "Terminal Bash",
+  "pluginConfigNameTerminalPwsh": "Terminal PowerShell",
+  "pluginConfigNameTerminalTools": "Ferramentas de terminal",
+  "pluginConfigNameWorktree": "Gerenciador de worktree",
+  "pluginConfigNameWorktreeTools": "Ferramentas de worktree",
+  "pluginConfigNameRalphWorkflow": "Motor de fluxo de trabalho",
+  "pluginConfigNameRalphTools": "Ferramentas Ralph"
+}

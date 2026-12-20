@@ -1,0 +1,88 @@
+{
+  "@@locale": "pt",
+  "viewUiTimerStart": "Iniciar",
+  "viewUiTimerPause": "Pausar",
+  "viewUiTimerResume": "Retomar",
+  "viewUiTimerReset": "Redefinir",
+  "viewUiTimerPaused": "Pausado",
+  "viewUiTimerDone": "O tempo acabou",
+  "viewUiTimerDays": "{count, plural, =1{dia} other{dias}}",
+  "@viewUiTimerDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewUiTimerLeftTitle": "Contagem regressiva",
+  "viewUiTimerSinceTitle": "Desde",
+  "viewUiTimerLeft": "{days, plural, =1{1 dia} other{{days} dias}} {rest} restantes",
+  "@viewUiTimerLeft": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "rest": {
+        "type": "String"
+      }
+    }
+  },
+  "viewUiTimerSince": "{days, plural, =1{1 dia} other{{days} dias}} {rest} atrás",
+  "@viewUiTimerSince": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "rest": {
+        "type": "String"
+      }
+    }
+  },
+  "viewUiTimerUntil": "Uma contagem regressiva precisa de um horário legível (como 2026-12-31T00:00:00+08:00)",
+  "viewUiTimerSeconds": "Um temporizador vai de 1 segundo a 1 dia",
+  "viewUiSummaryTimer": "Temporizador: {value}",
+  "@viewUiSummaryTimer": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "viewUiChecklistFirst": "Mostrando os primeiros {limit} itens",
+  "@viewUiChecklistFirst": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "viewUiChecklistProgress": "{done}/{total}",
+  "@viewUiChecklistProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewUiChecklistAllDone": "Tudo concluído",
+  "viewUiChecklistClear": "Limpar marcações",
+  "viewUiSummaryChecklist": "Checklist: {value}",
+  "@viewUiSummaryChecklist": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "viewUiSummaryApp": "[Mini app] {value}",
+  "@viewUiSummaryApp": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
+}

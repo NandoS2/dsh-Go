@@ -1,0 +1,15 @@
+{
+  "@@locale": "pt",
+  "mediaImageLoading": "Carregando imagem",
+  "mediaImageReload": "Recarregar imagem",
+  "mediaImageReloadHint": "Lê o arquivo de novo; não gera outra vez nem cobra pela geração",
+  "mediaVideoNoPoster": "Toque para reproduzir o vídeo",
+  "mediaSavedFilesCount": "{count} arquivos salvos na galeria",
+  "@mediaSavedFilesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "@@locale": "pt",
+  "hostDetailsConnectionType": "Tipo de conexão",
+  "hostDetailsSshNetworkHint": "Usa um túnel SSH. A inspeção de rota LAN/P2P e as medições de latência não estão disponíveis nesta conexão."
+}

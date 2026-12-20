@@ -1,0 +1,152 @@
+{
+  "@@locale": "pt",
+  "marketDisclaimerTitle": "Riscos e aviso do mercado de plugins",
+  "marketDisclaimerBody": "Plugins de terceiros são enviados e mantidos por seus desenvolvedores. Estar listado ou passar nas verificações automáticas não é um endosso oficial do DSH Go nem uma garantia de segurança, privacidade ou compatibilidade. Links externos, promoções e serviços pagos dentro de plugins não são serviços oficiais do DSH Go.\n\nPlugins podem se conectar à internet, carregar conteúdo remoto ou ler, alterar e transmitir dados dentro das permissões com que rodam. Antes de instalar ou atualizar, verifique o desenvolvedor, a origem, as permissões e as informações de privacidade. Não compartilhe senhas, chaves de API ou outras informações sensíveis com plugins não confiáveis, nem faça login ou pagamento por links desconhecidos.\n\nDesenvolvedores de terceiros são responsáveis por seus plugins e serviços conforme a lei exige. Este aviso não limita seus direitos legais nem exclui qualquer responsabilidade do DSH Go prevista na lei aplicável. Se algo parecer errado, desative o plugin e relate o nome, a versão e o que aconteceu pelos canais de feedback do projeto. Não inclua chaves nem logs sem edição.",
+  "marketDisclaimerLeave": "Agora não",
+  "marketDisclaimerAccept": "Li isto. Continuar",
+  "marketSectionOfficial": "Oficial",
+  "marketSectionAdapted": "Feito para o DSH Go",
+  "marketSectionAll": "Todos",
+  "marketSectionLoading": "Carregando…",
+  "marketSectionFailed": "O catálogo oficial não carregou",
+  "marketSectionEmpty": "Nenhum ainda",
+  "marketTierOfficial": "Oficial",
+  "marketTierAdapted": "Feito para o DSH Go",
+  "marketRiskMedium": "Risco médio",
+  "marketRiskHigh": "Risco alto",
+  "marketFlagInstallScripts": "Executa scripts de instalação",
+  "marketFlagInstallScriptsBody": "Executa os próprios scripts do pacote durante a instalação (preinstall, install ou postinstall)",
+  "marketFlagNativeCode": "Código nativo",
+  "marketFlagNativeCodeBody": "Contém código nativo compilado (.node, binding.gyp ou binários) que não pode ser lido como código-fonte",
+  "marketFlagShell": "Executa comandos",
+  "marketFlagShellBody": "Seu código executa comandos do sistema (child_process)",
+  "marketFlagNetwork": "Acesso à rede",
+  "marketFlagNetworkBody": "Seu código faz requisições de rede (fetch, http, WebSocket)",
+  "marketFlagFilesystem": "Escreve fora do espaço de trabalho",
+  "marketFlagFilesystemBody": "Escreve em caminhos fora do espaço de trabalho",
+  "marketFlagObfuscated": "Difícil de revisar",
+  "marketFlagObfuscatedBody": "Tem arquivos grandes minificados ou ofuscados; é difícil saber o que fazem",
+  "marketFlagNotAdapted": "Não é feito para o DSH Go",
+  "marketFlagNotAdaptedBody": "Não declara protocolo nativo do DSH Go, então não tem telas nativas no app",
+  "marketFlagOtherBody": "Outra característica relatada pelas verificações automáticas",
+  "marketChecksTitle": "Verificações automáticas",
+  "marketChecksClean": "Nenhuma característica de risco encontrada",
+  "marketChecksNote": "Características encontradas pelas verificações automáticas; não significam que o plugin seja malicioso",
+  "marketCheckedOn": "Verificado em {date}",
+  "@marketCheckedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "marketScreenshot": "Captura de tela {index}",
+  "@marketScreenshot": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "marketRiskConfirmTitle": "{name} tem características de risco",
+  "@marketRiskConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "marketRiskConfirmAction": "Instalar assim mesmo",
+  "marketPinnedVersion": "Versão fixada",
+  "marketRequiresApp": "Requer DSH Go",
+  "marketNeedsApp": "Requer DSH Go {version} ou mais recente",
+  "@marketNeedsApp": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "marketUpdateAvailable": "Atualização disponível",
+  "marketBlockedTitle": "Esta versão foi retirada",
+  "marketBlockedMessage": "A versão {version} instalada foi retirada do mercado de plugins. Recomenda-se desinstalá-la.",
+  "@marketBlockedMessage": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "marketBlockedRow": "Versão retirada: desinstalação recomendada",
+  "marketBlockedBadge": "Retirada",
+  "marketVerifying": "Verificando a versão…",
+  "marketMismatchTitle": "Falha na verificação de versão",
+  "marketMismatchMessage": "{version} no npm não é o pacote verificado pelo mercado de plugins. Nada foi instalado.",
+  "@marketMismatchMessage": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "marketSubmit": "Enviar um plugin",
+  "marketSubmitHint": "No GitHub; listado quando as verificações automáticas passarem",
+  "marketLinkNotFound": "{name} não está no mercado de plugins",
+  "@marketLinkNotFound": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "marketVerificationUnavailableTitle": "Não foi possível verificar a versão",
+  "marketVerificationUnavailableBody": "O npm não retornou informações de integridade. A instalação não começou. Verifique sua conexão e tente de novo.",
+  "marketCombinedCount": "{count, plural, =1{1 plugin} other{{count} plugins}}",
+  "@marketCombinedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "marketViewOfficial": "Mercado do DSH Go",
+  "marketViewCommunity": "Comunidade",
+  "marketAllCategories": "Todas as categorias",
+  "marketResetFilters": "Redefinir filtros",
+  "marketNoFilteredPlugins": "Nenhum plugin correspondente",
+  "marketSourcePro": "DSH Market Pro",
+  "marketSourceDshfind": "dshfind",
+  "marketSwitchSource": "Trocar fonte",
+  "marketSourceNotePro": "Diretório comunitário de terceiros mantido por Bruce Van (MIT). Não é um serviço oficial do DSH Go; a listagem não é uma revisão de segurança.",
+  "marketSourceNoteDshfind": "Diretório comunitário de terceiros do dshfind. Não é um serviço oficial do DSH Go; a listagem não é uma revisão de segurança.",
+  "marketOfficialEmpty": "Nenhum plugin no mercado oficial ainda",
+  "marketTagsTitle": "Tags",
+  "marketFeaturesTitle": "Recursos do DSH Go",
+  "marketFeatureNativeSlots": "Slots nativos",
+  "marketFeatureNativeCards": "Cartões nativos",
+  "marketFeatureMedia": "Geração de mídia",
+  "marketFeatureSettingsPage": "Configurações nativas",
+  "marketGitBadge": "Git",
+  "marketGitInstallNote": "Este plugin é instalado a partir de um repositório Git e requer acesso ao GitHub.",
+  "marketSortLabel": "Ordenar",
+  "marketSortDefault": "Padrão",
+  "marketSortTrending": "Em alta",
+  "marketSortDownloads": "Mais instalados",
+  "marketSortLikes": "Mais curtidos",
+  "marketSortNewest": "Mais recentes",
+  "marketStatsDownloads": "Instalações",
+  "marketStatsLikes": "Curtidas",
+  "marketLikeAction": "Curtir",
+  "marketLikedAction": "Curtido",
+  "marketLikeRateLimited": "Muitas solicitações. Tente de novo em breve.",
+  "marketLikeFailed": "Não foi possível salvar. Tente mais tarde.",
+  "marketReactionsTitle": "Impressões da comunidade",
+  "marketReactionsHint": "Escolha até 2",
+  "marketReactionsLimitNotice": "Você pode escolher até 2 tags",
+  "marketReactionStable": "Confiável",
+  "marketReactionAdapted": "Bem adaptado",
+  "marketReactionUseful": "Útil",
+  "marketReactionCute": "Visual ótimo",
+  "marketReactionPolished": "Polido",
+  "marketReactionFun": "Divertido"
+}

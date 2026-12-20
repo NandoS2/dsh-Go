@@ -1,0 +1,17 @@
+{
+  "@@locale": "pt",
+  "remoteWebTitle": "DSH Web",
+  "remoteWebOpening": "Abrindo o DSH Web…",
+  "remoteWebFailed": "Não foi possível abrir o DSH Web",
+  "remoteWebRefresh": "Atualizar página inicial",
+  "remoteWebBusy": "Muita gente usando agora. Tente de novo mais tarde.",
+  "remoteWebPairingRequired": "A autorização da conexão expirou. Reconecte ou pareie o Host de novo.",
+  "remoteWebHostNotReady": "A página web do Host não está pronta. Inicie o DSH Web e atualize o plugin Remote para 0.6.6 ou superior.",
+  "remoteWebReconnect": "Desconectado. Reconecte ao Host antes de reabrir.",
+  "remoteWebUnsafeUrl": "Não foi possível verificar o endereço web. A abertura foi interrompida. Confira a configuração do Host.",
+  "remoteWebExchangeRejected": "Falha na verificação de acesso. Tente de novo.",
+  "remoteWebSessionExpired": "A conexão web expirou. Tente de novo.",
+  "remoteWebPlatformUnavailable": "Esta plataforma ainda não suporta esta entrada web. Use a interface remota nativa.",
+  "remoteWebTryAgain": "Não foi possível abrir a página agora. Confira a conexão do Host e tente de novo.",
+  "remoteWebUnavailable": "Não foi possível abrir agora. Tente mais tarde."
+}

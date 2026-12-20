@@ -1,0 +1,59 @@
+{
+  "@@locale": "pt",
+  "agentHostUse": "Rodar agentes neste computador",
+  "agentHostUseHint": "Claude, Codex e outros trabalham no próprio computador e continuam quando o celular desconecta",
+  "agentHostTitle": "Serviço de agentes no computador",
+  "agentHostInstalling": "Instalando no computador…",
+  "agentHostStarting": "Iniciando…",
+  "agentHostStopping": "Parando…",
+  "agentHostRemoving": "Removendo…",
+  "agentHostRunning": "Em execução · {version}",
+  "@agentHostRunning": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "agentHostUpdating": "Uma nova versão está pronta e assume quando os agentes ficam ociosos",
+  "agentHostRolledBack": "A nova versão não iniciou; ainda em {version}",
+  "@agentHostRolledBack": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "agentHostAutostart": "Iniciar com o computador",
+  "agentHostAutostartHint": "Roda sozinho depois de um reinício",
+  "agentHostAutostartLogin": "Inicia quando você entra no computador, para quando você sai",
+  "agentHostAutostartUnsupported": "Este computador não consegue iniciar automaticamente",
+  "agentHostAutoUpdate": "Atualizar automaticamente",
+  "agentHostAutoUpdateHint": "Acompanha o DSH Go; troca quando os agentes ficam ociosos",
+  "agentHostRemove": "Remover do computador",
+  "agentHostRemoveTitle": "Remover o serviço de agentes do computador?",
+  "agentHostRemoveBody": "Os agentes em execução param, e o programa e a inicialização automática são apagados. Conversas, canais e configurações ficam no computador.",
+  "agentHostRemoveAction": "Remover",
+  "agentHostStopTitle": "Parar os agentes no computador?",
+  "agentHostStopBody": "Um agente ainda está trabalhando, e este turno não vai terminar. A conversa é mantida.",
+  "agentHostStopAction": "Parar",
+  "agentHostNoNode": "Node.js não foi encontrado no computador. Instale a versão 22 ou mais nova e tente de novo",
+  "agentHostOldNode": "O computador tem Node.js {version}; é preciso a versão 22 ou mais nova",
+  "@agentHostOldNode": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "agentHostNoShell": "Não é possível rodar comandos no computador",
+  "agentHostFailed": "O serviço de agentes não conseguiu rodar no computador",
+  "agentHostChangeFailed": "Não foi possível mudar: {reason}",
+  "@agentHostChangeFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  }
+}

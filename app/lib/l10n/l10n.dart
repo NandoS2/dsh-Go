@@ -26,9 +26,10 @@ abstract final class AppLocale {
   static const ru = Locale('ru');
   static const es = Locale('es');
   static const ko = Locale('ko');
+  static const pt = Locale('pt');
 
   /// Canonical list of all locales the app knows.
-  static const all = [zhCN, en, ja, ru, es, ko];
+  static const all = [zhCN, en, ja, ru, es, ko, pt];
 
   /// Locales MaterialApp offers: generated [L10n] catalogs mapped cleanly so
   /// `zh` keeps `zh_CN` (keeping CJK glyphs Chinese on non-Chinese systems,
@@ -60,6 +61,7 @@ abstract final class AppLocale {
     'ru' => ru,
     'es' => es,
     'ko' => ko,
+    'pt' => pt,
     _ => null,
   };
 

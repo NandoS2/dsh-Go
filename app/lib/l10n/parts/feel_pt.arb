@@ -1,0 +1,17 @@
+{
+  "@@locale": "pt",
+  "feelSection": "Sons e vibração",
+  "feelHaptics": "Retorno tátil",
+  "feelHapticsHint": "Uma vibração leve ao tocar ou trocar; concluído, esperando seu OK, uma pergunta e um erro têm cada um seu ritmo",
+  "feelStreamHaptics": "Vibração durante a resposta",
+  "feelStreamHapticsHint": "Sentida enquanto a resposta chega: palavras de leve, novo parágrafo um pouco mais firme, código mais nítido, um toque ao iniciar e retornar cada ferramenta",
+  "feelStreamHapticsCoarse": "O motor de vibração deste celular não consegue fazer pulsos leves em sequência rápida sem virarem um zumbido, então ele fica só com toques, trocas e resultados",
+  "feelSounds": "Sons da interface",
+  "feelSoundsHint": "Sons curtos ao enviar, ao terminar uma resposta ou pará-la, quando algo espera seu OK, para perguntas, erros, trocas, toque longo, voz e troca de modo. Eles seguem o volume de mídia (as teclas de volume ajustam no app) e ficam em silêncio com o celular no mudo ou vibra",
+  "feelSoundsHintIos": "Sons curtos ao enviar, ao terminar uma resposta ou pará-la, quando algo espera seu OK, para perguntas, erros, trocas, toque longo, voz e troca de modo. Eles seguem o volume do toque e ficam em silêncio no modo mudo",
+  "feelLaunchSound": "Som de abertura",
+  "feelLaunchSoundHint": "Um som curto junto com a tela de abertura quando o app abre",
+  "searchKwFeelHaptics": "vibração,vibrar,retorno tátil,toque,feedback",
+  "searchKwFeelSounds": "som,sons,efeitos sonoros,toque,áudio,silencioso,volume,volume de mídia,toque do celular",
+  "searchKwFeelLaunchSound": "som de abertura,som de início,splash,tela de abertura"
+}

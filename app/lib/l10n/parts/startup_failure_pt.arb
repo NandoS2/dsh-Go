@@ -1,0 +1,14 @@
+{
+  "@@locale": "pt",
+  "phoneStartupFailureStopping": "Falha ao iniciar; parando",
+  "phoneStartupFailureStoppingDetail": "Falha ao iniciar; parando. {reason}",
+  "@phoneStartupFailureStoppingDetail": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "phoneStartupTokenTimeout": "O início demorou demais (nenhum token de inicialização após 180 segundos). Confira os registros.",
+  "phoneStartupPortNotReady": "O token de inicialização chegou, mas a porta do serviço local não está pronta. Confira os registros."
+}

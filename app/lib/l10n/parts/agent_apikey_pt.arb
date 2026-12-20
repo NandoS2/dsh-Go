@@ -1,0 +1,66 @@
+{
+  "@@locale": "pt",
+  "agentApiKeyUseAccount": "Entrar com uma conta",
+  "agentApiKeyAccountSignedIn": "Conectado",
+  "agentApiKeyAccountBrowser": "Fazer login no ChatGPT pelo navegador",
+  "agentApiKeyUse": "Usar uma chave de API",
+  "agentApiKeyClaudeHint": "Anthropic, ou um provedor compatível como DeepSeek, Kimi ou Zhipu",
+  "agentApiKeyCodexHint": "OpenAI, ou um serviço compatível com a API Responses",
+  "agentApiKeyUseGemini": "Usar uma chave de API do Gemini",
+  "agentApiKeyGeminiHint": "Uma chave criada no Google AI Studio",
+  "agentApiKeyGeminiHelper": "Criada no Google AI Studio; fica só no host e não é mostrada de novo",
+  "agentApiKeyNewChatsOnly": "As mudanças valem para novas conversas; as já abertas mantêm as suas.",
+  "agentApiKeySwitched": "Novas conversas vão usar a chave de API {name}",
+  "@agentApiKeySwitched": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentApiKeySwitchFailed": "Não foi possível trocar: {reason}",
+  "@agentApiKeySwitchFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "agentApiKeyRemoveTitle": "Remover a chave de API {name}?",
+  "@agentApiKeyRemoveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentApiKeyRemoveBody": "A chave salva no Host também é apagada. As conversas já abertas não são afetadas.",
+  "agentApiKeyProvider": "Provedor",
+  "agentApiKeyOfficial": "Oficial",
+  "agentApiKeyCustom": "Personalizado",
+  "agentApiKeyCustomClaudeHint": "Um endpoint compatível com Anthropic",
+  "agentApiKeyCustomCodexHint": "Um endpoint que fala a API Responses da OpenAI",
+  "agentApiKeyUrlInvalid": "Use um endereço https:// sem credenciais, consulta ou chave dentro",
+  "agentApiKeyMissing": "Informe a chave de API",
+  "agentApiKeyInvalid": "A chave não pode ter espaços nem caracteres não ASCII",
+  "agentApiKeyStaysOnHost": "Fica só no Host e não é mostrada de novo",
+  "agentApiKeyReplaces": "Substitui a chave salva ({tail})",
+  "@agentApiKeyReplaces": {
+    "placeholders": {
+      "tail": {
+        "type": "String"
+      }
+    }
+  },
+  "agentApiKeyModel": "Modelo (opcional)",
+  "agentApiKeyModelHint": "Deixe vazio para o padrão do provedor",
+  "agentApiKeySaving": "Salvando…",
+  "agentApiKeySaveFailed": "Não foi possível salvar: {reason}",
+  "@agentApiKeySaveFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  }
+}

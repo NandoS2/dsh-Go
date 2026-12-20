@@ -1,0 +1,219 @@
+{
+  "@@locale": "pt",
+  "mcpAddTitle": "Adicionar servidor MCP",
+  "mcpImport": "Importar do Codex / Claude Code",
+  "mcpOff": "Desativado",
+  "mcpUnrecognized": "Entrada não reconhecida; edite-a no host",
+  "mcpNotEditable": "Um conector fornece este servidor, então ele não pode ser editado aqui",
+  "mcpEnableFailed": "Não foi possível ativar o plugin Connectors",
+  "mcpUnsupported": "O DSH deste host não pode gerenciar servidores MCP aqui",
+  "mcpChangedElsewhere": "Este servidor acabou de ser alterado em outro lugar. Feche-o e abra novamente",
+  "mcpConflict": "A lista de servidores acabou de mudar. Tente novamente",
+  "mcpSignIn": "Login",
+  "mcpNameHint": "Letras, dígitos, - ou _, até 32 caracteres",
+  "mcpNameFixed": "O nome não pode ser alterado após salvar",
+  "mcpNameRequired": "Digite um nome",
+  "mcpTransport": "Conexão",
+  "mcpTransportHttp": "URL remota",
+  "mcpTransportStdio": "Comando local",
+  "mcpCommandHelp": "O comando é executado no host com suas permissões, fora do sandbox",
+  "mcpUrl": "URL",
+  "mcpUrlRequired": "Digite a URL do servidor",
+  "mcpHeaders": "Cabeçalhos",
+  "mcpHeaderAdd": "Adicionar cabeçalho",
+  "mcpCommand": "Comando",
+  "mcpCommandRequired": "Digite um comando",
+  "mcpArg": "Argumento {index}",
+  "@mcpArg": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "mcpArgAdd": "Adicionar argumento",
+  "mcpEnv": "Variáveis de ambiente",
+  "mcpEnvAdd": "Adicionar variável",
+  "mcpCwd": "Diretório de trabalho",
+  "mcpCwdHint": "Em branco: o padrão do host",
+  "mcpRowValue": "Valor",
+  "mcpRowSecret": "Segredo",
+  "mcpRowSecretHelp": "Valores marcados como segredo vão para as credenciais do host; a configuração mantém apenas uma referência",
+  "mcpSecretKept": "Salvo. Deixe em branco para mantê-lo",
+  "mcpAuth": "Autenticação",
+  "mcpAuthNone": "Nenhuma",
+  "mcpAuthToken": "Token",
+  "mcpToken": "Token Bearer",
+  "mcpTokenRequired": "Digite um token",
+  "mcpClientId": "Client ID (opcional)",
+  "mcpScope": "Escopo (opcional)",
+  "mcpOAuthHelp": "Depois de salvar e ativar, faça login nesta própria página",
+  "mcpInheritedNote": "Um plugin adiciona este servidor: ele pode ser editado ou desativado, mas não excluído",
+  "mcpDelete": "Excluir servidor",
+  "mcpDeleteTitle": "Excluir “{name}”?",
+  "@mcpDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpDeleteBody": "Os segredos armazenados e a autorização OAuth vão junto",
+  "mcpProblemNameInvalid": "Use apenas letras, dígitos, - e _, até 32 caracteres",
+  "mcpProblemNameTaken": "Já existe um servidor com este nome (maiúsculas/minúsculas, - e _ não contam)",
+  "mcpProblemUrlInvalid": "A URL deve começar com http:// ou https://",
+  "mcpProblemRowKeyMissing": "Cada linha precisa de um nome",
+  "mcpProblemRowKeyReserved": "Uma linha não pode se chamar __jsExpr",
+  "mcpProblemRowKeyDuplicate": "Duas linhas têm o mesmo nome (maiúsculas/minúsculas, - e _ não contam)",
+  "mcpProblemRowSecretMissing": "Uma linha marcada como segredo precisa de um valor",
+  "mcpProblemAuthorizationHeader": "Com token ou OAuth, omita o cabeçalho Authorization",
+  "mcpProblemNameOAuth": "Com OAuth, o nome usa letras minúsculas, dígitos e - e começa com uma letra",
+  "mcpImportTitle": "Importar servidores MCP",
+  "mcpImportNote": "Apenas o nome e a URL ou o comando são importados; configure cabeçalhos, tokens, OAuth e variáveis de ambiente no servidor depois",
+  "mcpImportMissing": "Nenhum arquivo em {path}",
+  "@mcpImportMissing": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpImportUnreadable": "Não foi possível ler {path}",
+  "@mcpImportUnreadable": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpImportEmpty": "Não contém nenhum servidor MCP",
+  "mcpImportAction": "{count, plural, =0{Importar} =1{Importar 1} other{Importar {count}}}",
+  "@mcpImportAction": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mcpImportDone": "{count, plural, =1{1 servidor importado} other{{count} servidores importados}}",
+  "@mcpImportDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mcpImportDisabled": "Desativado na origem",
+  "mcpImportProject": "Somente projeto {project}",
+  "@mcpImportProject": {
+    "placeholders": {
+      "project": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpImportImported": "Importado",
+  "mcpImportSkipped": "Não importado: foi alterado após a leitura",
+  "mcpImportFailedItem": "Não concluído: {message}",
+  "@mcpImportFailedItem": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpBlockedAppEntry": "O app Codex o fornece, e ele só é executado no Codex",
+  "mcpBlockedTemplate": "Contém uma expressão ${…} que o DSH não consegue manter",
+  "mcpBlockedDirectory": "A pasta do projeto não existe mais",
+  "mcpBlockedTransport": "O tipo de conexão {detail} não é suportado",
+  "@mcpBlockedTransport": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpBlockedEnvironment": "É executado no ambiente Codex {detail}, não neste host",
+  "@mcpBlockedEnvironment": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpBlockedEntry": "A configuração {detail} está ausente ou inutilizável",
+  "@mcpBlockedEntry": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpBlockedNameTaken": "O nome conflita com o servidor “{detail}”",
+  "@mcpBlockedNameTaken": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpBlockedDraft": "O DSH não aceita esta configuração:",
+  "connectorsOfficial": "Conectores oficiais",
+  "connectorFeishu": "Feishu",
+  "connectorWecom": "WeCom",
+  "connectorDingtalk": "DingTalk",
+  "connectorTencentMeeting": "Tencent Meeting",
+  "connectorTencentDocs": "Tencent Docs",
+  "connectorFeishuHint": "Use documentos, mensagens e outros recursos autorizados do Feishu nas conversas",
+  "connectorWecomHint": "Use documentos, calendário, reuniões, tarefas e mensagens do WeCom nas conversas",
+  "connectorDingtalkHint": "Use calendário, tarefas, documentos, tabelas de IA, conversas em grupo e contatos do DingTalk nas conversas",
+  "connectorTencentMeetingHint": "Use reuniões, gravações, atas e relatórios do Tencent Meeting nas conversas",
+  "connectorNotionHint": "Use páginas, bancos de dados e outros conteúdos autorizados do Notion nas conversas",
+  "connectorTencentDocsHint": "Use o conteúdo do Tencent Docs a que você tem acesso nas conversas",
+  "connectorLinearHint": "Use issues, projetos e comentários do Linear nas conversas",
+  "connectorStillRemoving": "{title} ainda está sendo removido. Instale novamente quando terminar",
+  "@connectorStillRemoving": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpHostAdd": "Adicionar às configurações do host",
+  "mcpHostAddHint": "Defina como as ferramentas carregam, tempos limite e reconexão",
+  "mcpHostHint": "Um servidor MCP escrito nas configurações do host. As alterações são aplicadas imediatamente.",
+  "mcpHostPlainValues": "Cabeçalhos e variáveis de ambiente são armazenados como estão nas configurações do host, não no cofre de credenciais. Para tokens, use Adicionar servidor MCP.",
+  "mcpHeaderLines": "Uma por linha, Nome: valor",
+  "mcpArgs": "Argumentos",
+  "mcpArgLines": "Um argumento por linha",
+  "mcpEnvLines": "Uma por linha, NOME=valor",
+  "mcpToolLoading": "Carregamento de ferramentas",
+  "mcpToolLoadingEager": "Todas na inicialização",
+  "mcpToolLoadingOnDemand": "Quando necessário",
+  "mcpToolLoadingHint": "Para servidores com muitas ferramentas, carregue-as quando necessário: o modelo vê um catálogo primeiro e busca uma ferramenta quando a usa.",
+  "mcpTimeouts": "Tempos limite (segundos)",
+  "mcpDefaultsHint": "Deixe um campo vazio para usar o valor exibido em cinza nele.",
+  "mcpTimeoutToolCall": "Cada chamada de ferramenta",
+  "mcpTimeoutStartup": "Inicialização",
+  "mcpTimeoutClose": "Encerramento",
+  "mcpReconnect": "Reconectando",
+  "mcpReconnectOn": "Reconectar quando a conexão cair",
+  "mcpReconnectAttempts": "Máximo de tentativas",
+  "mcpReconnectFirst": "Primeira espera (segundos)",
+  "mcpReconnectLongest": "Espera mais longa (segundos)",
+  "mcpUseOAuth": "Entrar com OAuth",
+  "mcpHostOAuthHelp": "Aqui você define apenas as opções de OAuth. Para entrar pelo app, adicione o servidor em Adicionar servidor MCP",
+  "mcpOAuthRequestTimeout": "Tempo limite da solicitação (segundos)",
+  "mcpOAuthWait": "Espera pela autorização (segundos)",
+  "mcpOpenAuthorization": "Abrir a página de autorização",
+  "mcpHostInherited": "Este servidor vem dos padrões do host: pode ser alterado ou desativado, mas não excluído",
+  "mcpHostDeleteBody": "Ele é removido das configurações do host. Uma autorização OAuth salva permanece",
+  "mcpWholeNumber": "As tentativas devem ser um número inteiro maior que 0",
+  "mcpPositiveSeconds": "Os tempos devem ser segundos maiores que 0",
+  "mcpSecondsTooLong": "Isso é longo demais: no máximo cerca de 24 dias",
+  "mcpAdvanced": "Avançado",
+  "mcpAdvancedHint": "Como as ferramentas carregam, tempos limite e reconexão",
+  "mcpAdvancedUnavailable": "Estes não podem ser alterados agora: o servidor não está em execução ou este host ainda não oferece suporte.",
+  "mcpAdvancedReadOnly": "Neste host, estes só podem ser visualizados, não alterados pelo app.",
+  "mcpReconnectOrder": "A primeira espera não pode ser maior que a espera mais longa"
+}

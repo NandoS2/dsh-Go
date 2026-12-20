@@ -1,0 +1,10 @@
+{
+  "@@locale": "pt",
+  "desktopWindowTrayHardwareRender": "Restaurar renderização por hardware e reiniciar",
+  "desktopWindowTrayOpen": "Abrir",
+  "desktopWindowTrayPair": "Parear um celular",
+  "desktopWindowTrayQuit": "Sair",
+  "desktopWindowTraySoftwareRender": "Reiniciar com renderização por software",
+  "desktopWindowTrayTip": "DSH Go",
+  "desktopWindowTrayCheckUpdate": "Verificar atualizações"
+}

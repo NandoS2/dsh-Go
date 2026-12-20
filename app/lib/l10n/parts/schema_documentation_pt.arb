@@ -1,0 +1,22 @@
+{
+  "@@locale": "pt",
+  "schemaDocumentationTitle": "Descrições dos campos",
+  "schemaDocumentationOverview": "Visão geral",
+  "schemaDocumentationEach": "Cada item",
+  "schemaDocumentationPosition": "Item {position}",
+  "@schemaDocumentationPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "schemaDocumentationOption": "Opção {option}",
+  "@schemaDocumentationOption": {
+    "placeholders": {
+      "option": {
+        "type": "int"
+      }
+    }
+  }
+}

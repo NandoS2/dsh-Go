@@ -1,0 +1,64 @@
+{
+  "@@locale": "pt",
+  "rootTerminalTitle": "Terminal root",
+  "rootTerminalRevokedTitle": "O acesso root foi revogado",
+  "rootTerminalRevokedBody": "O plugin Root foi desligado ou removido, ou o motor entrou em modo seguro, então todos os processos Root terminaram. Ligue o plugin Root de novo para abrir.",
+  "rootTerminalDenied": "O gerenciador de root negou o acesso",
+  "rootSettingsTitle": "Acesso root",
+  "rootSettingsProviders": "Desbloqueado por",
+  "rootSettingsAuthorized": "Concessão de root",
+  "rootSettingsAuthorizedYes": "Concedido",
+  "rootSettingsAuthorizedNo": "Não concedido",
+  "rootSettingsAuthorizedDone": "Acesso root concedido",
+  "rootSettingsActivePty": "Terminais Root em execução",
+  "rootSettingsPolicy": "Confirmando pedidos de plugins",
+  "rootPolicyAskEveryTime": "Perguntar sempre",
+  "rootPolicyAskForWrites": "Perguntar só para gravações e comandos",
+  "rootPolicyTimedSession": "Não perguntar por 15 minutos",
+  "rootPolicyTimedSessionUntil": "Sem perguntar até {time}; travar a tela encerra",
+  "@rootPolicyTimedSessionUntil": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "rootSettingsBridge": "Deixar plugins fazerem pedidos Root",
+  "rootSettingsBridgeHint": "Desligado, plugins não podem enviar nenhum pedido Root. Ligado, cada pedido ainda é confirmado como definido acima.",
+  "rootSettingsOpenTerminal": "Abrir terminal Root",
+  "rootSettingsRevokeAll": "Encerrar todos os processos Root",
+  "rootSettingsRevoked": "Todos os processos Root encerrados",
+  "rootSettingsFailed": "Não passou ({code})",
+  "@rootSettingsFailed": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "rootAuthorizeRiskTitle": "Dar acesso Root ao DSH Go?",
+  "rootAuthorizeRiskBody": "Seu gerenciador de root vai perguntar em seguida. Uma vez concedido, plugins Root ativados podem ler e gravar arquivos do sistema e rodar comandos como UID 0, ainda confirmado do jeito que você definiu.",
+  "rootAuthorizeRiskAction": "Permitir Root",
+  "rootPolicyRiskTitle": "Afrouxar a confirmação para pedidos Root?",
+  "rootPolicyRiskBody": "Algumas ações Root de plugins não vão mais te perguntar uma a uma. Um erro pode quebrar o sistema ou vazar dados. Você pode voltar a perguntar sempre quando quiser.",
+  "rootPolicyRiskAction": "Afrouxar confirmação",
+  "rootTerminalRiskTitle": "Abrir o terminal Root?",
+  "rootTerminalRiskBody": "Este é o terminal UID 0 deste celular, fora de qualquer sandbox. Cada comando age direto no sistema e pode impedir o celular de iniciar.",
+  "rootTerminalRiskAction": "Abrir terminal Root",
+  "androidShellRootRiskTitle": "Deixar o AI Shell rodar comandos como Root?",
+  "androidShellRootRiskBody": "Os comandos que a IA iniciar vão rodar como UID 0 e podem alterar qualquer arquivo do sistema. Cada um ainda precisa da sua confirmação; leia antes de confirmar.",
+  "androidShellRootRiskAction": "Usar Root",
+  "selfUpdateRootRiskTitle": "Instalar a atualização sem aviso com Root?",
+  "selfUpdateRootRiskBody": "Esta atualização com assinatura verificada será instalada direto como UID 0, sem o aviso de instalação do sistema. Seu gerenciador de root pode perguntar antes.",
+  "selfUpdateRootRiskAction": "Instalar com Root",
+  "androidShellRootBackend": "Root",
+  "androidShellErrorRootPluginRequired": "O plugin Root foi desligado ou removido. Ligue de novo, ou volte para Shizuku / ADB.",
+  "androidShellErrorRootCancelled": "O acesso root foi cancelado",
+  "androidShellErrorRootStartFailed": "O canal Root não iniciou; confira se o gerenciador de root concedeu o acesso",
+  "androidShellRootHint": "O backend Root roda comandos como UID 0, cada um ainda confirmado; fica disponível só enquanto um plugin Root estiver ativado.",
+  "androidShellConnectRoot": "Conectar o canal Root",
+  "androidShellRootAvailable": "Plugin Root ativado",
+  "selfUpdateRoot": "Root",
+  "selfUpdateSecurityNoteRoot": "Todas as rotas obedecem à assinatura e à política de segurança do sistema, e nenhuma promete pular verificações. A rota Root vem de um plugin Root ativado; uma falha nunca troca de rota sozinha.",
+  "selfUpdateRootHint": "Instala só atualizações verificadas deste app, como UID 0. Seu gerenciador de root pode pedir acesso."
+}

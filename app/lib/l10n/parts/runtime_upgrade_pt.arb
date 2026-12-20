@@ -1,0 +1,8 @@
+{
+  "@@locale": "pt",
+  "phoneRuntimeUpgradeBase": "Atualização pausada: o novo motor pode não combinar com seu ambiente Linux. Tudo que você instalou está intacto.\n\nFaça um backup completo e fale com o mantenedor para migrar — não redefina nem desinstale o app.",
+  "phoneRuntimeUpgradeManifest": "Não foi possível verificar o manifesto da atualização do runtime. Atualização pausada e seu ambiente está intacto. Confira o APK e fale com o mantenedor — não redefina.",
+  "phoneRuntimeUpgradeInterrupted": "A atualização do runtime foi interrompida; seus dados e arquivos de recuperação estão seguros. Tente instalar de novo — se continuar falhando, exporte o diagnóstico para o mantenedor sem redefinir nem apagar as pastas de recuperação.",
+  "phoneRuntimeUpgradeSymlink": "Atualização pausada porque um caminho do sistema usa um link simbólico personalizado. Seu ambiente está intacto — faça o backup e fale com o mantenedor.",
+  "phoneRuntimeUpgradeRunning": "O motor ou processos remanescentes ainda estão parando, então a atualização não começou. Pare o motor local, espere a limpeza e tente de novo — não precisa redefinir."
+}

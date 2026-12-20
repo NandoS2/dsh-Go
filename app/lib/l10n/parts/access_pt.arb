@@ -1,0 +1,139 @@
+{
+  "@@locale": "pt",
+  "accessPickTitle": "Com o que o DSH Go pode ajudar?",
+  "accessPickMessage": "Escolha o que quiser e depois ative cada um",
+  "accessPickConfirm": "Ativar os selecionados",
+  "accessSkip": "Pular",
+  "accessFeatureFiles": "Ler e gravar arquivos do celular",
+  "accessFeatureFilesNeeds": "Precisa de acesso a arquivos",
+  "accessFeaturePet": "Pet sobre outros apps",
+  "accessFeaturePetNeeds": "Precisa de exibição sobre outros apps",
+  "accessFeaturePhone": "Controle do celular",
+  "accessFeaturePhoneNeeds": "Precisa de acessibilidade e notificações",
+  "accessFeatureBackground": "Continuar em segundo plano",
+  "accessFeatureBackgroundNeeds": "Avisa quando as tarefas terminam; precisa de notificações e acesso em segundo plano",
+  "accessFeatureVoice": "Entrada de voz",
+  "accessFeatureVoiceNeeds": "Precisa do microfone",
+  "accessFeatureAlerts": "Alertas de resposta",
+  "accessFeatureAlertsNeeds": "Precisa de notificações",
+  "accessVoiceModel": "Funciona offline; baixa um modelo de voz de cerca de {size} MB",
+  "@accessVoiceModel": {
+    "placeholders": {
+      "size": {
+        "type": "int"
+      }
+    }
+  },
+  "accessVoiceMetered": "Você está em dados móveis; o download vai usá-los",
+  "accessFilesRiskBody": "A IA pode ler e alterar suas fotos, downloads e documentos.",
+  "accessStepCount": "{index} / {total}",
+  "@accessStepCount": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "accessTurnOn": "Ativar",
+  "accessOpenSettings": "Abrir configurações",
+  "accessItsSet": "Está configurado",
+  "accessOpenAgain": "Abrir de novo",
+  "accessIsOn": "Ativado",
+  "accessNotOnYet": "Ainda não ativado",
+  "accessDidYouSet": "Você ativou lá?",
+  "accessWhere": "Onde: {path}",
+  "@accessWhere": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "accessOpenFailed": "Não foi possível abrir as configurações do sistema",
+  "accessMicTitle": "Permitir o microfone",
+  "accessMicWhy": "Para entrada de voz",
+  "accessStorageTitle": "Permitir acesso a arquivos",
+  "accessStorageWhy": "Deixa a IA ler e gravar fotos, downloads e documentos",
+  "accessNotifyTitle": "Permitir notificações",
+  "accessNotifyWhy": "Avisa quando uma tarefa termina ou precisa de você",
+  "accessBatteryTitle": "Permitir execução em segundo plano",
+  "accessBatteryWhy": "As tarefas continuam quando você troca de app",
+  "accessVendorBackgroundWhy": "Impede o sistema de cortar tarefas em segundo plano",
+  "accessAutostartTitle": "Permitir inicialização automática",
+  "accessAutostartWhy": "Deixa o DSH Go voltar depois que o sistema o encerrar",
+  "accessVivoAutostartPath": "Gerenciamento de permissões › Inicialização automática › {app}",
+  "@accessVivoAutostartPath": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "accessXiaomiAutostartPath": "Gerenciar apps › {app} › Inicialização automática",
+  "@accessXiaomiAutostartPath": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "accessA11yTitle": "Ativar acessibilidade",
+  "accessA11yWhy": "O controle do celular lê a tela e toca nela",
+  "accessPopupTitle": "Permitir pop-ups em segundo plano",
+  "accessPopupWhy": "Traz você de volta ao DSH Go quando o controle do celular termina",
+  "accessVivoPopupPath": "Gerenciamento de permissões › {app} › Exibir janelas pop-up em segundo plano",
+  "@accessVivoPopupPath": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "accessXiaomiPopupPath": "Gerenciar apps › {app} › Outras permissões › Exibir janelas pop-up em segundo plano",
+  "@accessXiaomiPopupPath": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "accessOverlayTitle": "Permitir exibição sobre outros apps",
+  "accessOverlayWhy": "Deixa seu pet aparecer sobre outros apps",
+  "accessOverlayGreyed": "Interruptor cinza?",
+  "accessRestrictedTitle": "Permita primeiro as configurações restritas",
+  "accessRestrictedTap": "Em Acessibilidade, toque em “DSH Phone Control”; quando “Configuração restrita” aparecer, toque em OK",
+  "accessRestrictedMenu": "Em Informações do app, toque nos três pontos no canto superior direito e escolha “Permitir configurações restritas”",
+  "accessRestrictedAdvanced": "Em Informações do app, abra “Configurações avançadas” e ative “Permitir configurações restritas”",
+  "accessRestrictedBack": "De volta em Acessibilidade, ative “DSH Phone Control”",
+  "accessRestrictedHelp": "Ver como",
+  "accessOpenA11y": "Abrir acessibilidade",
+  "accessOpenAppInfo": "Abrir informações do app",
+  "accessStateOn": "Ativado",
+  "accessStateOff": "Desativado",
+  "accessStateVisited": "Visitado",
+  "accessStateUnknown": "Configurar",
+  "accessSummaryAllSet": "Tudo pronto",
+  "accessSummaryLeft": "{count, plural, =1{1 ainda desligado} other{{count} ainda desligados}}",
+  "@accessSummaryLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accessSummaryMessage": "Ative o restante quando quiser em Configurações › Geral › Permissões do sistema",
+  "accessFinishFailed": "Não foi possível concluir a configuração",
+  "accessVoiceDownload": "O modelo de voz (cerca de {size} MB) começa a baixar assim que o motor estiver pronto. Acompanhe em Configurações › Geral › Entrada de voz.",
+  "@accessVoiceDownload": {
+    "placeholders": {
+      "size": {
+        "type": "int"
+      }
+    }
+  },
+  "accessPageTitle": "Permissões do sistema",
+  "accessPageSubtitle": "O que cada recurso precisa do Android"
+}

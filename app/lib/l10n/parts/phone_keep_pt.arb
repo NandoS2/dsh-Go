@@ -1,0 +1,14 @@
+{
+  "@@locale": "pt",
+  "phoneKeepTitle": "{mode, select, shizuku{Manter canal Shizuku} sui{Manter canal Sui} root{Manter canal root} adb{Manter canal ADB direto} other{Manter este canal}}",
+  "phoneKeepRootDescription": "Depois de uma queda, reinício do app ou do celular, o DSH Go pede de novo ao seu gerenciador de root por conta própria. Quem decide continua sendo o gerenciador.",
+  "phoneKeepSharedDescription": "Depois de uma queda, reinício do app ou do celular, o DSH Go reconecta com a permissão que já tem. Ele nunca pede permissão.",
+  "phoneKeepAdbDescription": "Depois de uma queda, reinício do app ou do celular, o DSH Go reconecta pelo Wi-Fi com o pareamento existente. Com a permissão de “Restaurar acessibilidade automaticamente”, ele também tenta uma vez ativar a depuração sem fio.",
+  "phoneKeepRestoring": "Reconectando",
+  "phoneKeepWaiting": "Aguardando o canal",
+  "phoneKeepWaitingService": "Aguardando o serviço iniciar",
+  "phoneKeepWaitingPermission": "Não autorizado. Reconecta assim que você conceder.",
+  "phoneKeepWaitingNetwork": "Aguardando Wi-Fi",
+  "phoneKeepNotPaired": "Não pareado. Pareie a depuração sem fio primeiro.",
+  "phoneKeepFailed": "Não foi possível reconectar. Tenta de novo quando você abre o app ou inicia uma tarefa."
+}

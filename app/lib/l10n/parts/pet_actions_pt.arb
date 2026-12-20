@@ -1,0 +1,12 @@
+{
+  "@@locale": "pt",
+  "petActionSending": "Enviando…",
+  "petActionTargetChanged": "O host mudou. Abra a Pergunta rápida de novo; seu texto foi mantido.",
+  "petActionSendFailed": "Não foi possível enviar. Seu texto foi mantido; tente de novo.",
+  "petActionBusy": "Esta conversa está ocupada. Escolha Nova conversa.",
+  "petActionVoiceMissing": "Baixe primeiro o modelo de voz offline no app.",
+  "petActionVoiceTitle": "Voz da Pergunta rápida",
+  "petActionVoiceReturn": "Voltar ao pet",
+  "petActionVoiceStop": "Terminar gravação",
+  "petActionVoiceStart": "Gravar"
+}

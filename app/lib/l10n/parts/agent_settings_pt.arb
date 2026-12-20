@@ -1,0 +1,159 @@
+{
+  "@@locale": "pt",
+  "agentSettingsTitle": "Configurações do agente",
+  "agentSettingsEntryHint": "Login, chaves de API e padrões de novas conversas",
+  "agentSettingsSignInGroup": "Conta e login",
+  "agentSettingsSignIn": "Login",
+  "agentSettingsApi": "Chaves de API",
+  "agentSettingsKeysSaved": "{count, plural, =1{1 chave salva} other{{count} chaves salvas}}",
+  "@agentSettingsKeysSaved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentSettingsDefaults": "Padrões de novas conversas",
+  "agentSettingsDefaultsUnknown": "Modelo, raciocínio e permissões",
+  "agentSettingsDefaultsLater": "Disponível após sua primeira conversa",
+  "agentSettingsDefaultsHint": "Apenas novas conversas começam assim; “Padrão” deixa a cargo de {name}.",
+  "@agentSettingsDefaultsHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSettingsDefaultChoice": "O que {name} usar",
+  "@agentSettingsDefaultChoice": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSettingsUpdate": "Atualizar",
+  "agentSettingsUpdateHint": "Esta versão é antiga demais; atualize para a que o DSH Go oferece suporte",
+  "agentSettingsUpdating": "Atualizando…",
+  "agentSettingsInstall": "Instalar",
+  "agentSettingsUpdateUnsupported": "{name} não pode ser atualizado automaticamente neste host",
+  "@agentSettingsUpdateUnsupported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSettingsGone": "Este host não tem mais este agente",
+  "agentSettingsUnavailable": "Este host não pode executar agentes externos",
+  "agentSignInAccount": "Conectado com uma conta",
+  "agentSignInMissing": "Não conectado",
+  "agentSignInUnknown": "Ele pede na conversa se precisar que você entre",
+  "agentSignInMethods": "Como ele faz login",
+  "agentSignInRunOnHost": "Execute {command} no host",
+  "@agentSignInRunOnHost": {
+    "placeholders": {
+      "command": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSignInSwitchAccount": "Trocar de conta",
+  "agentSignInSwitchCodex": "Sai da conta atual e entra de novo no navegador",
+  "agentSignInSwitchTitle": "Trocar de conta?",
+  "agentSignInSwitchBody": "{name} sai da conta atual primeiro; até a nova entrar, ele fica sem conta no host.",
+  "@agentSignInSwitchBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSignInSwitchConfirm": "Trocar",
+  "agentSignInSwitchOnHost": "Execute este comando em um terminal no host e entre com a outra conta.",
+  "agentSignInTerminal": "Entrar por um terminal no host",
+  "agentSignInTerminalOnce": "Uma vez basta para todas as conversas seguintes",
+  "agentSignInTerminalHint": "{name} entra apenas no host: execute este comando em um terminal lá, siga as instruções e inicie uma conversa.",
+  "@agentSignInTerminalHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSignInGoogle": "Entrar com o Google",
+  "agentSignInGoogleHint": "Entre no navegador e depois traga o código de volta",
+  "agentSignInGooglePaste": "Entre no navegador, copie o código de autorização exibido na página e volte aqui",
+  "agentSignInGoogleCode": "Código de autorização ou URL de retorno",
+  "agentSignInGoogleReopen": "Abrir o navegador novamente",
+  "agentSignInGoogleCodeInvalid": "Isso não parece o código. Copie o da página e tente de novo.",
+  "agentSignInTerminalRun": "Execute este comando em um terminal no host e siga as instruções.",
+  "agentSignInDetails": "Detalhes",
+  "agentSignInBackToAccount": "Voltar para a conta",
+  "agentSignInBackToAccountHint": "Novas conversas usam o login próprio de {name}",
+  "@agentSignInBackToAccountHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSignInUsesAccount": "Novas conversas usarão a conta",
+  "agentApiKeysSaved": "Chaves salvas",
+  "agentApiKeysAdd": "Adicionar uma chave de API",
+  "agentApiKeysEdit": "Editar chave de API",
+  "agentApiKeysUses": "Novas conversas usam {name}",
+  "@agentApiKeysUses": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentApiKeysLoadFailed": "Não foi possível ler as chaves salvas",
+  "agentApiKeysUnsupported": "Este host ainda não aceita chaves de API. Atualize o DSH Go nele e tente de novo.",
+  "agentsTitle": "Agentes",
+  "agentsReady": "{count, plural, one{1 pronto} other{{count} prontos}}",
+  "agentsInUse": "Em uso",
+  "agentsUse": "Conversar com ele",
+  "agentsNote": "Agentes de código rodam neste host, cada um na própria conta ou chave de API.",
+  "agentsManage": "Gerenciar agentes",
+  "agentsManageHint": "Instalar, login, chaves de API e padrões",
+  "agentsInstallHint": "Instalar {name} neste host",
+  "agentSignInClaude": "Entrar com uma conta Claude",
+  "agentSignInCode": "Código de autorização",
+  "agentSignInSwitchPaste": "Entrar com outra conta no navegador",
+  "agentModeAcceptEdits": "Aceitar edições",
+  "agentModePlan": "Modo de planejamento",
+  "agentModeBypass": "Ignorar permissões",
+  "agentModeReadOnly": "Somente leitura",
+  "agentModeAuto": "Automático",
+  "agentModeFullAccess": "Acesso total",
+  "agentControlModeAgyDefault": "Edita arquivos por conta própria; pergunta antes de executar comandos",
+  "agentControlModeAgyAuto": "Faz a maioria das coisas por conta própria; ainda pergunta antes do que não pode ser desfeito",
+  "agentSettingsDefaultsUnknownModels": "Modelo e profundidade de raciocínio",
+  "agentsAfterInstall": "Após instalar: faça login, configure chaves de API e escolha o modelo e as permissões com que as novas conversas começam aqui.",
+  "agentsPick": "Escolher um agente",
+  "agentLiveTitle": "Em execução",
+  "agentLiveWaiting": "Aguardando você",
+  "agentLiveIdle": "Ocioso",
+  "agentLiveEnd": "Encerrar",
+  "agentLiveEndAll": "Encerrar todas",
+  "agentLiveEndSession": "Encerrar sessão",
+  "agentLiveEndTitle": "Encerrar esta sessão?",
+  "agentLiveEndAllTitle": "{count, plural, one{Encerrar esta sessão?} other{Encerrar estas {count} sessões?}}",
+  "agentLiveEndBody": "Ele ainda está trabalhando; encerrar deixa este turno sem concluir. A conversa fica, e uma mensagem depois a retoma.",
+  "agentLiveEndFailed": "Não foi possível encerrar: {detail}",
+  "agentLiveNote": "Um agente só inicia quando uma conversa precisa e se encerra sozinho após um tempo ocioso. A conversa fica; uma mensagem depois a retoma.",
+  "terminalOpenFailed": "Não é possível abrir o terminal agora",
+  "terminalRunThere": "Executar no terminal",
+  "terminalCommandHint": "Abrir o terminal na pasta desta conversa",
+  "agentLiveIdleFor": "{minutes, plural, one{Ocioso 1 min} other{Ocioso {minutes} min}}",
+  "agentLimitsTitle": "Execução e encerramento",
+  "agentLimitsIdle": "Encerrar após ficar ocioso por",
+  "agentLimitsIdleNow": "Imediatamente",
+  "agentLimitsIdleMinutes": "{minutes, plural, one{1 minuto} other{{minutes} minutos}}",
+  "agentLimitsMax": "Em execução simultânea, no máximo",
+  "agentLimitsNote": "Só é encerrada uma sessão ociosa e que não esteja aberta em lugar nenhum; uma que esteja trabalhando ou aguardando você não é.",
+  "agentLimitsFailed": "Não foi possível alterar: {detail}"
+}

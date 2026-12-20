@@ -1,0 +1,24 @@
+{
+  "@@locale": "pt",
+  "nearbyThisChat": "Esta conversa",
+  "nearbyPermissionTitle": "Permissões desta conversa",
+  "nearbyNewChatDefault": "Novas conversas: {name}",
+  "@nearbyNewChatDefault": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "nearbySetAsDefault": "Usar para novas conversas",
+  "nearbyManageModels": "Gerenciar modelos",
+  "nearbyPermissionPill": "Permissões desta conversa: {name}",
+  "@nearbyPermissionPill": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "nearbyChange": "Alterar"
+}

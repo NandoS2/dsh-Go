@@ -1,0 +1,40 @@
+{
+  "@@locale": "pt",
+  "mediaConfigKeySaved": "Salvo · não verificado",
+  "mediaConfigKeyUnknown": "Estado indisponível",
+  "mediaConfigKeyNote": "O estado da chave vem do host. Salvar não verifica suas credenciais nem o acesso ao modelo.",
+  "mediaConfigConsumers": "Usado por: {services}. Mudar ou remover esta chave afeta todos eles, e outras integrações do host também podem usá-la.",
+  "@mediaConfigConsumers": {
+    "placeholders": {
+      "services": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaConfigCheck": "Verificar configuração salva",
+  "mediaConfigCheckNote": "Verifica só sua configuração local — sem chamadas de rede nem cobranças.\n\nNão confere chaves, conectividade, saldo, acesso ao modelo ou região; a palavra final é do host.",
+  "mediaConfigCheckReady": "Nenhum problema na configuração local",
+  "mediaConfigCheckMissingKey": "O host não informou uma chave salva.",
+  "mediaConfigCheckModels": "Nenhum modelo selecionado, ou alguns faltam no catálogo ou usam outro protocolo.",
+  "mediaConfigCheckDisabled": "Este serviço está desligado.",
+  "mediaConfigUrlInvalid": "Informe uma raiz de API HTTPS com host — sem credenciais, parâmetros de consulta, fragmentos ou espaços.",
+  "mediaConfigUrlEndpoint": "Isto parece um endpoint completo. Informe só a raiz da API — o host acrescenta o resto.",
+  "mediaConfigUrlRoot": "Este protocolo só precisa da origem (https://host), sem caminho de API.",
+  "mediaConfigUrlHint": "Informe a raiz da API, não um endpoint de geração. Mantenha o prefixo para APIs compatíveis com OpenAI (ex.: /v1).",
+  "mediaConfigPreview": "Criar prévia do pedido",
+  "mediaConfigPreviewNote": "Mostra só o pedido de criação/geração (edições e verificações de estado podem usar outros caminhos). Não confirma conectividade nem aceitação pelo host.",
+  "mediaConfigPreviewUnavailable": "Caminho do pedido indisponível no catálogo deste host.",
+  "mediaConfigTargetTitle": "Reutilizar a chave em outro destino?",
+  "mediaConfigTargetBody": "O destino vai mudar de {before} para {after}, e pedidos futuros podem enviar sua chave para lá.\n\nSó continue se confiar nele; o host ainda valida esta mudança.",
+  "@mediaConfigTargetBody": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaConfigTargetConfirm": "Confiar no destino e continuar"
+}

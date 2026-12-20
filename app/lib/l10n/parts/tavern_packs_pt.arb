@@ -1,0 +1,199 @@
+{
+  "@@locale": "pt",
+  "tavernPacks": "Pacotes de jogo",
+  "tavernPacksSubtitle": "Um pacote entra em vigor ao ser adicionado globalmente, a um personagem ou a uma conversa.",
+  "tavernPacksEmpty": "Nenhum pacote de jogo ainda",
+  "tavernPacksEmptyNote": "Importe um arquivo .dshpack. A importação só salva—nada é ativado nem cria personagens automaticamente.",
+  "tavernPackImport": "Importar pacote",
+  "tavernPackInstalled": "{title} {version} importado",
+  "@tavernPackInstalled": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackAlreadyInstalled": "{title} {version} já está instalado com o mesmo conteúdo",
+  "@tavernPackAlreadyInstalled": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackVersionCount": "{n} versões",
+  "@tavernPackVersionCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPackWithdrawnShort": "{version} (retirada)",
+  "@tavernPackWithdrawnShort": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackWithdrawnLabel": "Retirada",
+  "tavernPackShowWithdrawn": "Mostrar versões retiradas",
+  "tavernPackScopeGlobal": "Ativo em todos os lugares",
+  "tavernPackScopeCharacter": "Pacotes deste personagem",
+  "tavernPackScopeChat": "Pacotes desta conversa",
+  "tavernPackForCardSubtitle": "Usado por todas as conversas com esta ficha",
+  "tavernPackBindingsSubtitle": "As alterações valem ao salvar; visualize para ver no que se combinam",
+  "tavernPackOrderNote": "Aplicado de cima para baixo—a visualização mostra qual pacote vence em conflitos. Toque em uma linha para trocar de versão, reordenar ou vincular.",
+  "tavernPackAdd": "Adicionar um pacote",
+  "tavernPackUnsaved": "Não salvo",
+  "tavernPackResetPending": "O estado de uso único é redefinido ao salvar",
+  "tavernPackCastMappedCount": "{n} personagens vinculados",
+  "@tavernPackCastMappedCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPackRemovedBindings": "Removido",
+  "tavernPackPickVersion": "Trocar versão",
+  "tavernPackMoveUp": "Mover para cima",
+  "tavernPackMoveDown": "Mover para baixo",
+  "tavernPackResetOnce": "Redefinir estado de uso único",
+  "tavernPackRestore": "Restaurar",
+  "tavernPackRemoveBinding": "Remover",
+  "tavernPackSaved": "Salvo",
+  "tavernPackUnanswered": "Sem resposta: {reason}. Salvar de novo repete a mesma operação",
+  "@tavernPackUnanswered": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackVersion": "Versão",
+  "tavernPackAddGlobal": "Ativar em todos os lugares",
+  "tavernPackAddNote": "Para um personagem ou conversa: adicione na página do personagem ou no painel do palco",
+  "tavernPackCast": "Personagens",
+  "tavernPackCastNote": "A importação cria um novo personagem; a ficha original fica intacta.",
+  "tavernPackCastFromCard": "Ficha completa do personagem",
+  "tavernPackCastImportAction": "Importar como personagem",
+  "tavernPackCastImportTitle": "Importar {name} como novo personagem?",
+  "@tavernPackCastImportTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackCastImportNote": "Cria um novo personagem na sua biblioteca; trocar de versão do pacote depois não o sobrescreve.",
+  "tavernPackCastImported": "{name} importado",
+  "@tavernPackCastImported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackCastNotAdopted": "Nenhum personagem foi criado desta vez",
+  "tavernPackCastUnknown": "Ainda não confirmado ({state}); confira a biblioteca em instantes",
+  "@tavernPackCastUnknown": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackCastMapping": "Personagens vinculados",
+  "tavernPackCastMapped": "Vinculado",
+  "tavernPackResources": "Recursos",
+  "tavernPackIssueCount": "{n} notas",
+  "@tavernPackIssueCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPackDeclaration": "Verificação de declaração",
+  "tavernPackDeclarationNote": "Verificação de importação: blocks instalados podem não rodar todos; partes condicionais e opacas dependem do contexto de execução.",
+  "tavernPackNothingNoted": "Nada a observar",
+  "tavernPackExportOriginal": "Exportar o arquivo original",
+  "tavernPackWithdraw": "Retirar esta versão",
+  "tavernPackWithdrawTitle": "Retirar {version}?",
+  "@tavernPackWithdrawTitle": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackWithdrawNote": "Bloqueia novas escolhas desta versão sem quebrar vínculos existentes; arquivos e histórico continuam exportáveis.",
+  "tavernPackPreview": "Visualizar",
+  "tavernPackPreviewSubtitle": "Composto com as alterações atuais; nada é salvo ou executado",
+  "tavernPackPreviewSources": "Fontes",
+  "tavernPackPreviewDefinitions": "Definições",
+  "tavernPackPreviewConflicts": "Conflitos",
+  "tavernPackPreviewFields": "Fontes dos campos",
+  "tavernPackPreviewState": "Valor atual",
+  "tavernPackPreviewNote": "Somente leitura: nenhum vínculo é salvo, nenhuma variável é criada, nenhum modelo é consultado.",
+  "tavernPackStateUnavailable": "Esta conversa ainda não tem estado para verificar",
+  "tavernPackStateNotValidated": "O valor atual não foi validado desta vez; veja as definições e os conflitos",
+  "tavernPackStateValid": "O valor atual atende à definição composta",
+  "tavernPackStateInvalid": "O valor atual não atende à definição composta",
+  "tavernPackStateMissing": "Esta conversa não tem esse valor",
+  "tavernPackCardExport": "Exportar com pacotes",
+  "tavernPackCardExportMenuSubtitle": "Incorporar à ficha os recursos dos pacotes escolhidos",
+  "tavernPackCardExportSubtitle": "Visualize antes; exporte quando nada bloquear",
+  "tavernPackExportFormat": "Formato",
+  "tavernPackExportCopyMedia": "Incluir as imagens da ficha",
+  "tavernPackExportFlattenNote": "Achatamento em uma ficha pode alterar levemente escopo, ordem, orçamento e tempo.",
+  "tavernPackExportNoResources": "Os pacotes ativos para esta ficha não têm recursos que uma ficha possa carregar",
+  "tavernPackExportFindings": "Visualizar",
+  "tavernPackExportMappings": "{ids} identidades e {resources} recursos reescritos",
+  "@tavernPackExportMappings": {
+    "placeholders": {
+      "ids": {
+        "type": "int"
+      },
+      "resources": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPackExportGo": "Exportar",
+  "tavernPackExportPreviewFirst": "Visualize antes",
+  "tavernPackExportBlocked": "Algo bloqueia a exportação",
+  "tavernPackDraftExport": "Exportar como pacote",
+  "tavernPackDraftExportSubtitle": "Um novo .dshpack a partir da definição de personagem deste rascunho e de todas as {n} alterações",
+  "@tavernPackDraftExportSubtitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPackDraftId": "ID do pacote",
+  "tavernPackDraftRoots": "Caminhos de estado a incluir",
+  "tavernPackDraftRootsHint": "p. ex. /hp /items; vazio inclui tudo",
+  "tavernPackInstallMade": "Instalar aqui",
+  "tavernPackCommitted": "A alteração valeu, mas um aviso posterior falhou",
+  "tavernPackVersionConflict": "Este ID e versão de pacote já existem com conteúdo diferente; use um novo nome de versão",
+  "tavernPackRevisionConflict": "Alterado em outro lugar. Atualizado: faça esta alteração de novo",
+  "tavernPackOperationConflict": "O ID desta operação já foi usado; faça de novo",
+  "tavernPackVersionNotFound": "Versão não encontrada",
+  "tavernPackVersionRemoved": "Esta versão foi retirada e não pode ser escolhida novamente",
+  "tavernPackTimerConflict": "A atualização mudou configurações de fixação/resfriamento: redefina o estado de uso único ou adicione uma nova instância.",
+  "tavernPackTargetGone": "O personagem, a conversa ou o vínculo sumiu",
+  "tavernPackAuthorityConflict": "A fonte do personagem mudou; atualize e confirme de novo",
+  "tavernPackCastUnproven": "Não é possível confirmar que este personagem foi importado deste pacote",
+  "tavernPackCastOtherVersion": "O personagem vinculado vem de outra versão deste pacote",
+  "tavernPackExportChanged": "As fontes ou opções da exportação mudaram; visualize de novo"
+}

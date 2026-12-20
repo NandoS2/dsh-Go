@@ -1,0 +1,245 @@
+{
+  "@@locale": "pt",
+  "mediaGenerateTile": "Criar",
+  "mediaAiGenerated": "Gerado por IA",
+  "mediaCostEstimate": "Cerca de {amount}",
+  "@mediaCostEstimate": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaSavedCount": "{count} salvos em Fotos",
+  "@mediaSavedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaRegenerate": "Gerar de novo",
+  "mediaCopyPrompt": "Copiar prompt",
+  "mediaFileGone": "O arquivo sumiu",
+  "mediaKindImage": "Imagem",
+  "mediaKindVideo": "Vídeo",
+  "mediaTitleImage": "Nova imagem",
+  "mediaTitleVideo": "Novo vídeo",
+  "mediaOpenElsewhere": "Abrir em outro app",
+  "mediaShowInFiles": "Mostrar nos arquivos",
+  "mediaGenerating": "Gerando",
+  "mediaGeneratingProgress": "Gerando · {progress}",
+  "@mediaGeneratingProgress": {
+    "placeholders": {
+      "progress": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaCancelled": "Cancelado",
+  "mediaNotGenerated": "Não criado",
+  "mediaPartial": "{done} de {total}",
+  "@mediaPartial": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaCount": "{count, plural, =1{1 imagem} other{{count} imagens}}",
+  "@mediaCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaSeconds": "{seconds} s",
+  "@mediaSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaImageOf": "Imagem {index} de {count}",
+  "@mediaImageOf": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaPageOf": "{index} / {count}",
+  "@mediaPageOf": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaErrorPolicyInput": "A descrição não passou na revisão de conteúdo",
+  "mediaErrorPolicyOutput": "O resultado não passou na revisão de conteúdo",
+  "mediaErrorAuth": "Serviço não autorizado",
+  "mediaErrorBalance": "Saldo insuficiente",
+  "mediaErrorQuota": "O limite de hoje acabou",
+  "mediaErrorUnavailable": "Serviço indisponível no momento",
+  "mediaErrorExpired": "O resultado expirou",
+  "mediaErrorGeneric": "Não foi possível criar",
+  "mediaVary": "Variar",
+  "mediaEdit": "Editar",
+  "mediaRevise": "Revisar",
+  "mediaUpscale": "Ampliar",
+  "mediaMakeVideo": "Fazer um vídeo",
+  "mediaDetailModel": "Modelo",
+  "mediaDetailSize": "Tamanho",
+  "mediaDetailCost": "Custo",
+  "mediaDetailProvenance": "Procedência",
+  "mediaDetailFile": "Arquivo",
+  "mediaOriginalPrompt": "Original: {text}",
+  "@mediaOriginalPrompt": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaProvenanceC2pa": "C2PA",
+  "mediaProvenanceImplicit": "Embutida",
+  "mediaProvenanceVisible": "Marca visível",
+  "mediaModeExit": "Sair do modo criar",
+  "mediaModeLabel": "Configurações de criação: {summary}",
+  "@mediaModeLabel": {
+    "placeholders": {
+      "summary": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaParamModel": "Modelo",
+  "mediaParamAspect": "Proporção",
+  "mediaParamCount": "Quantidade",
+  "mediaParamQuality": "Qualidade",
+  "mediaParamDuration": "Duração",
+  "mediaQualityAuto": "Auto",
+  "mediaQualityStandard": "Padrão",
+  "mediaQualityHigh": "HD",
+  "mediaQuality4k": "4K",
+  "mediaQualityLevelLow": "Baixa",
+  "mediaQualityLevelMedium": "Média",
+  "mediaQualityLevelHigh": "Alta",
+  "mediaModelPick": "Escolher",
+  "mediaPickModelFirst": "Escolha um modelo primeiro",
+  "mediaPricePerImage": "{price} / imagem",
+  "@mediaPricePerImage": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaPricePerSecond": "{price} / s",
+  "@mediaPricePerSecond": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaManageModels": "Gerenciar",
+  "mediaHintImage": "Descreva a imagem…",
+  "mediaHintVideo": "Descreva a cena e o enquadramento…",
+  "mediaHintEdit": "Como deve mudar…",
+  "mediaFirstFrame": "Primeiro",
+  "mediaLastFrame": "Último",
+  "mediaNoLastFrame": "Este modelo não aceita último quadro",
+  "mediaNoRefs": "Este modelo não aceita imagens de referência",
+  "mediaRefLimit": "Até {count} imagens de referência",
+  "@mediaRefLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaNoDescription": "Descreva primeiro",
+  "mediaDescriptionTooLong": "Longo demais para gerar. Encurte a descrição",
+  "mediaInstallTitle": "Imagens e vídeo",
+  "mediaInstallBody": "Este host ainda não tem o plugin de imagens e vídeo",
+  "mediaInstallAction": "Instalar neste host",
+  "mediaUnavailableTitle": "Modo de geração indisponível",
+  "mediaUnavailableBody": "O plugin de imagens e vídeo deste host é incompatível. Você ainda pode descrever o que quer na conversa.",
+  "mediaUnavailableAction": "Gerenciar plugins",
+  "mediaSettingsTitle": "Imagens e vídeo",
+  "searchKwMediaGeneration": "geração de imagem,texto para imagem,geração de vídeo,arte de IA,gerar imagens,gerar vídeo",
+  "mediaSettingsDefaults": "Padrões",
+  "mediaSettingsLegacyDefault": "Padrão geral antigo",
+  "mediaSettingsLegacyDefaultHint": "A configuração 0.2.x; usada quando um tipo não tem padrão próprio",
+  "mediaSettingsLegacyDefaultStale": "O serviço dele está indisponível; limpe para a geração não falhar",
+  "mediaSettingsLegacyDefaultClear": "Limpar o padrão geral antigo",
+  "mediaSettingsDefaultModel": "Modelo padrão",
+  "mediaSettingsDefaultFooterLegacy": "Um plugin antigo tem um único modelo padrão; atualize-o para definir imagens e vídeo separadamente.",
+  "mediaSettingsDefaultsFooter": "Escolha um modelo padrão para imagens e para vídeo; deixe em Auto para usar o primeiro disponível.",
+  "mediaSettingsNoVideoModels": "O catálogo deste host ainda não tem modelos de vídeo",
+  "mediaSettingsServices": "Serviços",
+  "mediaSettingsAddService": "Adicionar serviço",
+  "mediaSettingsAddServiceHint": "Comece a partir de um modelo de provedor; endpoint, protocolo e modelos já vêm preenchidos",
+  "mediaSettingsServiceLimit": "Até {count} serviços",
+  "mediaSettingsNoServices": "Nenhum serviço ainda. Adicione um provedor para começar a criar imagens ou vídeos.",
+  "mediaSettingsNoModels": "Nenhum modelo selecionado",
+  "mediaSettingsKeyMissing": "Sem chave de API",
+  "mediaSettingsCatalogMissing": "O plugin deste host não oferece catálogo de modelos. Serviços existentes ainda podem ser editados, mas nada pode ser adicionado e nenhum padrão escolhido ainda.",
+  "mediaSettingsCatalogBroken": "Não é possível ler o catálogo de modelos (pode ser uma versão incompatível). Serviços existentes ainda podem ser editados, mas nada pode ser adicionado e nenhum padrão escolhido ainda.",
+  "mediaSettingsCatalogEmpty": "O catálogo de modelos ainda não tem modelos. Serviços existentes ainda podem ser editados, mas nada pode ser adicionado e nenhum padrão escolhido ainda.",
+  "mediaSettingsNoPresets": "Ainda não há serviços para adicionar a partir deste catálogo.",
+  "mediaSettingsLimits": "Limites de requisição",
+  "mediaSettingsLimitsHint": "Limita imagens e bytes por requisição; os padrões são os limites rígidos do plugin",
+  "mediaSettingsMaxImages": "Imagens por requisição",
+  "mediaSettingsMaxImageBytes": "Bytes máx. por original",
+  "mediaSettingsMaxResponseBytes": "Bytes máx. da resposta do provedor",
+  "mediaSettingsMaxTotalImageBytes": "Bytes máx. de imagem por requisição",
+  "mediaSettingsMaxVideoBytes": "Bytes máx. de vídeo",
+  "mediaSettingsBudget": "Proteção de custo",
+  "mediaSettingsDailyBudget": "Orçamento diário (CNY)",
+  "mediaSettingsDailyBudgetHint": "Zera na data de Xangai; a geração pausa quando acabar",
+  "mediaSettingsUnknownPriceHold": "Reserva por requisição quando o preço é desconhecido (CNY)",
+  "mediaSettingsUnknownPriceHoldHint": "Reservado por requisição; não é um teto cobrado pelo provedor",
+  "mediaSettingsApiKey": "Chave de API",
+  "mediaSettingsReuseKey": "Reutilizar chave",
+  "mediaSettingsReuseKeyHint": "Imagens e vídeo de um mesmo provedor podem dividir uma chave de API; não precisa digitar de novo.",
+  "mediaSettingsReuseKeyNone": "Nenhum outro serviço deste provedor ainda.",
+  "mediaSettingsReuseKeyShared": "Compartilhada",
+  "mediaSettingsModels": "Modelos",
+  "mediaSettingsModelsEmpty": "O catálogo não tem modelos para este protocolo",
+  "mediaSettingsModelKeepOne": "Mantenha ao menos um modelo",
+  "mediaSettingsModelMissing": "Não está no catálogo",
+  "mediaSettingsAdvanced": "Avançado",
+  "mediaSettingsBaseUrl": "URL base da API",
+  "mediaSettingsBaseUrlInvalid": "O endereço precisa começar com https://",
+  "mediaSettingsProvider": "ID do provedor",
+  "mediaSettingsKeyRef": "Nome da credencial",
+  "mediaSettingsKeyRefInvalid": "Use somente letras, dígitos e sublinhados",
+  "mediaSettingsResponseFormat": "Formato de resposta",
+  "mediaSettingsResponseFormatAuto": "Pelo protocolo",
+  "mediaSettingsServiceId": "ID do serviço",
+  "mediaSettingsServiceGone": "Este serviço sumiu",
+  "mediaSettingsServiceGoneBody": "Ele pode ter sido removido em outro lugar. Volte para adicioná-lo de novo.",
+  "mediaSettingsDelete": "Excluir serviço",
+  "mediaSettingsDeleteTitle": "Excluir “{name}”?",
+  "mediaSettingsDeleteBody": "Só a entrada do serviço neste host é removida; a chave de API é mantida. Os padrões que apontam para ele também são limpos.",
+  "mediaSettingsNoImageModels": "O catálogo ainda não tem modelos de imagem",
+  "mediaSettingsNoAvailableService": "Nenhum serviço pronto ainda (adicione um e informe a chave)",
+  "mediaSettingsNoImageService": "Nenhum serviço de imagem pronto ainda (adicione um e informe a chave)",
+  "mediaSettingsNoVideoService": "Nenhum serviço de vídeo pronto ainda (adicione um e informe a chave)",
+  "mediaSettingsKeyExternal": "Gerenciada por outra configuração; só referenciada aqui",
+  "mediaSettingsEnabledHint": "Desliga este serviço para geração"
+}

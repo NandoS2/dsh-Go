@@ -1,0 +1,68 @@
+{
+  "@@locale": "pt",
+  "linuxTitle": "Ambiente Linux",
+  "linuxSubtitle": "Rode gh, Python, git e outras ferramentas de linha de comando neste celular",
+  "linuxSwitch": "Ligar Linux",
+  "linuxStatus": "Estado",
+  "linuxFirstHint": "A primeira vez baixa um sistema base de ~3,5 MB (1–2 min). Depois, inicia em segundos.",
+  "linuxMemoryNote": "Usa ~100 MB+ de memória extra ligado. Desligar libera essa memória, e você precisará reabrir o app para ligar de novo.",
+  "linuxStateOn": "Ligado",
+  "linuxStateOff": "Desligado",
+  "linuxStateInstalling": "Preparando",
+  "linuxStateStopping": "Desligando",
+  "linuxStateFailed": "Falhou",
+  "linuxStateUnavailable": "Indisponível",
+  "linuxStageDownload": "Baixando o sistema base",
+  "linuxStageDisk": "Preparando discos",
+  "linuxStageBoot": "Iniciando",
+  "linuxStageTools": "Instalando ferramentas",
+  "linuxEngineOffline": "O motor no aparelho não está rodando. Inicie e depois ligue o Linux.",
+  "linuxRequestFailed": "Não foi possível alcançar o motor. Tente de novo em instantes.",
+  "linuxRestartRequired": "O Linux parou. Reabra o app para ligar de novo.",
+  "linuxReopenApp": "Reabrir app",
+  "linuxReopenFailed": "Não foi possível reabrir o app. Feche e abra de novo.",
+  "linuxErrorWithCode": "Não foi possível ligar: {code}",
+  "@linuxErrorWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "linuxReinstall": "Reinstalar Linux",
+  "linuxReinstallHint": "Apaga tudo dentro do Linux; ligar de novo instala do zero",
+  "linuxReinstallAfterRestart": "O Linux já rodou nesta sessão. Feche e reabra o app para reinstalar",
+  "linuxReinstallTitle": "Reinstalar o Linux?",
+  "linuxReinstallBody": "Limpa tudo dentro do Linux: software instalado, pacotes Python, arquivos só do Linux e contas conectadas (como gh). Os arquivos do espaço de trabalho das conversas ficam seguros.\n\nO interruptor continua desligado; ligá-lo baixa uma cópia nova.",
+  "linuxRetainedRefused": "Os dados existentes do Linux não são mais compatíveis (comum após uma atualização do app) e não serão sobrescritos automaticamente. Toque em “Reinstalar Linux” para limpar e depois ligue o Linux de novo. ({code})",
+  "@linuxRetainedRefused": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "linuxReinstallRestart": "O Linux já rodou nesta sessão, então os arquivos podem estar em uso. Feche e reabra o app, depois toque em “Reinstalar Linux”.",
+  "linuxReinstallFailed": "Não foi possível reinstalar: {code}",
+  "@linuxReinstallFailed": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "linuxProxyTitle": "Proxy de rede",
+  "linuxProxyFooter": "Vale só para comandos dentro do Linux. Gitee, Huawei Cloud e outros espelhos na China sempre conectam direto.",
+  "linuxProxyMode": "Modo",
+  "linuxProxyInherit": "Igual ao app",
+  "linuxProxyDirect": "Sem proxy",
+  "linuxProxyManual": "Manual",
+  "linuxProxyHttp": "Proxy HTTP",
+  "linuxProxyHttps": "Proxy HTTPS",
+  "linuxProxyNoProxy": "Ignorar para",
+  "linuxProxyUnset": "Não definido",
+  "linuxProxySameAsHttp": "Igual ao HTTP",
+  "linuxProxyLoopbackNote": "127.0.0.1 significa este celular, não seu computador.",
+  "linuxProxyUrlInvalid": "Informe um endereço começando com http:// ou https://, como http://127.0.0.1:7890",
+  "searchKwLinux": "Linux,terminal,linha de comando,máquina virtual,gh,GitHub CLI,python,pip,proxy"
+}

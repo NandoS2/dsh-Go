@@ -1,0 +1,17 @@
+{
+  "@@locale": "pt",
+  "workspaceRecoveryTitle": "Recuperação do índice do espaço de trabalho",
+  "workspaceRecoveryEnable": "Usar um índice de recuperação",
+  "workspaceRecoveryDisable": "Voltar ao índice original",
+  "workspaceRecoveryHint": "Só local: troque para um índice de recuperação separado se o índice principal do espaço de trabalho quebrar.",
+  "workspaceRecoveryActive": "Usando o índice de recuperação (o original e o de recuperação são mantidos).",
+  "workspaceRecoveryWorking": "Trabalhando…",
+  "workspaceRecoveryEnableBody": "Reinicia o motor local num índice de recuperação separado. Seu índice original, conversas, plugins e credenciais ficam intactos.\n\nA primeira execução reconstrói a lista a partir das pastas existentes: nomes, ordem e arquivos antigos não são levados, e pastas vazias ou ausentes podem não aparecer. Grupos e itens fixados locais são mantidos.\n\nObs.: isto contorna a falha sem reparar o índice original.",
+  "workspaceRecoveryDisableBody": "Reinicia o motor local no índice original; a falha anterior pode voltar.\n\nO índice de recuperação e as conversas criadas nele são mantidos, mas os dois índices não se sincronizam. Conversas novas podem não aparecer no índice original; você pode voltar a qualquer momento.",
+  "workspaceRecoveryEnableStart": "Ativar e reiniciar",
+  "workspaceRecoveryDisableStart": "Usar original e reiniciar",
+  "workspaceRecoveryUnavailable": "A recuperação de índice não é suportada nesta versão. Confira o motor local ou atualize o app.",
+  "workspaceRecoveryRestartIncomplete": "Modo trocado, mas o motor ainda não terminou de parar. Espere parar e inicie de novo.",
+  "workspaceRecoverySaveFailed": "Não foi possível salvar o modo do índice; o motor não foi reiniciado. Confira o estado e os registros do motor.",
+  "workspaceRecoveryFailed": "A operação não terminou. Confira o estado e os registros do motor; esta página mostra o modo ativo."
+}

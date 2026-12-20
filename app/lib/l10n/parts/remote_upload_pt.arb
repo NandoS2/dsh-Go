@@ -1,0 +1,10 @@
+{
+  "@@locale": "pt",
+  "stateWorkspaceFilesHint": "Arquivos enviados para o espaço de trabalho atual:",
+  "stateRemoteUploadNameInvalid": "O host recusou o nome do arquivo. Encurte ou remova caracteres especiais e tente de novo.",
+  "stateRemoteUploadWorkspaceUnavailable": "Esta conversa não tem um diretório de trabalho gravável",
+  "stateRemoteUploadWorkspaceChanged": "O diretório de trabalho mudou. Confira antes de enviar de novo.",
+  "stateRemoteUploadLimit": "O host recusou o envio. Confira o tamanho do arquivo ou tente mais tarde.",
+  "stateRemoteUploadUnsupported": "Este host não aceita envio de arquivos. Atualize o plugin Remote e reconecte.",
+  "stateRemoteUploadTooLarge": "O arquivo passa do limite de tamanho do protocolo de envio remoto"
+}

@@ -1,0 +1,11 @@
+{
+  "@@locale": "pt",
+  "fileImageName": "imagem",
+  "fileSharedText": "Texto compartilhado.txt",
+  "fileChatFallback": "conversa",
+  "fileUploadToHost": "Enviar arquivos para o computador",
+  "fileUploadToHostHint": "Para o espaço de trabalho desta conversa no computador, sem compressão",
+  "fileUploadProgress": "Enviando {done}/{total}: {name}",
+  "fileUploadDone": "Enviado para o computador: {names}",
+  "fileUploadFailed": "Não foi possível enviar para o computador"
+}

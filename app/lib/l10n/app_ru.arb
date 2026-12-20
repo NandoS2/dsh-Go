@@ -5249,6 +5249,7 @@
   "localeRu": "Русский",
   "localeEs": "Español",
   "localeKo": "한국어",
+  "localePt": "Português (Brasil)",
   "localEnvChooseTitle": "Где запускать DSH?",
   "localEnvChooseMessage": "Позже это можно изменить в настройках",
   "localEnvThisPhoneDetail": "~{storage} МБ места · ~{memory} МБ ОЗУ",

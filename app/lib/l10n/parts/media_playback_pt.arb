@@ -1,0 +1,9 @@
+{
+  "@@locale": "pt",
+  "mediaVideoLoading": "Carregando vídeo…",
+  "mediaVideoCannotPlay": "Não foi possível reproduzir este vídeo aqui. Tente de novo ou abra em outro app.",
+  "mediaVideoUnsupported": "A reprodução de vídeo no app não está disponível nesta versão. Salve o vídeo ou abra em outro app.",
+  "mediaVideoPlay": "Reproduzir",
+  "mediaVideoPause": "Pausar",
+  "mediaVideoSaveFailed": "Não foi possível salvar o vídeo. Tente de novo."
+}

@@ -1,0 +1,138 @@
+{
+  "@@locale": "pt",
+  "agentSendSteer": "Guiando",
+  "agentQueued": "Na fila",
+  "agentCompactedTokens": "Compactado: {before} → {after} tokens",
+  "@agentCompactedTokens": {
+    "placeholders": {
+      "before": {
+        "type": "int"
+      },
+      "after": {
+        "type": "int"
+      }
+    }
+  },
+  "agentPlansTitle": "Planos",
+  "agentPlanOpen": "Aguardando aprovação",
+  "agentRelaysTitle": "Mensagens entre agentes",
+  "agentRelayMain": "Agente principal",
+  "agentRelaySent": "Enviado",
+  "agentRelayDelivered": "Entregue",
+  "agentRelayHeld": "Retido",
+  "agentRelayRefused": "Recusado",
+  "agentRelayExpired": "Expirado",
+  "agentGoalPause": "Pausar",
+  "agentLaneEarlier": "Anteriores",
+  "agentMcpReconnect": "Reconectar",
+  "agentMcpEnable": "Ligar",
+  "agentMcpDisable": "Desligar",
+  "agentMcpActionFailed": "Isso não funcionou: {reason}",
+  "@agentMcpActionFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "agentContextTools": "Ferramentas",
+  "agentContextDetail": "Detalhes",
+  "agentContextMore": "mais {count}",
+  "@agentContextMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentRunningHintQueue": "Trabalhando · sua mensagem vai esperar",
+  "agentRunningHintInterrupt": "Trabalhando · enviar interrompe",
+  "agentRunningHintBusy": "Trabalhando · segure enviar para interromper",
+  "agentPlanReviewTitle": "Plano pronto para revisão",
+  "agentPlanReviewExpand": "Mostrar o plano todo",
+  "agentPlanReviewCollapse": "Recolher",
+  "agentPlanReviewNoteHint": "O que mudar (opcional)",
+  "agentPlanReviewSendNote": "Continuar planejando",
+  "agentAuthTitle": "Login necessário",
+  "agentAuthOpenLink": "Abrir página de login",
+  "agentAuthInputHint": "Cole aqui",
+  "agentAuthSubmit": "Enviar",
+  "agentLaneTitle": "Subagente",
+  "agentLaneRunning": "Rodando",
+  "agentLaneDone": "Concluído",
+  "agentLaneFailed": "Falhou",
+  "agentLaneCancelled": "Parado",
+  "agentLaneUnknown": "Não iniciado",
+  "agentLaneTools": "{count} usos de ferramenta",
+  "@agentLaneTools": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentLaneTokens": "{count} tokens",
+  "@agentLaneTokens": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentSlashNewHint": "Começar uma nova conversa; a atual fica no Host",
+  "agentSlashLoginHint": "Fazer login deste agente na conta dele",
+  "agentSlashClearLabel": "Limpar",
+  "agentSlashLoginLabel": "Entrar",
+  "agentSlashModeHint": "Trocar o modo de trabalho deste agente",
+  "agentSlashInitLabel": "Iniciar",
+  "agentSlashInitHint": "Pedir ao agente para ler o projeto e escrever notas para si",
+  "agentSlashContextLabel": "Contexto",
+  "agentSlashContextHint": "Ver quanto contexto está em uso",
+  "agentHandoffTitle": "Continuar em outro agente",
+  "agentHandoffIntro": "Escolha quem assume. Você verá o que vai junto, e nada é enviado até você confirmar.",
+  "agentHandoffNone": "Nenhum outro agente pronto neste Host ainda.",
+  "agentHandoffTo": "Passar para {name}",
+  "@agentHandoffTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentHandoffPreview": "Isto vai para a caixa da nova conversa como primeira mensagem; edite antes de enviar se quiser.",
+  "agentHandoffStart": "Começar em {name}",
+  "@agentHandoffStart": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentHandoffBack": "Escolher outro",
+  "agentHandoffFailed": "Não foi possível ler o registro desta sessão. Tente em instantes.",
+  "agentHandoffLead": "Chegamos até certo ponto nisto em {source}; por favor continue. Aqui está o que aquela sessão registrou, como está:",
+  "@agentHandoffLead": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "agentHandoffGoal": "Objetivo: ",
+  "agentHandoffAsked": "O que eu pedi:",
+  "agentHandoffDone": "Concluído:",
+  "agentHandoffTodo": "Ainda por fazer:",
+  "agentHandoffFiles": "Arquivos alterados:",
+  "agentHandoffChecks": "Comandos rodados:",
+  "agentHandoffExit": "código de saída {code}",
+  "@agentHandoffExit": {
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "agentHandoffAsk": "Primeiro veja onde as coisas estão, depois me diga como pretende continuar.",
+  "agentAlreadyAllowed": "Já permitido em outro dispositivo",
+  "agentAlreadyRefused": "Já recusado em outro dispositivo"
+}

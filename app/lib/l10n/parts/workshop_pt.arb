@@ -1,0 +1,207 @@
+{
+  "@@locale": "pt",
+  "workshopTitle": "Oficina",
+  "workshopSubtitle": "Temas, pets e companheiros feitos por outras pessoas. Instale os que você gostar",
+  "workshopEntrySubtitle": "Encontre pets e companheiros feitos por outras pessoas",
+  "workshopTabBrowse": "Explorar",
+  "workshopTabMine": "Meus envios",
+  "workshopKindAll": "Tudo",
+  "workshopKindPet": "Pets em pixel",
+  "workshopKindCompanion": "Companheiros",
+  "workshopKindTheme": "Temas",
+  "workshopSearchHint": "Pesquise trabalhos, autores ou etiquetas",
+  "workshopCategoryAll": "Todas as categorias",
+  "workshopCategoryAi": "IA",
+  "workshopCategoryGame": "Jogos",
+  "workshopCategoryAnimal": "Animais",
+  "workshopCategoryAnime": "Anime",
+  "workshopCategoryDsh": "DSH",
+  "workshopCategoryFandom": "Fandom",
+  "workshopCategoryMinimal": "Minimalista",
+  "workshopCategoryGlass": "Vidro",
+  "workshopCategoryRetro": "Retrô",
+  "workshopCategoryOriginal": "Original",
+  "workshopCategoryOther": "Outros",
+  "workshopResetFilters": "Redefinir filtros",
+  "workshopGet": "Obter",
+  "workshopRefresh": "Atualizar",
+  "workshopByAuthor": "Por {author}",
+  "@workshopByAuthor": {
+    "placeholders": {
+      "author": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopEmptyTitle": "Ainda não há nada aqui",
+  "workshopEmptyMessage": "Ainda não há envios — seja a primeira pessoa a compartilhar o que fez.",
+  "workshopNoMatchTitle": "Nenhum resultado",
+  "workshopNoMatchMessage": "Tente outra palavra-chave ou redefina os filtros.",
+  "workshopUnavailableTitle": "Não é possível abrir a Oficina agora",
+  "workshopNotOpenTitle": "A Oficina ainda não está aberta",
+  "workshopNotOpenMessage": "Esta versão não está conectada a um serviço da Oficina.",
+  "workshopShowingOlder": "Não foi possível atualizar — exibindo a lista em cache de {when}.",
+  "@workshopShowingOlder": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopLocalUnknown": "Não foi possível ler as instalações locais — os selos “Instalado” podem estar desatualizados.",
+  "workshopStatVersion": "Versão",
+  "workshopStatSize": "Tamanho",
+  "workshopStatLicense": "Licença",
+  "workshopStatUpdated": "Atualizado",
+  "workshopAbout": "Sobre",
+  "workshopNoDescription": "O autor não escreveu uma descrição.",
+  "workshopSource": "Fonte",
+  "workshopMinApp": "Requer DSH Go {version} ou mais recente.",
+  "@workshopMinApp": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopInstalledVersion": "Instalado {version}",
+  "@workshopInstalledVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopUpdateTo": "Atualizar para {version}",
+  "@workshopUpdateTo": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopInstalledWithdrawn": "A versão que você instalou foi retirada. Ela ainda funciona; atualize se houver uma versão mais recente listada, caso contrário, considere removê-la.",
+  "workshopPhasePreparing": "Preparando…",
+  "workshopPhaseDownloading": "Baixando",
+  "workshopPhaseVerifying": "Verificando…",
+  "workshopPhaseCancelling": "Cancelando…",
+  "workshopProgressBytes": "{received} / {total}",
+  "@workshopProgressBytes": {
+    "placeholders": {
+      "received": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopInstallDone": "Instalado",
+  "workshopInstallDonePet": "Instalado! Ative-o na página Pets.",
+  "workshopInstallDoneCompanion": "Instalado! Conheça-a na Sala dos Companheiros.",
+  "workshopInstallDoneTheme": "Instalado! Ative-o em Aparência.",
+  "workshopThemePreviewAction": "Visualizar tema",
+  "workshopThemePreviewTitle": "Visualização do tema",
+  "workshopThemePreviewLoading": "Preparando visualização…",
+  "workshopThemePreviewTabChat": "Conversa",
+  "workshopThemePreviewTabNew": "Nova conversa",
+  "workshopThemePreviewLight": "Claro",
+  "workshopThemePreviewDark": "Escuro",
+  "workshopThemePreviewApplyApp": "Testar no app inteiro",
+  "workshopThemePreviewApplyHint": "Apenas visualização em memória — ao sair, seu tema atual é restaurado.",
+  "workshopThemePreviewStop": "Sair da visualização",
+  "workshopThemePreviewInstall": "Instalar agora",
+  "workshopThemePreviewActiveBanner": "Visualizando no app inteiro — fecha ao sair",
+  "workshopInstallDoneRefreshIssue": "Instalado, mas não foi possível atualizar a lista. Abra esta página novamente para vê-lo.",
+  "workshopInstallCancelled": "Cancelado. Nada foi alterado neste telefone.",
+  "workshopInstallBusy": "Outra instalação ou remoção ainda está em andamento. Tente novamente quando terminar.",
+  "workshopReplaceTitle": "Substituir o que está neste telefone?",
+  "workshopReplaceMessage": "Já existe neste telefone um item de mesmo nome de fora desta entrada da Oficina.\n\nContinuar o substitui por “{title}” e não pode ser desfeito.",
+  "@workshopReplaceMessage": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopReplaceConfirm": "Substituir",
+  "workshopReport": "Denunciar",
+  "workshopErrorNetwork": "Sem conexão. Tente novamente mais tarde.",
+  "workshopErrorTimeout": "Tempo esgotado. Tente novamente mais tarde.",
+  "workshopErrorServer": "Erro no serviço da Oficina. Tente novamente mais tarde.",
+  "workshopErrorRateLimited": "Muitas solicitações. Tente novamente daqui a pouco.",
+  "workshopErrorBadData": "Dados inesperados da Oficina (ignorados). Tente novamente mais tarde.",
+  "workshopErrorCatalogChanged": "Este item acabou de mudar. Atualize e veja novamente.",
+  "workshopErrorNotFound": "Este item não foi encontrado. Ele pode ter sido retirado.",
+  "workshopErrorWithdrawn": "Esta versão foi retirada e não pode ser instalada.",
+  "workshopErrorMinApp": "Atualize o app primeiro para instalar isto.",
+  "workshopErrorUnsupported": "Esta versão do app não oferece suporte a este tipo de item.",
+  "workshopErrorCompanionOff": "Os itens de companheiro estão desativados no momento.",
+  "workshopErrorUploadOff": "A Oficina não está aceitando envios no momento.",
+  "workshopErrorNoSpace": "Armazenamento insuficiente neste telefone. Libere espaço e tente novamente.",
+  "workshopErrorStorage": "Não foi possível ler ou gravar arquivos neste telefone.",
+  "workshopErrorIntegrity": "O download falhou na verificação e foi descartado. Tente novamente.",
+  "workshopErrorDowngrade": "Já há uma versão mais recente instalada — não será feito downgrade.",
+  "workshopErrorRuntimeMissing": "Convide um personagem na Sala dos Companheiros antes de instalar outros companheiros.",
+  "workshopErrorReadersBusy": "Ela está em uso. Saia da Sala dos Companheiros ou feche a janela flutuante e tente novamente.",
+  "workshopErrorInstallRecord": "Registro de instalação local inconsistente — nada foi alterado.",
+  "workshopErrorOtherOrigin": "Isto foi instalado a partir de outra Oficina.",
+  "workshopErrorSignIn": "Entre com o GitHub primeiro.",
+  "workshopErrorConsent": "Permita que a Oficina verifique seu login primeiro.",
+  "workshopErrorAccountMismatch": "O tipo de conta não corresponde a esta Oficina. Entre novamente.",
+  "workshopErrorAccountDown": "Não foi possível verificar sua identidade no GitHub. Tente novamente mais tarde.",
+  "workshopErrorPreferences": "Não foi possível salvar o registro neste telefone, então esta etapa não continuou.",
+  "workshopErrorBusy": "A etapa anterior ainda está em andamento. Um instante.",
+  "workshopErrorCancelled": "Cancelado.",
+  "workshopErrorUnknownResult": "Não está claro se a ação foi concluída. Atualize e verifique antes de tentar novamente.",
+  "workshopErrorGeneric": "Não funcionou. Tente novamente mais tarde.",
+  "workshopErrorWithCode": "Não funcionou. Tente novamente mais tarde. ({code})",
+  "@workshopErrorWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopErrorPackage": "O pacote contém arquivos inválidos e não pode ser enviado ({code}).",
+  "@workshopErrorPackage": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopDisclosureTitle": "Deixe a Oficina confirmar sua identidade do GitHub",
+  "workshopDisclosureLead": "Para enviar, gerenciar envios ou denunciar itens, a Oficina verifica sua conta enviando sua credencial de login do GitHub ao serviço abaixo para conferir com o GitHub.",
+  "workshopDisclosureWorker": "Oficina que recebe a credencial",
+  "workshopDisclosureAccount": "Serviço de conta que confirma quem você é",
+  "workshopDisclosureUse": "Enviada apenas ao enviar, gerenciar envios ou denunciar. Usada somente para verificar sua identidade no GitHub — nunca armazenada.",
+  "workshopDisclosureKept": "As credenciais ficam neste telefone junto com sua aprovação dos dois endereços. Você será perguntado novamente se algum deles mudar.",
+  "workshopDisclosureStale": "Os endereços acabaram de mudar. Confirme os que aparecem agora.",
+  "workshopDisclosureAccept": "Concordar e continuar",
+  "workshopDisclosureDecline": "Agora não",
+  "workshopDisclosureUnsaved": "Seu consentimento vale por enquanto, mas não pôde ser salvo neste telefone. Talvez seja perguntado novamente.",
+  "workshopSignInTitle": "Entrar com o GitHub",
+  "workshopSignInLead": "A Oficina identifica autores pelo GitHub. Isso lê apenas seu perfil público (nome de usuário e ID) e nunca acessa seus repositórios.",
+  "workshopSignInPreparing": "Obtendo um código do GitHub…",
+  "workshopSignInSteps": "Digite este código na página de verificação do GitHub e autorize, depois volte aqui.",
+  "workshopSignInOpen": "Copiar e abrir o GitHub",
+  "workshopSignInCopied": "Código copiado",
+  "workshopSignInWaiting": "Aguardando você autorizar no GitHub…",
+  "workshopSignInExpired": "O código expirou.",
+  "workshopSignInDenied": "Você cancelou a autorização no GitHub.",
+  "workshopSignInNetwork": "Não foi possível acessar o GitHub. Verifique a conexão e tente novamente.",
+  "workshopSignInUnconfigured": "Esta Oficina ainda não configurou o login com GitHub.",
+  "workshopSignInAgain": "Obter novo código",
+  "workshopAccountLine": "Conta do GitHub {login}",
+  "@workshopAccountLine": {
+    "placeholders": {
+      "login": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopAccountSignOut": "Sair",
+  "workshopAccountSignedOut": "Você saiu. Para revogar o acesso por completo, remova-o em Aplicativos nas configurações do GitHub.",
+  "workshopAccountSignOutFailed": "Não foi possível sair. Tente novamente mais tarde."
+}

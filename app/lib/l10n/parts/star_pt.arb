@@ -1,0 +1,28 @@
+{
+  "@@locale": "pt",
+  "starPromptTitle": "{hours, plural, =0{Já faz meia hora que eu te faço companhia no DSH Go~} =1{Já faz uma hora que eu te faço companhia no DSH Go~} other{Já faz {hours} horas que eu te faço companhia no DSH Go~}}",
+  "@starPromptTitle": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "starPromptBody": "O DSH Go é grátis e de código aberto. Se ele deixou seu celular um pouco mais agradável, dê uma Star — isso significa muito para esta baleinha!",
+  "starPromptPlea": "Por favorzinho~ Isso importa muito!!",
+  "starPromptBody2": "Parece que você gostou daqui! Uma Star leva alguns segundos, ajuda mais gente a achar o DSH Go e mantém esta baleinha nadando!",
+  "starPromptPlea2": "Só uma estrelinha sua~",
+  "starPromptBody3": "O DSH Go é grátis, sem anúncios — as Stars são como mais gente fica sabendo dele. Se ele te ajudou, daria uma estrela para esta baleinha?",
+  "starPromptPlea3": "Esperando aqui com os olhinhos cheios de esperança~",
+  "starPromptBody4": "Estou aqui desde o começo. Se o DSH Go é algo que você abre todo dia agora, uma Star é o melhor agradecimento que o autor poderia receber.",
+  "starPromptPlea4": "Por favorzinho, só um toque~",
+  "starPromptBody5": "Esta é a última vez que eu peço. Com ou sem Star, eu vou continuar te fazendo companhia. Mas, se você quiser, uma Star deixaria esta baleinha muito feliz!",
+  "starPromptPlea5": "Última vez, por favorzinho!",
+  "starPromptStar": "Dar Star no GitHub",
+  "starPromptDone": "Já dei Star",
+  "starPromptLater": "Talvez depois",
+  "starSettingsTitle": "Dar Star no DSH Go no GitHub",
+  "starMonthTitle": "O DSH Go está fazendo um mês~",
+  "starMonthBody": "No primeiro mês de beta público, o DSH Go lançou mais de 20 versões e muitos recursos novos, e continua grátis e aberto. Quanto mais Stars, mais gente encontra — no aniversário de um mês, você daria uma?",
+  "starMonthPlea": "Mais de 35 mil pessoas já deram Star — falta a sua~ Ajude a levar IA para todo mundo!"
+}
