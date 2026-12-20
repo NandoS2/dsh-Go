@@ -24,6 +24,7 @@ import '../../state/phone_state.dart';
 import '../../state/plugins_state.dart';
 import '../../state/sessions_state.dart';
 import '../../state/settings_state.dart';
+import '../../state/ui_flags.dart';
 import '../../state/slim_mode_state.dart';
 import '../../state/system_actions_state.dart';
 import '../../state/ui_mode_state.dart';
@@ -522,6 +523,7 @@ class _SettingsOverviewState extends ConsumerState<SettingsOverview> {
     final remoteOnly = runtime.status.runtimeMissing && !active.isLocal;
 
     // The account's wallets when signed in; otherwise the key's balance.
+    // A fork that hides the DeepSeek account only ever shows the key side.
     final money = account.signedIn && wallets != null ? balanceFromAccount(wallets) : balance.balance;
     final low = !account.signedIn && balance.isLow;
     final balanceLine = money == null
@@ -564,7 +566,16 @@ class _SettingsOverviewState extends ConsumerState<SettingsOverview> {
           mono = balanceLine == null;
           warn = low;
         }
+      case AccountPhase.signingIn when kHideDeepSeekAccount:
+        leading = const OverviewGlyph(AppIcons.apiKey);
+        title = l10n.hubSettingsApiKey;
+        subtitle = l10n.hubSettingsSigningIn;
       case AccountPhase.unsupported:
+        leading = const OverviewGlyph(AppIcons.apiKey);
+        title = l10n.hubSettingsNoApiKey;
+        subtitle = l10n.hubSettingsApiKeyHint;
+      case AccountPhase.signedOut || AccountPhase.unknown when kHideDeepSeekAccount:
+        // No official account in this fork: the card opens the providers instead.
         leading = const OverviewGlyph(AppIcons.apiKey);
         title = l10n.hubSettingsNoApiKey;
         subtitle = l10n.hubSettingsApiKeyHint;

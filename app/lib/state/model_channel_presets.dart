@@ -5,6 +5,8 @@
 
 import 'package:dsh_client/dsh_client.dart';
 
+import 'ui_flags.dart';
+
 /// Where a well-known service answers, per protocol, and what its key is to
 /// pi. [models]: what Claude Code is told to ask it for (its own guide's
 /// name, context tag included); the service's other agents know its models.
@@ -17,6 +19,9 @@ typedef ChannelPreset = ({
 });
 
 const channelPresets = <ChannelPreset>[
+  // The official DeepSeek endpoint is hidden in this fork (kHideDeepSeekAccount):
+  // everything runs on third-party providers.
+  if (!kHideDeepSeekAccount)
   (
     id: 'deepseek',
     name: 'DeepSeek',

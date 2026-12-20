@@ -7,6 +7,7 @@ import '../../feel/feel.dart';
 import '../../l10n/l10n.dart';
 import '../../state/account_state.dart';
 import '../../state/settings_state.dart';
+import '../../state/ui_flags.dart';
 import '../chat/balance_widgets.dart' show BalanceSettingsLine;
 import '../common/app_dialog.dart';
 import '../common/app_sheet.dart';
@@ -348,6 +349,7 @@ class _SignedOutView extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        if (!kHideDeepSeekAccount)
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 0),
           child: GlassSurface(
