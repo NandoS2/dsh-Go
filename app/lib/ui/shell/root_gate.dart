@@ -25,6 +25,7 @@ import '../../state/notify_state.dart';
 import '../../state/ohos_linux_state.dart';
 import '../../state/onboarding_state.dart';
 import '../../state/settings_state.dart';
+import '../../state/ui_flags.dart';
 import '../../state/ui_mode_state.dart';
 import '../../ui_config/ui_skill.dart';
 import '../../usage/usage_stats.dart';
@@ -81,7 +82,8 @@ OnboardingStep? initialOnboardingStep({
   // a remote host.
   if (prefs.setupStep case final resume?
       when !prefs.localDeclined && (installedCurrent || status.installedVersion == null)) {
-    final connected = hasApiKey || hasCustomProvider || prefs.keySkipped;
+    final connected =
+        hasApiKey || hasCustomProvider || prefs.keySkipped || (kLocalEngineCountsAsAccess && status.installedVersion != null);
     return switch (resume) {
       SetupStep.slim => OnboardingStep.slim,
       SetupStep.appearance => OnboardingStep.appearance,
@@ -97,7 +99,11 @@ OnboardingStep? initialOnboardingStep({
     if (prefs.localDeclined) return null;
     return OnboardingStep.runtime;
   }
-  if (!hasApiKey && !hasCustomProvider && !prefs.keySkipped) return OnboardingStep.apiKey;
+  if (!hasApiKey && !hasCustomProvider && !prefs.keySkipped) {
+    // The fork's provider lives in the engine, not in the app settings.
+    if (kLocalEngineCountsAsAccess && status.installedVersion != null) return null;
+    return OnboardingStep.apiKey;
+  }
   return null;
 }
 

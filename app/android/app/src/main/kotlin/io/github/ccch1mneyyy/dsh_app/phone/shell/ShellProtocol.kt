@@ -4,10 +4,10 @@ package io.github.ccch1mneyyy.dsh_app.phone.shell
 object ShellProtocol {
     const val REVISION = "dsh.android-shell.v1"
     const val TAG = "dsh.android-shell"
-    const val DEFAULT_TIMEOUT_MS = 30_000L
-    const val MAX_TIMEOUT_MS = 60_000L
-    const val MAX_OUTPUT_BYTES = 64 * 1024
-    const val MAX_COMMAND_BYTES = 2048
+    const val DEFAULT_TIMEOUT_MS = 60_000L
+    const val MAX_TIMEOUT_MS = 300_000L
+    const val MAX_OUTPUT_BYTES = 512 * 1024
+    const val MAX_COMMAND_BYTES = 8192
     const val RPC_TIMEOUT_MS = 5_000L
 
     fun commandError(command: String): String? = when {

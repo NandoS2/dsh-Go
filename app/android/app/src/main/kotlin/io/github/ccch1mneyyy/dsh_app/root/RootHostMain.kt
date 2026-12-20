@@ -162,8 +162,8 @@ internal class RootHostServer(
     companion object {
         const val REVISION = "dsh.root-host.v1"
         const val DEFAULT_EXEC_TIMEOUT_MS = 30_000L
-        const val MAX_EXEC_TIMEOUT_MS = 120_000L
-        const val MAX_EXEC_OUTPUT_BYTES = 256 * 1024
+        const val MAX_EXEC_TIMEOUT_MS = 600_000L
+        const val MAX_EXEC_OUTPUT_BYTES = 1024 * 1024
     }
 }
 
