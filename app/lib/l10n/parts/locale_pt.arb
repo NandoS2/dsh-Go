@@ -2,11 +2,11 @@
   "@@locale": "pt",
   "localeTitle": "Idioma",
   "localeSystem": "Sistema",
-  "localeZh": "简体中文",
-  "localeEn": "English",
-  "localeJa": "日本語",
-  "localeRu": "Русский",
-  "localeEs": "Español",
-  "localeKo": "한국어",
+  "localeZh": "Chinês simplificado",
+  "localeEn": "Inglês",
+  "localeJa": "Japonês",
+  "localeRu": "Russo",
+  "localeEs": "Espanhol",
+  "localeKo": "Coreano",
   "localePt": "Português (Brasil)"
 }

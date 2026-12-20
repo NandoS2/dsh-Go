@@ -120,6 +120,19 @@ jobs:
           PY
           cat pt-fill-report.txt
 
+      - name: Traduzir chaves novas com o pool
+        id: translate
+        if: steps.check.outputs.changed == 'true' && steps.merge.outputs.ok == 'true'
+        env:
+          FREEPI_KEYS: ${{ secrets.FREEPI_KEYS }}
+          KILO_KEYS: ${{ secrets.KILO_KEYS }}
+        run: |
+          if [ -z "$FREEPI_KEYS$KILO_KEYS" ]; then
+            echo "sem secrets de modelo; strings novas ficam em inglês"
+            exit 0
+          fi
+          python3 tooling/pt-translate.py 2>&1 | tail -20 || true
+
       - name: Validar tradução
         id: l10n
         if: steps.check.outputs.changed == 'true' && steps.merge.outputs.ok == 'true'

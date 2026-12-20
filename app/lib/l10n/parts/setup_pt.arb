@@ -4,7 +4,7 @@
   "setupAppearanceMessage": "Você pode mudar isso a qualquer momento nas Configurações",
   "setupLightMode": "Modo leve",
   "setupCapsulePreparing": "Preparando o runtime",
-  "setupCapsuleProgress": "Runtime {percent}%",
+  "setupCapsuleProgress": "Tempo de execução {percent}%",
   "setupCapsuleProgressSemantics": "Preparando o runtime, {percent}% concluído",
   "setupCapsuleReady": "Runtime pronto",
   "setupCapsuleFailed": "Falha na instalação",

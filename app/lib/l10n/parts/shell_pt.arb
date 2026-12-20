@@ -276,7 +276,7 @@
   "shellSkillInstallCheck": "3. Execute {command} após gravar os arquivos. Se funcionar, a instalação está completa (uma mensagem de que ui.json ainda não existe é normal).",
   "shellSemanticsSeparator": ", ",
   "shellChatsArchivedPartial": "{count, plural, =1{1 conversa arquivada} other{{count} conversas arquivadas}}; {failed, plural, =1{não foi possível arquivar 1 conversa} other{não foi possível arquivar {failed} conversas}}",
-  "shellPanelOverview": "Info",
+  "shellPanelOverview": "Informações",
   "shellPanelWorkspace": "Espaço de trabalho",
   "shellPanelModel": "Modelo",
   "shellPanelHost": "Host",

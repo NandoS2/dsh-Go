@@ -1,6 +1,6 @@
 {
   "@@locale": "pt",
-  "androidShellTitle": "Android Shell",
+  "androidShellTitle": "Shell do Android",
   "androidShellEntryHint": "Canal separado de comandos do sistema, desligado por padrão",
   "androidShellSubtitle": "Rode comandos do sistema Android neste celular via Shizuku ou ADB próprio (separado do bash do Ubuntu).",
   "androidShellEnable": "Permitir Android Shell",

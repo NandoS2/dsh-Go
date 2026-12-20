@@ -483,7 +483,7 @@
   "remoteCompactHistory": "Histórico compacto",
   "remoteErrHistoryModeChanged": "Este host não oferece mais suporte a histórico compacto. Mude de host e volte, ou reinicie o app para recarregar.",
   "remoteCompactHistoryHint": "Resume detalhes de ferramentas em mensagens antigas, mantendo respostas ao vivo e aprovações intactas.\\n\\nVale após trocar de host ou reiniciar o app; hosts mais antigos ainda enviam o histórico completo.",
-  "searchKwRemoteCompactHistory": "compact slim lite history tools transfer bandwidth remote",
+  "searchKwRemoteCompactHistory": "compacto leve slim histórico ferramentas transferência largura de banda remoto",
   "devicesTitle": "Dispositivos conectados",
   "devicesHint": "Celulares, computadores e navegadores conectados a este host. Desconecte qualquer um que você não reconheça.",
   "devicesEntryHint": "Veja quais dispositivos estão conectados a este host",

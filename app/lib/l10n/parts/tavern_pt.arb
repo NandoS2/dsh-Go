@@ -2006,7 +2006,7 @@
   "tavernDraftSubtitle": "Nada aqui está no cartão real ainda",
   "tavernDraftGone": "Este rascunho não existe mais",
   "tavernDraftKindCharacter": "Cartão",
-  "tavernDraftKindPreset": "Preset",
+  "tavernDraftKindPreset": "Predefinição",
   "tavernDraftNewSource": "{name} (ainda não salvo)",
   "@tavernDraftNewSource": {
     "placeholders": {
