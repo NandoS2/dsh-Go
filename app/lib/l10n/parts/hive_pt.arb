@@ -518,5 +518,29 @@
         "type": "String"
       }
     }
-  }
+  },
+  "roomAddMember": "Adicionar membro",
+  "roomAddMemberAction": "Adicionar à sala",
+  "roomNoMembers": "Nenhum membro ativo",
+  "roomNoMembersAbout": "Adicione um agente para continuarem trabalhando juntos",
+  "roomSeatConfigure": "Configurar membro",
+  "roomSeatConfigureAbout": "Ajuste nome, modelo, esforço de raciocínio, workspace e permissões",
+  "roomSeatConfigureTitle": "Configurar {name}",
+  "roomMemberBackend": "Agente",
+  "roomMemberBackendHint": "Você pode adicionar várias instâncias do mesmo agente com configurações separadas",
+  "roomMemberNameLabel": "Nome de exibição",
+  "roomMemberNameHint": "Deixe em branco para um nome automático",
+  "roomMemberNameInvalidAt": "O nome não pode conter @",
+  "roomMemberModelCustomHint": "Deixe em branco para o padrão ou insira o ID do modelo",
+  "roomMemberModelCustom": "ID de modelo personalizado",
+  "roomMemberCwdFollowRoom": "Usar a pasta da sala",
+  "roomMemberCwdBrowse": "Procurar",
+  "roomMemberCwdPathHint": "Deixe em branco para a pasta da sala ou insira um caminho",
+  "roomMemberCwdResetNote": "Alterar o workspace inicia uma nova sessão para este membro, mantendo o contexto da sala.",
+  "roomMemberSave": "Salvar alterações",
+  "roomMemberRemoveFromDraft": "Remover da lista",
+  "hiveNewRoomMembers": "Membros e configuração",
+  "hiveNewRoomAddAnother": "Add another {name}",
+  "hiveNewRoomTapToConfigure": "Toque para configurar modelo, pasta ou nome",
+  "hiveRoomSeatLimitReached": "Até {count} membros por sala"
 }

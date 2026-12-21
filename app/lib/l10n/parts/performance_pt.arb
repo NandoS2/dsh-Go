@@ -1,7 +1,7 @@
 {
   "@@locale": "pt",
   "performanceTitle": "Desempenho",
-  "performanceAuto": "Auto",
+  "performanceAuto": "Automático",
   "performanceFull": "Completo",
   "performanceLight": "Leve",
   "performanceAutoHint": "Ajusta os efeitos padrão para este aparelho",

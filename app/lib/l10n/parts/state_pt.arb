@@ -348,7 +348,7 @@
   "stateBotFinished": "{name} terminou o trabalho",
   "stateBotQuestion": "{name} pergunta: {text}",
   "stateBotApproval": "{name} precisa de aprovação: {text}",
-  "stateCommandPlanHint": "[off | request]",
+  "stateCommandPlanHint": "[desativado | solicitar]",
   "stateCommandGoalHint": "[objective | clear | pause | resume]",
   "stateShareReadFailed": "Não foi possível ler “{name}”",
   "stateShareAttachmentLimit": "{count, plural, =1{Até 1 anexo por mensagem} other{Até {count} anexos por mensagem}}",

@@ -188,7 +188,7 @@
   "channelKeyLost": "O host não tem mais a chave deste canal; digite-a de novo",
   "channelKeyLostShort": "Chave de API ausente",
   "channelAuthHeader": "Cabeçalho de autenticação",
-  "channelAuthAuto": "Auto",
+  "channelAuthAuto": "Automático",
   "channelFallback": "Failover",
   "channelFallbackHint": "Quando este falha, o gateway tenta estes em sequência, até {count}",
   "@channelFallbackHint": {
