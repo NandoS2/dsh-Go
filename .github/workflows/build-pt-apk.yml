@@ -4,6 +4,10 @@ name: Build PT APK (side)
 
 on:
   workflow_dispatch:
+  push:
+    branches: [pt-br]
+    paths-ignore:
+      - "**.md"
 
 permissions:
   contents: read
