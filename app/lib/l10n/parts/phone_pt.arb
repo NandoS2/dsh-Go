@@ -21,7 +21,7 @@
   "phoneEngineErrorSeeLogs": "Erro no motor. Veja os logs para detalhes.",
   "phoneEngineTitle": "Motor local",
   "phoneEngineLocal": "Motor deste celular",
-  "phoneEngineLogs": "Logs",
+  "phoneEngineLogs": "Registros",
   "phoneEngineAutoStart": "Iniciar quando o DSH Go abrir",
   "phoneEngineKeepAlive": "Execução em segundo plano",
   "phoneEngineKeepAliveHint": "Impedir que o Android pare o motor",
