@@ -300,3 +300,19 @@ jobs:
             echo "- merge ok: \`${{ steps.merge.outputs.ok }}\`"
             [ -f pt-fill-report.txt ] && echo "- chaves: $(cat pt-fill-report.txt)"
           } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Avisar no Telegram
+        if: always() && steps.check.outputs.changed == 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          set -euo pipefail
+          if [ -z "${TELEGRAM_BOT_TOKEN:-}" ]; then echo 'sem Telegram; ignorado'; exit 0; fi
+          ST="${{ job.status }}"
+          if [ "$ST" = success ]; then
+            MSG=$'DSH Go PT: upstream sincronizado\n\nCommit: '$UPSTREAM_SHA$'\nMerge: '${{ steps.merge.outputs.ok }}$'\n\nO APK novo ja esta no release. Abra o app para atualizar.'
+          else
+            MSG=$'DSH Go PT: o sync falhou\n\nCommit: '$UPSTREAM_SHA$'\nVeja: https://github.com/'${{ github.repository }}$'/actions/runs/'${{ github.run_id }}
+          fi
+          curl -fsS --retry 2 -o /dev/null             --form-string "chat_id=$TELEGRAM_CHAT_ID"             --form-string "text=$MSG"             --form-string "disable_web_page_preview=true"             "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" || true
