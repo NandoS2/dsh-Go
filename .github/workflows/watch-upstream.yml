@@ -76,3 +76,15 @@ jobs:
           else
             gh issue create --title "$TITLE" --body-file /tmp/body.md
           fi
+
+      - name: Avisar no Telegram
+        if: steps.up.outputs.novo == 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          set -euo pipefail
+          if [ -z "${TELEGRAM_BOT_TOKEN:-}" ]; then echo 'sem Telegram; ignorado'; exit 0; fi
+          N=$(git rev-list --count HEAD..upstream/main)
+          MSG=$'DSH Go PT: '$N$' commit(s) novo(s) do mantenedor\n\n'$(git log --oneline --no-decorate HEAD..upstream/main | head -8)$'\n\nO sync das 06:00 UTC traz isso sozinho.'
+          curl -fsS --retry 2 -o /dev/null             --form-string "chat_id=$TELEGRAM_CHAT_ID"             --form-string "text=$MSG"             --form-string "disable_web_page_preview=true"             "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" || true
