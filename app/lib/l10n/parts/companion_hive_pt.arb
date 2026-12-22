@@ -98,7 +98,6 @@
   "companionHiveBadgeLabel": "Hive, {rooms} salas ativas",
   "companionHiveBadgeAttention": "Hive, {count} aguardando você",
   "companionProcessShowTitle": "Mostrar raciocínio e passos de ferramenta",
-  "companionProcessShowHint": "Mostrar os passos de raciocínio e as chamadas de ferramenta no registro e no palco",
   "companionProcessToggleShow": "Mostrar raciocínio e passos de ferramenta",
   "companionProcessToggleHide": "Ocultar raciocínio e passos de ferramenta",
   "companionProcessThinkingHeader": "Raciocinando",

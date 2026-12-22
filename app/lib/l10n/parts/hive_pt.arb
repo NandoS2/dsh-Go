@@ -10,7 +10,7 @@
   "hiveCounts": "{devices} dispositivos · {agents} agentes · {busy} trabalhando",
   "hiveCountsQuiet": "{devices} dispositivos · {agents} agentes",
   "hiveLastHour": "Última hora",
-  "hiveBackToNow": "{time} · De volta ao agora",
+  "hiveBackToNow": "De volta ao agora",
   "hiveJustNow": "Agora mesmo",
   "hiveSecondsAgo": "há {count}s",
   "hiveMinutesAgo": "há {count}min",
@@ -292,18 +292,9 @@
   "roomMadeGone": "O arquivo sumiu ou é grande demais para exibir aqui",
   "roomMadeNoPreview": "Este tipo de arquivo não pode ser exibido aqui",
   "hiveNowTitle": "Agora",
-  "hiveLastHourCount": "{count} eventos",
-  "@hiveLastHourCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "roomDigestProgress": "Progresso",
   "roomDigestStuck": "Travado",
   "roomDigestYours": "Seus",
-  "roomDigestNothing": "Nada concluído ainda",
   "roomDigestSilent": "{agent} está em silêncio em “{task}” há {minutes} min",
   "@roomDigestSilent": {
     "placeholders": {
@@ -539,8 +530,17 @@
   "roomMemberCwdResetNote": "Alterar o workspace inicia uma nova sessão para este membro, mantendo o contexto da sala.",
   "roomMemberSave": "Salvar alterações",
   "roomMemberRemoveFromDraft": "Remover da lista",
-  "hiveNewRoomMembers": "Membros e configuração",
   "hiveNewRoomAddAnother": "Add another {name}",
-  "hiveNewRoomTapToConfigure": "Toque para configurar modelo, pasta ou nome",
-  "hiveRoomSeatLimitReached": "Até {count} membros por sala"
+  "hiveRoomSeatLimitReached": "Até {count} membros por sala",
+  "hiveDesktopChat": "Open the chat in DSH Desktop or send a message in the hive room.",
+  "hiveUseCurrentDsh": "Use the current DSH chat",
+  "hiveUseCurrentDshAbout": "Keep its context and settings. Other members can read new messages after you join.",
+  "roomAsks": "{who} asks {to}",
+  "roomReplies": "{who} replies to {to}",
+  "roomTells": "{who} to {to}",
+  "roomAsksYou": "{who} asks you",
+  "roomRepliesYou": "{who} replies to you",
+  "roomTellsYou": "{who} to you",
+  "roomLatest": "Latest",
+  "roomMadeCount": "{count, plural, =1{1 file} other{{count} files}}"
 }
