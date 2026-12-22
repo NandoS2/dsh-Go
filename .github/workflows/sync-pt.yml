@@ -34,7 +34,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: pt-br
+          ref: main
           fetch-depth: 0
           persist-credentials: false
           token: ${{ secrets.GH_PAT }}
@@ -87,7 +87,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          body=$(printf 'O upstream **%s** não pôde ser mesclado automaticamente em `pt-br`.\n\n```\n%s\n```\n\nResolva manualmente e rode este workflow de novo.\n' \
+          body=$(printf 'O upstream **%s** não pôde ser mesclado automaticamente em `main`.\n\n```\n%s\n```\n\nResolva manualmente e rode este workflow de novo.\n' \
             "$UPSTREAM_SHA" "$(cat /tmp/conflict.txt 2>/dev/null)")
           gh issue create --title "Sync pt-BR bloqueado: conflito com upstream $UPSTREAM_SHA" --body "$body" || true
           exit 1
@@ -162,7 +162,7 @@ jobs:
             git add -A app/lib/l10n
             git commit -m "i18n: sincronizar chaves novas do upstream $(git rev-parse --short upstream/main)"
           fi
-          git push origin pt-br
+          git push origin main
 
       - name: Ler a versão de Flutter do upstream
         id: versions
