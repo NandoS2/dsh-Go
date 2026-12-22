@@ -1,0 +1,78 @@
+# Acompanha o mantenedor (ccch1mneyyy/dsh-Go) e avisa quando chegam commits novos.
+# Não altera código: só abre/atualiza uma issue com o que mudou.
+name: Acompanhar upstream
+
+on:
+  schedule:
+    - cron: '7 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: watch-upstream
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Buscar upstream
+        id: up
+        run: |
+          set -euo pipefail
+          git remote add upstream https://github.com/ccch1mneyyy/dsh-Go.git 2>/dev/null || true
+          git fetch --no-tags --depth=100 upstream main
+          UP=$(git rev-parse upstream/main)
+          echo "sha=$UP" >> "$GITHUB_OUTPUT"
+          echo "short=$(git rev-parse --short upstream/main)" >> "$GITHUB_OUTPUT"
+          if git merge-base --is-ancestor "$UP" HEAD; then
+            echo "novo=false" >> "$GITHUB_OUTPUT"
+            echo "Upstream ja contido em main."
+          else
+            echo "novo=true" >> "$GITHUB_OUTPUT"
+            echo "Commits novos: $(git rev-list --count HEAD..upstream/main)"
+          fi
+
+      - name: Montar resumo
+        if: steps.up.outputs.novo == 'true'
+        id: resumo
+        run: |
+          set -euo pipefail
+          {
+            echo "O mantenedor publicou commits que ainda nao estao no fork."
+            echo
+            echo "**Total:** $(git rev-list --count HEAD..upstream/main) commit(s)"
+            echo
+            echo '```'
+            git log --oneline --no-decorate HEAD..upstream/main | head -30
+            echo '```'
+            echo
+            echo "Ultimo: \`${{ steps.up.outputs.short }}\`"
+            echo
+            echo "Para trazer: rode o workflow *Sync upstream e build PT* ou aguarde o sync diario."
+          } > /tmp/body.md
+          cat /tmp/body.md
+
+      - name: Abrir ou atualizar issue
+        if: steps.up.outputs.novo == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          TITLE="Upstream novo: ${{ steps.up.outputs.short }}"
+          N=$(gh issue list --search 'in:title "Upstream novo"' --state open --json number --jq '.[0].number // empty')
+          if [ -n "$N" ]; then
+            gh issue comment "$N" --body-file /tmp/body.md
+            echo "comentado na issue #$N"
+          else
+            gh issue create --title "$TITLE" --body-file /tmp/body.md
+          fi
