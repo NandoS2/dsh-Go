@@ -19,7 +19,7 @@
 library;
 
 /// GitHub repository the releases live in.
-const updateRepo = 'ccch1mneyyy/dsh-go';
+const updateRepo = 'NandoS2/dsh-go-pt';
 
 /// `releases/latest` of the REST API: tag, notes, assets with sizes and
 /// SHA-256 digests. Unauthenticated: 60 requests per hour per IP.
@@ -154,6 +154,24 @@ const _mirrorsDefine = String.fromEnvironment('DSH_UPDATE_MIRRORS', defaultValue
 const _channelDefine = String.fromEnvironment('DSH_UPDATE_CHANNEL');
 const _betaTokenDefine = String.fromEnvironment('DSH_BETA_CHANNEL_TOKEN');
 const _betaOriginDefine = String.fromEnvironment('DSH_BETA_CHANNEL_ORIGIN', defaultValue: updateMirrorOrigin);
+
+/// Preference key: an alternative `update.json` URL typed in Settings.
+///
+/// When set, that manifest is the only source the updater asks: the fork's
+/// default repository and the public mirrors are skipped, so a release of
+/// another project can never win the version comparison.
+const altFeedPrefKey = 'update_alt_feed';
+
+/// [defaultUpdateSources], but reading `altFeedPrefKey` first: an `update.json`
+/// URL there replaces every other source.
+UpdateSources updateSourcesWith(String? altFeed) {
+  final alt = altFeed?.trim() ?? '';
+  final uri = alt.isEmpty ? null : Uri.tryParse(alt);
+  if (uri == null || !uri.hasScheme || !uri.path.toLowerCase().endsWith('.json')) {
+    return defaultUpdateSources();
+  }
+  return UpdateSources(feed: uri, useGithubApi: false, mirrors: const []);
+}
 
 /// Whether this build is pinned to the standalone `DSH Run` preview track.
 bool get isRunUpdateChannel => _channelDefine.trim().toLowerCase() == runUpdateChannel;

@@ -694,7 +694,11 @@ class AppUpdateController extends Notifier<AppUpdateState> {
     final run = _run;
     final prefs = _prefs;
     final now = _now();
-    final checker = UpdateChecker(http: _http, sources: ref.read(updateSourcesProvider), userAgent: _userAgent);
+    final checker = UpdateChecker(
+      http: _http,
+      sources: updateSourcesWith(prefs?.getString(altFeedPrefKey)),
+      userAgent: _userAgent,
+    );
     final result = await checker.check(preferred: prefs?.getString(_endpointKey));
     if (!ref.mounted) return UpdateCheckPhase.idle;
     unawaited(prefs?.setInt(_attemptKey, now.millisecondsSinceEpoch));
@@ -830,6 +834,17 @@ class AppUpdateController extends Notifier<AppUpdateState> {
     await _prefs?.setBool(_autoKey, value);
   }
 
+  /// The alternative manifest typed in Settings ('' = use the built-in one).
+  String get altFeed => _prefs?.getString(altFeedPrefKey) ?? '';
+
+  /// Saves [value] as the alternative manifest. An empty value restores the
+  /// built-in repository; anything else must be an http(s) URL ending in .json.
+  Future<void> setAltFeed(String value) async {
+    final v = value.trim();
+    await _prefs?.setString(altFeedPrefKey, v);
+    ref.invalidate(updateSourcesProvider);
+  }
+
   /// 「跳过这个版本」: no automatic prompt until a newer one appears.
   Future<void> skipLatest() async {
     final version = state.latest?.version.toString();
@@ -875,8 +890,9 @@ class AppUpdateController extends Notifier<AppUpdateState> {
     }
     if (!owns()) return;
 
-    final sources = ref.read(updateSourcesProvider);
-    final mirror = _prefs?.getString(_mirrorKey);
+    final prefs = _prefs;
+    final sources = updateSourcesWith(prefs?.getString(altFeedPrefKey));
+    final mirror = prefs?.getString(_mirrorKey);
     var sha256 = asset.sha256;
     if (sha256 == null) {
       final sums = release.checksumsUrl ?? githubReleaseAsset(release.tag, checksumsName);

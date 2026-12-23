@@ -47,8 +47,50 @@ class AppUpdateTiles extends ConsumerWidget {
           value: update.autoCheck,
           onChanged: (v) => unawaited(controller.setAutoCheck(v)),
         ),
+        const SizedBox(height: 2),
+        SettingsTile(
+          icon: tint == null ? null : AppIcons.autoUpdate,
+          tint: tint ?? 0,
+          title: 'Feed alternativo',
+          subtitle: controller.altFeed.isEmpty
+              ? 'Padrão: repositório do fork'
+              : controller.altFeed,
+          value: controller.altFeed.isEmpty ? 'Padrão' : 'Alterado',
+          chevron: true,
+          onTap: () => unawaited(_editAltFeed(context, controller)),
+        ),
       ],
     );
+  }
+
+  /// Asks for an alternative `update.json` URL; an empty answer restores the
+  /// built-in repository.
+  Future<void> _editAltFeed(BuildContext context, AppUpdateController controller) async {
+    final text = TextEditingController(text: controller.altFeed);
+    final url = await showDialog<String>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('Feed alternativo'),
+        content: TextField(
+          controller: text,
+          autofocus: true,
+          keyboardType: TextInputType.url,
+          decoration: const InputDecoration(
+            hintText: 'https://exemplo.com/update.json',
+            helperText: 'Deixe vazio para usar o repositório padrão.',
+          ),
+        ),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(context), child: const Text('Cancelar')),
+          TextButton(
+            onPressed: () => Navigator.pop(context, text.text.trim()),
+            child: const Text('Salvar'),
+          ),
+        ],
+      ),
+    );
+    if (url == null) return;
+    await controller.setAltFeed(url);
   }
 
   Widget? _value(BuildContext context, AppUpdateState update) {
