@@ -55,7 +55,7 @@ class AppUpdateTiles extends ConsumerWidget {
           subtitle: controller.altFeed.isEmpty
               ? 'Padrão: repositório do fork'
               : controller.altFeed,
-          value: controller.altFeed.isEmpty ? 'Padrão' : 'Alterado',
+          value: Text(controller.altFeed.isEmpty ? 'Padrão' : 'Alterado'),
           chevron: true,
           onTap: () => unawaited(_editAltFeed(context, controller)),
         ),
