@@ -20,6 +20,7 @@ import '../../common/pressable.dart';
 import '../../common/smooth_size.dart';
 import '../../common/text_shimmer.dart';
 import '../../common/think_glyph.dart';
+import '../render/internal_block_filter.dart';
 import '../../engine_settings/engine_settings_page.dart' show openSettingsPage;
 import '../../fx/orbs/thinking_orb.dart';
 import '../../theme/app_icons.dart';
@@ -109,6 +110,19 @@ class _ThinkingPillState extends State<ThinkingPill> {
   /// 第一帧窗口先关着,下一帧打开,[ExpandReveal] 才有得展开。
   late bool _windowHeld = widget.growIn;
 
+  /// 上一份原始 reasoning 和它过滤后的结果:一轮只过滤一次,预览、两种实时
+  /// 窗口和展开的全文用的是同一份文字。
+  String? _rawReasoning;
+  String _reasoning = '';
+
+  /// 去掉 agent 写进 reasoning 的内部块(计划、工具调用标记)。流式期间
+  /// 没有闭合的块由 [stripInternalBlocks] 一律隐藏到结尾,不会先露出来。
+  String _filtered(String raw) {
+    if (raw == _rawReasoning) return _reasoning;
+    _rawReasoning = raw;
+    return _reasoning = stripInternalBlocks(raw);
+  }
+
   @override
   void initState() {
     super.initState();
@@ -195,7 +209,8 @@ class _ThinkingPillState extends State<ThinkingPill> {
   Widget build(BuildContext context) {
     final active = widget.active;
     final open = active || _expanded;
-    final preview = open ? '' : thinkingPreview(widget.reasoning);
+    final reasoning = _filtered(widget.reasoning);
+    final preview = open ? '' : thinkingPreview(reasoning);
     final heading = (active, _expanded, preview, widget.meta);
     if (heading != _headerInputs) {
       _headerInputs = heading;
@@ -203,20 +218,20 @@ class _ThinkingPillState extends State<ThinkingPill> {
     }
 
     Widget reasoningBody() {
-      if (!_expanded) return ThinkingTicker(text: widget.reasoning);
+      if (!_expanded) return ThinkingTicker(text: reasoning);
       // 展开后,点正文本身和点头部一样收起。只在展开态挂这层手势:实时窗口
       // 还要能长按选字/随列表滚动,不该多一个点击目标。
       void collapse() => setState(() => _expanded = false);
       return _hasProviderScope(context)
           ? _TranslatableReasoning(
-              text: widget.reasoning.trim(),
+              text: reasoning.trim(),
               active: active,
               holder: _translation,
               onBodyTap: collapse,
             )
           : _CollapsibleReasoningBody(
               onCollapse: collapse,
-              child: MarkdownBody(text: widget.reasoning.trim(), streaming: active, secondary: true, selectable: false),
+              child: MarkdownBody(text: reasoning.trim(), streaming: active, secondary: true, selectable: false),
             );
     }
 
