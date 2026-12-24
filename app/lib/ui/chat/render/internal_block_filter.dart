@@ -63,10 +63,10 @@ String stripInternalBlocks(String text) {
     }
     // A `<` inside a code fence is literal text, not an opener: copy the whole
     // fence at once and move past it.
-    final fence = _fenceAround(fences, at);
-    if (fence != null) {
-      out.write(src.substring(i, fence.$2));
-      i = fence.$2;
+    final inner = _fenceAround(fences, at);
+    if (inner != null) {
+      out.write(src.substring(i, inner.$2));
+      i = inner.$2;
       continue;
     }
     final tag = _openerAt(src, at);
