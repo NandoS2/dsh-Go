@@ -35,6 +35,7 @@ import 'markdown_split.dart';
 import 'math_syntax.dart';
 import 'stream_repair.dart';
 import 'table_syntax.dart';
+import 'internal_block_filter.dart';
 import 'windows_markdown_paths.dart';
 
 /// 流式光标的占位符(私用区码位)。拼在正文末尾,由 [InlinePattern] 换成
@@ -650,7 +651,9 @@ class MarkdownBody extends StatefulWidget {
   /// formulas are left to the library's own hold, while table headers become
   /// bold as their delimiter arrives, so columns do not change on completion.
   static String _prepareMarkdown(String text, {required bool repairBareViews, bool streaming = false}) {
-    final repaired = repairBareViews ? fenceBareDshUiViews(text) : text;
+    // Agent-internal notes and raw tool markup are not part of the answer.
+    final answer = stripInternalBlocks(text);
+    final repaired = repairBareViews ? fenceBareDshUiViews(answer) : answer;
     String prepareSyntax(String source) => prepareTables(normalizeMath(source, streaming: streaming));
     return prepareSyntax(normalizeWindowsMarkdownPaths(repaired, prepare: prepareSyntax, html: _markdownHtml));
   }
